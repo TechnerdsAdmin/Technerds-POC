@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoTestAI — Sign In</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0a1628;
+    --navy-2: #0f2040;
+    --blue: #1a56db;
+    --blue-2: #1e40af;
+    --cyan: #06b6d4;
+    --green: #10b981;
+    --slate: #1e293b;
+    --glass: rgba(255,255,255,0.04);
+    --glass-border: rgba(255,255,255,0.08);
+    --text: #f1f5f9;
+    --muted: #64748b;
+    --error: #f87171;
+    --sans: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --mono: 'Consolas', 'Courier New', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--navy);
+    min-height: 100vh;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ── Animated grid background ── */
+  .bg-grid {
+    position: fixed; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(26,86,219,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(26,86,219,0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+    animation: gridShift 20s linear infinite;
+  }
+  @keyframes gridShift {
+    from { background-position: 0 0; }
+    to   { background-position: 48px 48px; }
+  }
+
+  /* ── Glowing orbs ── */
+  .orb {
+    position: fixed; border-radius: 50%; filter: blur(80px); z-index: 0; pointer-events: none;
+  }
+  .orb-1 {
+    width: 500px; height: 500px; background: radial-gradient(circle, rgba(26,86,219,0.18), transparent 70%);
+    top: -100px; left: -100px; animation: pulse 8s ease-in-out infinite;
+  }
+  .orb-2 {
+    width: 400px; height: 400px; background: radial-gradient(circle, rgba(6,182,212,0.12), transparent 70%);
+    bottom: -80px; right: -80px; animation: pulse 10s ease-in-out infinite reverse;
+  }
+  .orb-3 {
+    width: 300px; height: 300px; background: radial-gradient(circle, rgba(16,185,129,0.08), transparent 70%);
+    top: 50%; left: 60%; animation: pulse 12s ease-in-out infinite 2s;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1) translate(0,0); opacity: 0.7; }
+    50%       { transform: scale(1.15) translate(20px, -20px); opacity: 1; }
+  }
+
+  /* ── Left panel ── */
+  .left-panel {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 64px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .brand {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 64px;
+    animation: fadeSlideUp 0.6s ease both;
+  }
+
+  .brand-icon {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 24px rgba(26,86,219,0.4);
+    position: relative; overflow: hidden;
+  }
+  .brand-icon::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.2), transparent);
+  }
+  .brand-icon svg { width: 26px; height: 26px; fill: #fff; position: relative; z-index: 1; }
+
+  .brand-name {
+    font-size: 22px; font-weight: 800;
+    background: linear-gradient(90deg, #fff 0%, var(--cyan) 100%);
+    background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    letter-spacing: -0.5px;
+  }
+  .brand-sub { font-size: 11px; color: var(--muted); font-family: var(--mono); margin-top: 1px; }
+
+  .hero-headline {
+    font-size: 32px; font-weight: 700;
+    line-height: 1.1; letter-spacing: -1px;
+    color: var(--text);
+    animation: fadeSlideUp 0.6s ease 0.1s both;
+  }
+  .hero-headline span {
+    background: linear-gradient(90deg, var(--blue) 0%, var(--cyan) 100%);
+    background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .hero-sub {
+    margin-top: 20px; font-size: 15px; color: var(--muted); line-height: 1.7;
+    max-width: 420px;
+    animation: fadeSlideUp 0.6s ease 0.2s both;
+  }
+
+  .stat-row {
+    display: flex; gap: 32px; margin-top: 56px;
+    animation: fadeSlideUp 0.6s ease 0.3s both;
+  }
+  .stat { display: flex; flex-direction: column; gap: 4px; }
+  .stat-val { font-size: 26px; font-weight: 800; color: var(--cyan); letter-spacing: -1px; }
+  .stat-label { font-size: 11px; color: var(--muted); font-family: var(--mono); text-transform: uppercase; letter-spacing: 1px; }
+
+  /* ── Right panel ── */
+  .right-panel {
+    width: 50%;
+    display: flex; align-items: center; justify-content: center;
+    padding: 60px 64px;
+    position: relative; z-index: 1;
+  }
+
+  .form-card {
+    width: 100%; max-width: 420px;
+    background: rgba(15, 32, 64, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.06);
+    animation: fadeSlideUp 0.6s ease 0.15s both;
+  }
+
+  .form-title {
+    font-size: 20px; font-weight: 600; color: var(--text);
+    margin-bottom: 6px; letter-spacing: -0.3px;
+    font-family: var(--sans);
+  }
+  .form-subtitle {
+    font-size: 13px; color: var(--muted);
+    margin-bottom: 32px;
+    font-family: var(--mono);
+  }
+
+  .error-banner {
+    background: rgba(248,113,113,0.1);
+    border: 1px solid rgba(248,113,113,0.3);
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13px; color: var(--error);
+    margin-bottom: 20px;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  .field { margin-bottom: 20px; }
+  .field label {
+    display: block; font-size: 11px; font-weight: 500;
+    color: var(--muted); margin-bottom: 8px;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    font-family: var(--mono);
+  }
+  .input-wrap { position: relative; }
+  .input-wrap svg {
+    position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+    width: 16px; height: 16px; color: var(--muted); pointer-events: none;
+  }
+  .field input {
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--glass-border);
+    border-radius: 8px;
+    padding: 11px 14px 11px 40px;
+    font-size: 13px; color: var(--text);
+    font-family: var(--sans);
+    outline: none;
+    transition: border-color 0.2s, background 0.2s, box-shadow 0.2s;
+  }
+  .field input::placeholder { color: #334155; }
+  .field input:focus {
+    border-color: var(--blue);
+    background: rgba(26,86,219,0.06);
+    box-shadow: 0 0 0 2px rgba(26,86,219,0.1);
+  }
+
+  .submit-btn {
+    width: 100%; margin-top: 8px;
+    padding: 12px;
+    background: var(--blue);
+    border: none; border-radius: 8px;
+    color: #fff; font-size: 13px; font-weight: 600;
+    font-family: var(--sans);
+    cursor: pointer; letter-spacing: -0.2px;
+    position: relative; overflow: hidden;
+    transition: opacity 0.15s, transform 0.1s;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .submit-btn:hover:not(:disabled) { opacity: 0.9; }
+  .submit-btn:active:not(:disabled) { transform: scale(0.99); }
+  .submit-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .submit-btn svg { width: 16px; height: 16px; fill: #fff; }
+
+  .form-footer {
+    margin-top: 28px; padding-top: 20px;
+    border-top: 1px solid var(--glass-border);
+    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+  }
+  .tag {
+    display: flex; align-items: center; gap: 6px;
+    font-size: 11px; color: var(--muted);
+    font-family: var(--mono);
+  }
+  .tag-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: blink 2s ease-in-out infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+  /* ── Animated terminal strip ── */
+  .terminal-strip {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 0;
+    height: 36px;
+    background: rgba(6,182,212,0.04);
+    border-top: 1px solid rgba(6,182,212,0.1);
+    overflow: hidden;
+    display: flex; align-items: center;
+  }
+  .terminal-text {
+    white-space: nowrap;
+    font-family: var(--mono);
+    font-size: 11px; color: rgba(6,182,212,0.4);
+    animation: marquee 30s linear infinite;
+    padding-left: 100%;
+  }
+  @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-100%)} }
+
+  @keyframes fadeSlideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── Scan line animation over form ── */
+  .scan-line {
+    position: absolute; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(6,182,212,0.3), transparent);
+    animation: scanDown 4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes scanDown {
+    0%   { top: 0; opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  @media (max-width: 768px) {
+    .left-panel { display: none; }
+    .right-panel { width: 100%; padding: 32px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="orb orb-3"></div>
+
+<!-- Left Panel -->
+<div class="left-panel">
+  <div class="brand">
+    <div class="brand-icon">
+      <!-- Circuit / AI icon -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+      </svg>
+    </div>
+    <div>
+      <div class="brand-name">AutoTestAI</div>
+      <div class="brand-sub">v2.0</div>
+    </div>
+  </div>
+
+  <h1 class="hero-headline">
+    Intelligent<br>
+    <span>Test Automation</span><br>
+    Platform
+  </h1>
+
+  <p class="hero-sub">
+    AI-powered end-to-end test generation, execution and reporting.
+    Crawl, scan, generate and automate — all in one pipeline.
+  </p>
+
+  <div class="stat-row">
+    <div class="stat">
+      <div class="stat-val">∞</div>
+      <div class="stat-label">Test Cases</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">AI</div>
+      <div class="stat-label">Powered</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">0ms</div>
+      <div class="stat-label">Manual Work</div>
+    </div>
+  </div>
+</div>
+
+<!-- Right Panel -->
+<div class="right-panel">
+  <div class="form-card" style="position:relative;overflow:hidden">
+    <div class="scan-line"></div>
+
+    <div class="form-title">Welcome back</div>
+    <div class="form-subtitle">$ authenticate --session new</div>
+
+    {% if error %}
+    <div class="error-banner">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;flex-shrink:0"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+      {{ error }}
+    </div>
+    {% endif %}
+
+    <form method="POST" action="/login">
+      <div class="field">
+        <label>Username</label>
+        <div class="input-wrap">
+          <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+          </svg>
+          <input type="text" name="username" placeholder="Enter username" autocomplete="username" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Password</label>
+        <div class="input-wrap">
+          <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+          </svg>
+          <input type="password" name="password" placeholder="Enter password" autocomplete="current-password" required>
+        </div>
+      </div>
+
+      <!-- Test application credential fields removed. Credentials will be requested on demand during pipeline launch. -->
+
+      <button type="submit" class="submit-btn">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 3a1 1 0 011 1v12a1 1 0 11-2 0V4a1 1 0 011-1zm7.707 3.293a1 1 0 010 1.414L9.414 9H17a1 1 0 110 2H9.414l1.293 1.293a1 1 0 01-1.414 1.414l-3-3a1 1 0 010-1.414l3-3a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+        Authenticate &amp; Enter
+      </button>
+    </form>
+
+    <div class="form-footer">
+      <div class="tag"><div class="tag-dot"></div>System Online</div>
+      <div class="tag">
+        <svg viewBox="0 0 16 16" fill="currentColor" style="width:10px;height:10px;color:#64748b">
+          <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+        </svg>
+        Secure Session
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Terminal marquee -->
+<div class="terminal-strip">
+  <div class="terminal-text">
+    [ SYSTEM ] AutoTestAI v2.0 initialised &nbsp;·&nbsp; Selenium grid online &nbsp;·&nbsp; AI engine ready &nbsp;·&nbsp; Phase 1 scanner active &nbsp;·&nbsp; Deterministic engine loaded &nbsp;·&nbsp; Groq API connected &nbsp;·&nbsp; Report builder ready &nbsp;·&nbsp; All systems nominal &nbsp;·&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;
+    [ SYSTEM ] AutoTestAI v2.0 initialised &nbsp;·&nbsp; Selenium grid online &nbsp;·&nbsp; AI engine ready &nbsp;·&nbsp; Phase 1 scanner active &nbsp;·&nbsp; Deterministic engine loaded &nbsp;·&nbsp; Groq API connected &nbsp;·&nbsp; Report builder ready &nbsp;·&nbsp; All systems nominal &nbsp;·&nbsp;
+  </div>
+</div>
+
+</body>
+</html>

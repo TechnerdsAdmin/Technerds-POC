@@ -1,0 +1,191 @@
+{
+  "screen_type":"LOGIN_SCREEN",
+   "url":"https://qa-nerdpeople.technerdssolutions.com/account/login",
+   "test_suites":[
+      {
+         "suite_name":"login tests",
+         "priority":"high",
+         "tests":[
+            {
+               "id":"AI-001",
+               "name":"To verify whether Email/ Mobile Number field is required",
+               "category":"validation",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter empty text in Email/ Mobile Number field",
+                  "3. Click on Login button",
+                  "4. Verify error message for missing required field"
+               ],
+               "test_data":{
+                  "field":""
+               },
+               "expected_result":"Error message for missing required field",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000"
+               }
+            },
+            {
+               "id":"AI-002",
+               "name":"To verify whether Login button is required",
+               "category":"validation",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter valid Email/ Mobile Number and Password",
+                  "3. Click on empty space",
+                  "4. Verify error message for empty submit"
+               ],
+               "test_data":{
+                  "field":""
+               },
+               "expected_result":"Error message for empty submit",
+               "locators":{
+                  "Login":"[css] button.btn"
+               }
+            },
+            {
+               "id":"AI-003",
+               "name":"To verify whether SQL injection attempt in Email/ Mobile Number field",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter SQL injection attempt in Email/ Mobile Number field",
+                  "3. Click on Login button",
+                  "4. Verify error message for invalid input"
+               ],
+               "test_data":{
+                  "field":"' OR '1'='1"
+               },
+               "expected_result":"Error message for invalid input",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000"
+               }
+            },
+            {
+               "id":"AI-004",
+               "name":"To verify whether empty Email/ Mobile Number field",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter empty text in Email/ Mobile Number field",
+                  "3. Click on Login button",
+                  "4. Verify error message for empty field"
+               ],
+               "test_data":{
+                  "field":""
+               },
+               "expected_result":"Error message for empty field",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000"
+               }
+            },
+            {
+               "id":"AI-005",
+               "name":"To verify whether empty Password field",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter valid Email/ Mobile Number and empty text in Password field",
+                  "3. Click on Login button",
+                  "4. Verify error message for empty field"
+               ],
+               "test_data":{
+                  "field":""
+               },
+               "expected_result":"Error message for empty field",
+               "locators":{
+                  "Password":"[id] elem_0001"
+               }
+            },
+            {
+               "id":"AI-006",
+               "name":"To verify whether both Email/ Mobile Number and Password fields are empty",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter empty text in Email/ Mobile Number field",
+                  "3. Enter empty text in Password field",
+                  "4. Click on Login button",
+                  "5. Verify error message for empty fields"
+               ],
+               "test_data":{
+                  "field":""
+               },
+               "expected_result":"Error message for empty fields",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000",
+                  "Password":"[id] elem_0001"
+               }
+            },
+            {
+               "id":"AI-007",
+               "name":"To verify whether wrong Password",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter valid Email/ Mobile Number and wrong Password",
+                  "3. Click on Login button",
+                  "4. Verify error message for invalid Password"
+               ],
+               "test_data":{
+                  "field":"alllower1!"
+               },
+               "expected_result":"Error message for invalid Password",
+               "locators":{
+                  "Password":"[id] elem_0001"
+               }
+            },
+            {
+               "id":"AI-008",
+               "name":"To verify whether locked account",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter locked Email/ Mobile Number and valid Password",
+                  "3. Click on Login button",
+                  "4. Verify error message for locked account"
+               ],
+               "test_data":{
+                  "field":"valid text"
+               },
+               "expected_result":"Error message for locked account",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000"
+               }
+            },
+            {
+               "id":"AI-009",
+               "name":"To verify whether unregistered Email/ Mobile Number",
+               "category":"negative",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter unregistered Email/ Mobile Number and valid Password",
+                  "3. Click on Login button",
+                  "4. Verify error message for unregistered Email/ Mobile Number"
+               ],
+               "test_data":{
+                  "field":"valid text"
+               },
+               "expected_result":"Error message for unregistered Email/ Mobile Number",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000"
+               }
+            },
+            {
+               "id":"AI-010",
+               "name":"To verify whether successful login",
+               "category":"positive",
+               "steps":[
+                  "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+                  "2. Enter valid Email/ Mobile Number and valid Password",
+                  "3. Click on Login button",
+                  "4. Verify successful login"
+               ],
+               "test_data":{
+                  "field":"valid text"
+               },
+               "expected_result":"Successful login",
+               "locators":{
+                  "Email/ Mobile Number":"[id] elem_0000",
+                  "Password":"[id] elem_0001"
+               }
+            }]}]}

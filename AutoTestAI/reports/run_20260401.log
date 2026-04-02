@@ -1,0 +1,802 @@
+2026-04-01 11:55:57,720 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 11:55:57,720 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 11:56:01,007 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 11:59:32,641 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 11:59:32,642 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 11:59:32,650 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 11:59:32,664 [INFO] planner -- Previous test plan archived → test_plan_20260401_115932.json
+2026-04-01 11:59:32,668 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 11:59:32,678 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 11:59:32,679 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 11:59:39,903 [INFO] planner -- AI response received — 7617 characters
+2026-04-01 11:59:39,907 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 11:59:39,908 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether redirect occurs after successful login
+2026-04-01 11:59:39,909 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 11:59:39,909 [INFO] planner -- AI contributed 9 tests
+2026-04-01 11:59:39,910 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 11:59:39,910 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 11:59:39,911 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-04-01 11:59:39,915 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 11:59:39,915 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 11:59:40,028 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(11).xlsx
+2026-04-01 12:30:42,124 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 12:30:42,125 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 12:30:44,374 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 12:35:54,276 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 12:35:54,276 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 12:35:54,276 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 12:35:54,283 [INFO] planner -- Previous test plan archived → test_plan_20260401_123554.json
+2026-04-01 12:35:54,284 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 12:35:54,287 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 12:35:54,287 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 12:35:59,362 [INFO] planner -- AI response received — 7238 characters
+2026-04-01 12:35:59,374 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 12:35:59,382 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 12:35:59,383 [INFO] planner -- AI contributed 9 tests
+2026-04-01 12:35:59,383 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 12:35:59,384 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 12:35:59,384 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-04-01 12:35:59,389 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 12:35:59,390 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 12:35:59,452 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(12).xlsx
+2026-04-01 12:59:33,564 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 12:59:33,565 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 12:59:36,551 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 13:03:47,592 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 13:03:47,595 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 13:03:47,603 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 13:03:47,629 [INFO] planner -- Previous test plan archived → test_plan_20260401_130347.json
+2026-04-01 13:03:47,629 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 13:03:47,633 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 13:03:47,634 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 13:03:52,894 [INFO] planner -- AI response received — 7837 characters
+2026-04-01 13:03:52,906 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 13:03:52,914 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-04-01 13:03:52,915 [INFO] planner -- AI contributed 10 tests
+2026-04-01 13:03:52,917 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 13:03:52,917 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 13:03:52,918 [INFO] planner -- Final plan: 15 tests — 13 negative/validation first, 2 positive last (global order enforced)
+2026-04-01 13:03:52,930 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:03:52,930 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:03:53,017 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(13).xlsx
+2026-04-01 13:05:07,790 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 13:05:07,790 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 13:06:27,114 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (79.32s)
+2026-04-01 13:06:27,116 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (79.32s)
+2026-04-01 13:07:14,686 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 13:07:14,686 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 13:07:16,636 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 13:10:49,909 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 13:10:49,910 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 13:10:49,913 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 13:10:49,917 [INFO] planner -- Previous test plan archived → test_plan_20260401_131049.json
+2026-04-01 13:10:49,917 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 13:10:49,920 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 13:10:49,920 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 13:10:54,429 [INFO] planner -- AI response received — 7993 characters
+2026-04-01 13:10:54,432 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 13:10:54,434 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-04-01 13:10:54,434 [INFO] planner -- AI contributed 10 tests
+2026-04-01 13:10:54,435 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 13:10:54,435 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 13:10:54,435 [INFO] planner -- Final plan: 15 tests — 13 negative/validation first, 2 positive last (global order enforced)
+2026-04-01 13:10:54,439 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:10:54,440 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:10:54,517 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(14).xlsx
+2026-04-01 13:13:01,395 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 13:13:01,395 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 13:14:20,179 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (78.77s)
+2026-04-01 13:14:20,179 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (78.77s)
+2026-04-01 13:15:39,195 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether empty Email/ Mobile Number field (79.02s)
+2026-04-01 13:15:39,195 [INFO] executor -- [PASS] AI-004 -- To verify whether empty Email/ Mobile Number field (79.02s)
+2026-04-01 13:16:24,366 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty password field (45.16s)
+2026-04-01 13:16:24,366 [INFO] executor -- [PASS] AI-005 -- To verify whether empty password field (45.16s)
+2026-04-01 13:17:09,888 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether both empty Email/ Mobile Number and p (45.51s)
+2026-04-01 13:17:09,888 [INFO] executor -- [PASS] AI-006 -- To verify whether both empty Email/ Mobile Number and password fields (45.51s)
+2026-04-01 13:17:56,374 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether locked account (46.46s)
+2026-04-01 13:17:56,374 [INFO] executor -- [PASS] AI-007 -- To verify whether locked account (46.46s)
+2026-04-01 13:18:42,775 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether unregistered Email/ Mobile Number (46.4s)
+2026-04-01 13:18:42,775 [INFO] executor -- [PASS] AI-008 -- To verify whether unregistered Email/ Mobile Number (46.4s)
+2026-04-01 13:19:06,493 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (23.7s)
+2026-04-01 13:19:06,493 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (23.7s)
+2026-04-01 13:20:24,904 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (78.4s)
+2026-04-01 13:20:24,904 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (78.4s)
+2026-04-01 13:21:11,369 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Login button is required (46.46s)
+2026-04-01 13:21:11,369 [INFO] executor -- [PASS] AI-002 -- To verify whether Login button is required (46.46s)
+2026-04-01 13:21:34,264 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (22.88s)
+2026-04-01 13:21:34,265 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (22.88s)
+2026-04-01 13:21:57,169 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (22.9s)
+2026-04-01 13:21:57,169 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.9s)
+2026-04-01 13:22:20,046 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (22.86s)
+2026-04-01 13:22:20,046 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (22.86s)
+2026-04-01 13:22:53,383 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (33.32s)
+2026-04-01 13:22:53,383 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (33.32s)
+2026-04-01 13:23:28,528 [INFO] result_logger -- [31m[FAIL][0m AI-009 -- To verify whether redirect after successful login (35.02s)
+2026-04-01 13:23:28,528 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-04-01 13:23:28,639 [INFO] executor -- Screenshot → screenshots\FAIL_AI-009.png
+2026-04-01 13:23:28,639 [INFO] executor -- [FAIL] AI-009 -- To verify whether redirect after successful login (35.02s)
+2026-04-01 13:23:28,639 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-04-01 13:24:03,788 [INFO] result_logger -- [31m[FAIL][0m AI-010 -- To verify whether session persistence after login (35.05s)
+2026-04-01 13:24:03,788 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-04-01 13:24:03,887 [INFO] executor -- Screenshot → screenshots\FAIL_AI-010.png
+2026-04-01 13:24:03,887 [INFO] executor -- [FAIL] AI-010 -- To verify whether session persistence after login (35.05s)
+2026-04-01 13:24:03,887 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-04-01 13:24:05,290 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-04-01 13:26:03,977 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-04-01 13:26:03,981 [INFO] result_logger -- TOTAL:15  PASS:13  FAIL:2  SKIP:0  (782.58s)
+2026-04-01 13:26:04,067 [INFO] report_builder -- Excel saved → OUTPUT_dummy_qa-nerdpeople_login(3).xlsx
+2026-04-01 13:34:45,399 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 13:34:45,399 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 13:34:48,535 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 13:39:22,687 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 13:39:22,687 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 13:39:22,689 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 13:39:22,693 [INFO] planner -- Previous test plan archived → test_plan_20260401_133922.json
+2026-04-01 13:39:22,694 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 13:39:22,698 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 13:39:22,699 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 13:39:29,096 [INFO] planner -- AI response received — 7238 characters
+2026-04-01 13:39:29,112 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 13:39:29,112 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 13:39:29,112 [INFO] planner -- AI contributed 9 tests
+2026-04-01 13:39:29,112 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 13:39:29,112 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 13:39:29,112 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-04-01 13:39:29,119 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:39:29,120 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:39:29,179 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(15).xlsx
+2026-04-01 13:43:52,137 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 13:43:52,137 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 13:43:55,336 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 13:47:11,760 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 13:47:11,760 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 13:47:11,777 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 13:47:11,811 [INFO] planner -- Previous test plan archived → test_plan_20260401_134711.json
+2026-04-01 13:47:11,817 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 13:47:11,830 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 13:47:11,830 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 13:47:18,549 [INFO] planner -- AI response received — 7657 characters
+2026-04-01 13:47:18,549 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 13:47:18,558 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-04-01 13:47:18,558 [INFO] planner -- AI contributed 10 tests
+2026-04-01 13:47:18,558 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 13:47:18,558 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 13:47:18,558 [INFO] planner -- Final plan: 15 tests — 14 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 13:47:18,566 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:47:18,566 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:47:18,762 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(16).xlsx
+2026-04-01 13:52:56,297 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 13:52:56,298 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 13:52:59,485 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 13:57:35,826 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 13:57:35,828 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 13:57:35,832 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 13:57:35,850 [INFO] planner -- Previous test plan archived → test_plan_20260401_135735.json
+2026-04-01 13:57:35,853 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 13:57:35,863 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 13:57:35,866 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 13:57:44,966 [INFO] planner -- AI response received — 6441 characters
+2026-04-01 13:57:44,973 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 13:57:44,978 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-04-01 13:57:44,978 [INFO] planner -- AI contributed 8 tests
+2026-04-01 13:57:44,978 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 13:57:44,978 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 13:57:44,978 [INFO] planner -- Final plan: 13 tests — 12 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 13:57:44,987 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 13:57:44,987 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 14:02:10,163 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 14:02:10,169 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 14:02:14,695 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 14:05:29,785 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 14:05:29,789 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 14:05:29,792 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 14:05:29,800 [INFO] planner -- Previous test plan archived → test_plan_20260401_140529.json
+2026-04-01 14:05:29,805 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 14:05:29,813 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 14:05:29,815 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 14:05:39,530 [INFO] planner -- AI response received — 7206 characters
+2026-04-01 14:05:39,542 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 14:05:39,555 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 14:05:39,557 [INFO] planner -- AI contributed 9 tests
+2026-04-01 14:05:39,561 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 14:05:39,562 [DEBUG] planner -- Duplicate skipped: To verify whether Email/ Mobile Number field accepts empty value
+2026-04-01 14:05:39,564 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 14:05:39,570 [INFO] planner -- Final plan: 13 tests — 11 negative/validation first, 2 positive last (global order enforced)
+2026-04-01 14:05:39,592 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 14:05:39,594 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 14:05:39,820 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(17).xlsx
+2026-04-01 14:46:19,229 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 14:46:19,229 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 14:46:22,518 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 15:01:27,027 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 15:01:27,027 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 15:01:30,135 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 15:01:30,147 [INFO] ui_scanner -- Navigating to: https://books.toscrape.com/
+2026-04-01 15:01:32,365 [INFO] ui_scanner -- Page title: 'All products | Books to Scrape - Sandbox'
+2026-04-01 15:01:32,365 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 15:01:34,696 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-04-01 15:01:34,696 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-04-01 15:02:44,183 [INFO] ui_scanner -- Found 135 raw elements
+2026-04-01 15:02:44,183 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-04-01 15:02:44,183 [INFO] ui_scanner -- Phase 1 scan complete in 74.04s — 135 elements, screen=LOGIN_SCREEN
+2026-04-01 15:02:44,183 [INFO] locator_extractor -- Locator extraction complete — 135 elements enriched
+2026-04-01 15:02:44,254 [INFO] bs4_verifier -- BS4 verification: 135 kept, 0 removed
+2026-04-01 15:02:44,254 [INFO] element_classifier -- Element classification complete
+2026-04-01 15:02:44,254 [INFO] ui_validator -- Deduplication: 78 unique, 57 duplicates removed
+2026-04-01 15:02:44,304 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 15:02:44,304 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 15:02:44,304 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 78
+2026-04-01 15:02:46,268 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:02:46,521 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-04-01 15:02:46,719 [INFO] site_crawler --    [TIMING] driver.get(): 0.16s
+2026-04-01 15:02:46,875 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:02:47,078 [INFO] site_crawler --    [TIMING] detect_screen: 0.06s
+2026-04-01 15:02:47,098 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 94 links
+2026-04-01 15:02:47,098 [INFO] site_crawler --    [TIMING] TOTAL for page 1: 0.53s
+2026-04-01 15:02:47,738 [INFO] site_crawler --    [TIMING] driver.get(): 0.64s
+2026-04-01 15:02:47,896 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:02:48,119 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:02:48,167 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 94 links
+2026-04-01 15:02:48,171 [INFO] site_crawler --    [TIMING] TOTAL for page 2: 1.07s
+2026-04-01 15:02:48,803 [INFO] site_crawler --    [TIMING] driver.get(): 0.63s
+2026-04-01 15:02:48,957 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:02:49,150 [INFO] site_crawler --    [TIMING] detect_screen: 0.07s
+2026-04-01 15:02:49,179 [INFO] site_crawler --    [TIMING] collect_links: 0.03s, found 94 links
+2026-04-01 15:02:49,179 [INFO] site_crawler --    [TIMING] TOTAL for page 3: 1.00s
+2026-04-01 15:02:50,546 [INFO] site_crawler --    [TIMING] driver.get(): 1.36s
+2026-04-01 15:02:50,699 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:02:50,952 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:02:50,983 [INFO] site_crawler --    [TIMING] collect_links: 0.03s, found 76 links
+2026-04-01 15:02:50,985 [INFO] site_crawler --    [TIMING] TOTAL for page 4: 1.80s
+2026-04-01 15:02:54,302 [INFO] site_crawler --    [TIMING] driver.get(): 3.31s
+2026-04-01 15:02:54,459 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:02:54,684 [INFO] site_crawler --    [TIMING] detect_screen: 0.07s
+2026-04-01 15:02:54,709 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 95 links
+2026-04-01 15:02:54,714 [INFO] site_crawler --    [TIMING] TOTAL for page 5: 3.73s
+2026-04-01 15:02:56,909 [INFO] site_crawler --    [TIMING] driver.get(): 2.20s
+2026-04-01 15:02:57,064 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:02:57,357 [INFO] site_crawler --    [TIMING] detect_screen: 0.07s
+2026-04-01 15:02:57,388 [INFO] site_crawler --    [TIMING] collect_links: 0.03s, found 95 links
+2026-04-01 15:02:57,391 [INFO] site_crawler --    [TIMING] TOTAL for page 6: 2.67s
+2026-04-01 15:02:59,564 [INFO] site_crawler --    [TIMING] driver.get(): 2.17s
+2026-04-01 15:02:59,719 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:03:00,075 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:03:00,102 [INFO] site_crawler --    [TIMING] collect_links: 0.03s, found 95 links
+2026-04-01 15:03:00,107 [INFO] site_crawler --    [TIMING] TOTAL for page 7: 2.72s
+2026-04-01 15:03:02,280 [INFO] site_crawler --    [TIMING] driver.get(): 2.17s
+2026-04-01 15:03:02,438 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:02,813 [INFO] site_crawler --    [TIMING] detect_screen: 0.14s
+2026-04-01 15:03:02,864 [INFO] site_crawler --    [TIMING] collect_links: 0.04s, found 92 links
+2026-04-01 15:03:02,867 [INFO] site_crawler --    [TIMING] TOTAL for page 8: 2.76s
+2026-04-01 15:03:04,261 [INFO] site_crawler --    [TIMING] driver.get(): 1.39s
+2026-04-01 15:03:04,417 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:04,623 [INFO] site_crawler --    [TIMING] detect_screen: 0.09s
+2026-04-01 15:03:04,671 [INFO] site_crawler --    [TIMING] collect_links: 0.04s, found 76 links
+2026-04-01 15:03:04,675 [INFO] site_crawler --    [TIMING] TOTAL for page 9: 1.81s
+2026-04-01 15:03:06,657 [INFO] site_crawler --    [TIMING] driver.get(): 1.98s
+2026-04-01 15:03:06,812 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:07,070 [INFO] site_crawler --    [TIMING] detect_screen: 0.12s
+2026-04-01 15:03:07,122 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 95 links
+2026-04-01 15:03:07,122 [INFO] site_crawler --    [TIMING] TOTAL for page 10: 2.45s
+2026-04-01 15:03:08,011 [INFO] site_crawler --    [TIMING] driver.get(): 0.89s
+2026-04-01 15:03:08,167 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:03:08,488 [INFO] site_crawler --    [TIMING] detect_screen: 0.15s
+2026-04-01 15:03:08,524 [INFO] site_crawler --    [TIMING] collect_links: 0.04s, found 88 links
+2026-04-01 15:03:08,524 [INFO] site_crawler --    [TIMING] TOTAL for page 11: 1.40s
+2026-04-01 15:03:09,314 [INFO] site_crawler --    [TIMING] driver.get(): 0.79s
+2026-04-01 15:03:09,469 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:03:09,704 [INFO] site_crawler --    [TIMING] detect_screen: 0.12s
+2026-04-01 15:03:09,757 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 95 links
+2026-04-01 15:03:09,766 [INFO] site_crawler --    [TIMING] TOTAL for page 12: 1.24s
+2026-04-01 15:03:10,674 [INFO] site_crawler --    [TIMING] driver.get(): 0.90s
+2026-04-01 15:03:10,831 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:11,096 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:03:11,140 [INFO] site_crawler --    [TIMING] collect_links: 0.04s, found 95 links
+2026-04-01 15:03:11,140 [INFO] site_crawler --    [TIMING] TOTAL for page 13: 1.37s
+2026-04-01 15:03:11,763 [INFO] site_crawler --    [TIMING] driver.get(): 0.62s
+2026-04-01 15:03:11,927 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:12,159 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:03:12,205 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 68 links
+2026-04-01 15:03:12,205 [INFO] site_crawler --    [TIMING] TOTAL for page 14: 1.06s
+2026-04-01 15:03:13,097 [INFO] site_crawler --    [TIMING] driver.get(): 0.89s
+2026-04-01 15:03:13,255 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:13,536 [INFO] site_crawler --    [TIMING] detect_screen: 0.11s
+2026-04-01 15:03:13,589 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 95 links
+2026-04-01 15:03:13,589 [INFO] site_crawler --    [TIMING] TOTAL for page 15: 1.38s
+2026-04-01 15:03:14,270 [INFO] site_crawler --    [TIMING] driver.get(): 0.67s
+2026-04-01 15:03:14,428 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:14,788 [INFO] site_crawler --    [TIMING] detect_screen: 0.13s
+2026-04-01 15:03:14,841 [INFO] site_crawler --    [TIMING] collect_links: 0.05s, found 80 links
+2026-04-01 15:03:14,843 [INFO] site_crawler --    [TIMING] TOTAL for page 16: 1.25s
+2026-04-01 15:03:15,769 [INFO] site_crawler --    [TIMING] driver.get(): 0.92s
+2026-04-01 15:03:15,929 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:16,128 [INFO] site_crawler --    [TIMING] detect_screen: 0.04s
+2026-04-01 15:03:16,145 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 95 links
+2026-04-01 15:03:16,145 [INFO] site_crawler --    [TIMING] TOTAL for page 17: 1.30s
+2026-04-01 15:03:16,993 [INFO] site_crawler --    [TIMING] driver.get(): 0.85s
+2026-04-01 15:03:17,148 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:03:17,490 [INFO] site_crawler --    [TIMING] detect_screen: 0.14s
+2026-04-01 15:03:17,556 [INFO] site_crawler --    [TIMING] collect_links: 0.06s, found 86 links
+2026-04-01 15:03:17,556 [INFO] site_crawler --    [TIMING] TOTAL for page 18: 1.41s
+2026-04-01 15:03:18,189 [INFO] site_crawler --    [TIMING] driver.get(): 0.63s
+2026-04-01 15:03:18,344 [INFO] site_crawler --    [TIMING] Page load: 0.16s
+2026-04-01 15:03:18,536 [INFO] site_crawler --    [TIMING] detect_screen: 0.06s
+2026-04-01 15:03:18,559 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 64 links
+2026-04-01 15:03:18,559 [INFO] site_crawler --    [TIMING] TOTAL for page 19: 1.00s
+2026-04-01 15:03:19,472 [INFO] site_crawler --    [TIMING] driver.get(): 0.91s
+2026-04-01 15:03:19,624 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 15:03:19,867 [INFO] site_crawler --    [TIMING] detect_screen: 0.09s
+2026-04-01 15:03:19,903 [INFO] site_crawler --    [TIMING] collect_links: 0.03s, found 95 links
+2026-04-01 15:03:19,903 [INFO] site_crawler --    [TIMING] TOTAL for page 20: 1.34s
+2026-04-01 15:03:19,909 [INFO] site_crawler -- [TIMING SUMMARY] Total crawl time: 33.88s for 20 pages (1.69s per page)
+2026-04-01 15:04:46,110 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 15:04:46,112 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 15:04:46,118 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 15:04:46,142 [INFO] planner -- Previous test plan archived → test_plan_20260401_150446.json
+2026-04-01 15:04:46,148 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 15:04:46,177 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 15:04:46,180 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 15:04:56,600 [INFO] planner -- AI response received — 6892 characters
+2026-04-01 15:04:56,605 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 15:04:56,610 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 15:04:56,610 [INFO] planner -- AI contributed 7 tests
+2026-04-01 15:04:56,610 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 15:04:56,610 [INFO] planner -- Final plan: 8 tests — 7 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 15:04:56,615 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 15:04:56,615 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 15:04:56,778 [INFO] report_builder -- Excel saved → INPUT_New0.1_books_home.xlsx
+2026-04-01 15:24:53,742 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 15:24:53,742 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 15:24:56,411 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 15:31:07,172 [INFO] ui_scanner -- Navigating to: https://qa-nerdpeople.technerdssolutions.com/account/login
+2026-04-01 15:31:08,237 [INFO] ui_scanner -- Page title: 'NerdPeople'
+2026-04-01 15:31:08,238 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 15:31:10,323 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-04-01 15:31:10,324 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-04-01 15:31:22,042 [INFO] ui_scanner -- Found 7 raw elements
+2026-04-01 15:31:22,042 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-04-01 15:31:22,043 [INFO] ui_scanner -- Phase 1 scan complete in 14.87s — 7 elements, screen=LOGIN_SCREEN
+2026-04-01 15:31:22,043 [INFO] locator_extractor -- Locator extraction complete — 7 elements enriched
+2026-04-01 15:31:22,073 [INFO] bs4_verifier -- BS4 verification: 7 kept, 0 removed
+2026-04-01 15:31:22,073 [INFO] element_classifier -- Element classification complete
+2026-04-01 15:31:22,073 [INFO] ui_validator -- Deduplication: 7 unique, 0 duplicates removed
+2026-04-01 15:31:22,087 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 15:31:22,087 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 15:31:22,087 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 7
+2026-04-01 15:31:22,088 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 15:31:22,088 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 15:31:22,090 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 15:31:22,092 [INFO] planner -- Previous test plan archived → test_plan_20260401_153122.json
+2026-04-01 15:31:22,092 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 15:31:22,096 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 15:31:22,097 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 15:31:28,040 [INFO] planner -- AI response received — 7443 characters
+2026-04-01 15:31:28,045 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 15:31:28,048 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 15:31:28,048 [INFO] planner -- AI contributed 9 tests
+2026-04-01 15:31:28,049 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 15:31:28,049 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 15:31:28,050 [INFO] planner -- Final plan: 14 tests — 12 negative/validation first, 2 positive last (global order enforced)
+2026-04-01 15:31:28,055 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 15:31:28,056 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 15:31:28,114 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(18).xlsx
+2026-04-01 16:05:29,099 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:05:29,099 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:05:31,141 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:05:31,146 [INFO] ui_scanner -- Navigating to: https://books.toscrape.com/
+2026-04-01 16:05:33,279 [INFO] ui_scanner -- Page title: 'All products | Books to Scrape - Sandbox'
+2026-04-01 16:05:33,279 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 16:05:35,424 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-04-01 16:05:35,424 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-04-01 16:06:21,091 [INFO] ui_scanner -- Found 135 raw elements
+2026-04-01 16:06:21,092 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-04-01 16:06:21,092 [INFO] ui_scanner -- Phase 1 scan complete in 49.95s — 135 elements, screen=LOGIN_SCREEN
+2026-04-01 16:06:21,096 [INFO] locator_extractor -- Locator extraction complete — 135 elements enriched
+2026-04-01 16:06:21,146 [INFO] bs4_verifier -- BS4 verification: 135 kept, 0 removed
+2026-04-01 16:06:21,147 [INFO] element_classifier -- Element classification complete
+2026-04-01 16:06:21,148 [INFO] ui_validator -- Deduplication: 78 unique, 57 duplicates removed
+2026-04-01 16:06:21,182 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:06:21,183 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:06:21,183 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 78
+2026-04-01 16:06:24,519 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:24,772 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-04-01 16:06:24,832 [INFO] site_crawler --    [TIMING] driver.get(): 0.04s
+2026-04-01 16:06:24,984 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:25,120 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:06:25,134 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 94 links
+2026-04-01 16:06:25,134 [INFO] site_crawler --    [TIMING] TOTAL for page 1: 0.35s
+2026-04-01 16:06:25,624 [INFO] site_crawler --    [TIMING] driver.get(): 0.49s
+2026-04-01 16:06:25,776 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:25,941 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:25,954 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 94 links
+2026-04-01 16:06:25,954 [INFO] site_crawler --    [TIMING] TOTAL for page 2: 0.82s
+2026-04-01 16:06:26,457 [INFO] site_crawler --    [TIMING] driver.get(): 0.50s
+2026-04-01 16:06:26,609 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:26,907 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:26,919 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 94 links
+2026-04-01 16:06:26,919 [INFO] site_crawler --    [TIMING] TOTAL for page 3: 0.96s
+2026-04-01 16:06:28,132 [INFO] site_crawler --    [TIMING] driver.get(): 1.21s
+2026-04-01 16:06:28,285 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:28,477 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:28,487 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 76 links
+2026-04-01 16:06:28,488 [INFO] site_crawler --    [TIMING] TOTAL for page 4: 1.57s
+2026-04-01 16:06:30,399 [INFO] site_crawler --    [TIMING] driver.get(): 1.91s
+2026-04-01 16:06:30,551 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:30,809 [INFO] site_crawler --    [TIMING] detect_screen: 0.06s
+2026-04-01 16:06:30,823 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:30,823 [INFO] site_crawler --    [TIMING] TOTAL for page 5: 2.33s
+2026-04-01 16:06:32,754 [INFO] site_crawler --    [TIMING] driver.get(): 1.93s
+2026-04-01 16:06:32,906 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:33,114 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:06:33,125 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:33,125 [INFO] site_crawler --    [TIMING] TOTAL for page 6: 2.30s
+2026-04-01 16:06:35,040 [INFO] site_crawler --    [TIMING] driver.get(): 1.91s
+2026-04-01 16:06:35,193 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:35,418 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:06:35,429 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:35,429 [INFO] site_crawler --    [TIMING] TOTAL for page 7: 2.30s
+2026-04-01 16:06:37,343 [INFO] site_crawler --    [TIMING] driver.get(): 1.91s
+2026-04-01 16:06:37,498 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:37,746 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:37,757 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 92 links
+2026-04-01 16:06:37,758 [INFO] site_crawler --    [TIMING] TOTAL for page 8: 2.33s
+2026-04-01 16:06:38,984 [INFO] site_crawler --    [TIMING] driver.get(): 1.23s
+2026-04-01 16:06:39,137 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:39,310 [INFO] site_crawler --    [TIMING] detect_screen: 0.04s
+2026-04-01 16:06:39,321 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 76 links
+2026-04-01 16:06:39,321 [INFO] site_crawler --    [TIMING] TOTAL for page 9: 1.56s
+2026-04-01 16:06:41,240 [INFO] site_crawler --    [TIMING] driver.get(): 1.92s
+2026-04-01 16:06:41,393 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:41,639 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:41,650 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:41,650 [INFO] site_crawler --    [TIMING] TOTAL for page 10: 2.33s
+2026-04-01 16:06:43,323 [INFO] site_crawler --    [TIMING] driver.get(): 1.67s
+2026-04-01 16:06:43,475 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:43,655 [INFO] site_crawler --    [TIMING] detect_screen: 0.04s
+2026-04-01 16:06:43,665 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 88 links
+2026-04-01 16:06:43,667 [INFO] site_crawler --    [TIMING] TOTAL for page 11: 2.02s
+2026-04-01 16:06:45,616 [INFO] site_crawler --    [TIMING] driver.get(): 1.95s
+2026-04-01 16:06:45,772 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:45,963 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:06:45,975 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:45,975 [INFO] site_crawler --    [TIMING] TOTAL for page 12: 2.31s
+2026-04-01 16:06:47,965 [INFO] site_crawler --    [TIMING] driver.get(): 1.99s
+2026-04-01 16:06:48,117 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:48,270 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:06:48,281 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:06:48,281 [INFO] site_crawler --    [TIMING] TOTAL for page 13: 2.31s
+2026-04-01 16:06:49,239 [INFO] site_crawler --    [TIMING] driver.get(): 0.96s
+2026-04-01 16:06:49,392 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:49,690 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:49,705 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 68 links
+2026-04-01 16:06:49,706 [INFO] site_crawler --    [TIMING] TOTAL for page 14: 1.42s
+2026-04-01 16:06:51,662 [INFO] site_crawler --    [TIMING] driver.get(): 1.95s
+2026-04-01 16:06:51,816 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:52,027 [INFO] site_crawler --    [TIMING] detect_screen: 0.06s
+2026-04-01 16:06:52,052 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 95 links
+2026-04-01 16:06:52,052 [INFO] site_crawler --    [TIMING] TOTAL for page 15: 2.35s
+2026-04-01 16:06:53,298 [INFO] site_crawler --    [TIMING] driver.get(): 1.24s
+2026-04-01 16:06:53,451 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:53,661 [INFO] site_crawler --    [TIMING] detect_screen: 0.10s
+2026-04-01 16:06:53,698 [INFO] site_crawler --    [TIMING] collect_links: 0.04s, found 80 links
+2026-04-01 16:06:53,698 [INFO] site_crawler --    [TIMING] TOTAL for page 16: 1.65s
+2026-04-01 16:06:55,424 [INFO] site_crawler --    [TIMING] driver.get(): 1.72s
+2026-04-01 16:06:55,578 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:55,893 [INFO] site_crawler --    [TIMING] detect_screen: 0.08s
+2026-04-01 16:06:55,910 [INFO] site_crawler --    [TIMING] collect_links: 0.02s, found 95 links
+2026-04-01 16:06:55,911 [INFO] site_crawler --    [TIMING] TOTAL for page 17: 2.21s
+2026-04-01 16:06:57,419 [INFO] site_crawler --    [TIMING] driver.get(): 1.51s
+2026-04-01 16:06:57,573 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:57,772 [INFO] site_crawler --    [TIMING] detect_screen: 0.05s
+2026-04-01 16:06:57,787 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 86 links
+2026-04-01 16:06:57,788 [INFO] site_crawler --    [TIMING] TOTAL for page 18: 1.88s
+2026-04-01 16:06:58,520 [INFO] site_crawler --    [TIMING] driver.get(): 0.73s
+2026-04-01 16:06:58,672 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:06:58,885 [INFO] site_crawler --    [TIMING] detect_screen: 0.04s
+2026-04-01 16:06:58,896 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 64 links
+2026-04-01 16:06:58,896 [INFO] site_crawler --    [TIMING] TOTAL for page 19: 1.11s
+2026-04-01 16:07:00,868 [INFO] site_crawler --    [TIMING] driver.get(): 1.97s
+2026-04-01 16:07:01,022 [INFO] site_crawler --    [TIMING] Page load: 0.15s
+2026-04-01 16:07:01,192 [INFO] site_crawler --    [TIMING] detect_screen: 0.03s
+2026-04-01 16:07:01,206 [INFO] site_crawler --    [TIMING] collect_links: 0.01s, found 95 links
+2026-04-01 16:07:01,206 [INFO] site_crawler --    [TIMING] TOTAL for page 20: 2.31s
+2026-04-01 16:07:01,207 [INFO] site_crawler -- [TIMING SUMMARY] Total crawl time: 36.90s for 20 pages (1.85s per page)
+2026-04-01 16:07:27,264 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 16:07:27,265 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 16:07:27,272 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 16:07:27,286 [INFO] planner -- Previous test plan archived → test_plan_20260401_160727.json
+2026-04-01 16:07:27,293 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 16:07:27,309 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:07:27,310 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 16:07:32,644 [INFO] planner -- AI response received — 7340 characters
+2026-04-01 16:07:32,648 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:07:32,653 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-04-01 16:07:32,654 [INFO] planner -- AI contributed 8 tests
+2026-04-01 16:07:32,655 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 16:07:32,655 [INFO] planner -- Final plan: 9 tests — 8 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:07:32,661 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:07:32,662 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:07:32,731 [INFO] report_builder -- Excel saved → INPUT_dummy_books_home.xlsx
+2026-04-01 16:15:54,287 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:15:54,288 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:15:56,257 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:16:17,769 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 16:16:17,770 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 16:16:17,774 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 16:16:17,782 [INFO] planner -- Previous test plan archived → test_plan_20260401_161617.json
+2026-04-01 16:16:17,784 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 16:16:17,797 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:16:17,799 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 16:16:22,891 [INFO] planner -- AI response received — 6892 characters
+2026-04-01 16:16:22,897 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:16:22,901 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 16:16:22,903 [INFO] planner -- AI contributed 7 tests
+2026-04-01 16:16:22,903 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 16:16:22,906 [INFO] planner -- Final plan: 8 tests — 7 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:16:22,913 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:16:22,913 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:16:22,969 [INFO] report_builder -- Excel saved → INPUT_Dummy_books_home(2).xlsx
+2026-04-01 16:23:22,738 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:23:22,738 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:23:25,375 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:25:00,858 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:25:00,859 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:25:03,482 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:25:27,154 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 16:25:27,156 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 16:25:27,159 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 16:25:27,164 [INFO] planner -- Previous test plan archived → test_plan_20260401_162527.json
+2026-04-01 16:25:27,165 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 16:25:27,175 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:25:27,175 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 16:25:32,190 [INFO] planner -- AI response received — 6878 characters
+2026-04-01 16:25:32,192 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:25:32,194 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 16:25:32,194 [INFO] planner -- AI contributed 7 tests
+2026-04-01 16:25:32,194 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 16:25:32,195 [INFO] planner -- Final plan: 8 tests — 7 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:25:32,198 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:25:32,199 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:25:32,253 [INFO] report_builder -- Excel saved → INPUT_new.nerd_books_home.xlsx
+2026-04-01 16:33:12,858 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:33:12,859 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:33:14,816 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:33:27,734 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 16:33:27,734 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 16:33:27,737 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 16:33:27,742 [INFO] planner -- Previous test plan archived → test_plan_20260401_163327.json
+2026-04-01 16:33:27,744 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 16:33:27,749 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:33:27,749 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 16:33:33,591 [INFO] planner -- AI response received — 6878 characters
+2026-04-01 16:33:33,593 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:33:33,596 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 16:33:33,596 [INFO] planner -- AI contributed 7 tests
+2026-04-01 16:33:33,596 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 16:33:33,597 [INFO] planner -- Final plan: 8 tests — 7 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:33:33,600 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:33:33,600 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:33:33,651 [INFO] report_builder -- Excel saved → INPUT_new_nerd_books_home.xlsx
+2026-04-01 16:33:45,489 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 16:33:45,490 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 16:34:41,457 [INFO] result_logger -- [31m[FAIL][0m AI-002 -- To verify whether login with wrong password is unsucces (55.77s)
+2026-04-01 16:34:41,457 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter email as 'test@example.com' in the email field
+2026-04-01 16:34:41,614 [INFO] executor -- Screenshot → screenshots\FAIL_AI-002.png
+2026-04-01 16:34:41,614 [INFO] executor -- [FAIL] AI-002 -- To verify whether login with wrong password is unsuccessful (55.77s)
+2026-04-01 16:34:41,616 [ERROR] executor --        -> Could not find input field for step: 2. Enter email as 'test@example.com' in the email field
+2026-04-01 16:35:19,217 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:35:19,218 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:35:21,039 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:35:21,778 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:35:21,779 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:35:23,824 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:35:25,017 [INFO] ui_scanner -- Navigating to: https://books.toscrape.com/index.html
+2026-04-01 16:35:25,126 [INFO] ui_scanner -- Page title: 'All products | Books to Scrape - Sandbox'
+2026-04-01 16:35:25,126 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 16:35:26,203 [INFO] element_filter -- Noise filter: 2 kept, 76 removed
+2026-04-01 16:35:26,203 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-04-01 16:35:26,203 [INFO] basic_test_builder -- Deterministic engine: 1 tests generated (1 invalid/validation, 0 positive)
+2026-04-01 16:35:26,213 [INFO] planner -- Previous test plan archived → test_plan_20260401_163526.json
+2026-04-01 16:35:26,213 [INFO] prompt_builder -- DOM compressed: 78 -> 20 elements
+2026-04-01 16:35:26,213 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:35:26,213 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ books.toscrape.com/home
+2026-04-01 16:35:29,663 [INFO] planner -- AI response received — 7456 characters
+2026-04-01 16:35:29,666 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:35:29,668 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether user cannot login with unregistered email
+2026-04-01 16:35:29,669 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 16:35:29,669 [INFO] planner -- AI contributed 7 tests
+2026-04-01 16:35:29,670 [INFO] planner -- Deterministic engine contributed 1 tests
+2026-04-01 16:35:29,670 [INFO] planner -- Final plan: 8 tests — 7 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:35:29,677 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:35:29,678 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:35:29,729 [INFO] report_builder -- Excel saved → INPUT_new_nerd_books_indexhtml.xlsx
+2026-04-01 16:36:38,029 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:36:38,030 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:36:39,931 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:37:52,497 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:37:52,498 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:37:54,430 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:37:55,483 [INFO] ui_scanner -- Navigating to: https://qa-nerdpeople.technerdssolutions.com/account/login
+2026-04-01 16:37:55,746 [INFO] ui_scanner -- Page title: 'NerdPeople'
+2026-04-01 16:37:55,746 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 16:37:57,877 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-04-01 16:37:57,877 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-04-01 16:38:09,432 [INFO] ui_scanner -- Found 7 raw elements
+2026-04-01 16:38:09,433 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-04-01 16:38:09,433 [INFO] ui_scanner -- Phase 1 scan complete in 13.95s — 7 elements, screen=LOGIN_SCREEN
+2026-04-01 16:38:09,433 [INFO] locator_extractor -- Locator extraction complete — 7 elements enriched
+2026-04-01 16:38:09,461 [INFO] bs4_verifier -- BS4 verification: 7 kept, 0 removed
+2026-04-01 16:38:09,461 [INFO] element_classifier -- Element classification complete
+2026-04-01 16:38:09,461 [INFO] ui_validator -- Deduplication: 7 unique, 0 duplicates removed
+2026-04-01 16:38:09,477 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:38:09,477 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:38:09,478 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 7
+2026-04-01 16:38:09,478 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 16:38:09,479 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 16:38:09,480 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 16:38:09,483 [INFO] planner -- Previous test plan archived → test_plan_20260401_163809.json
+2026-04-01 16:38:09,483 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 16:38:09,486 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:38:09,487 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 16:38:14,858 [INFO] planner -- AI response received — 7259 characters
+2026-04-01 16:38:14,864 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:38:14,868 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 16:38:14,869 [INFO] planner -- AI contributed 9 tests
+2026-04-01 16:38:14,869 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 16:38:14,870 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 16:38:14,871 [INFO] planner -- Final plan: 14 tests — 12 negative/validation first, 2 positive last (global order enforced)
+2026-04-01 16:38:14,882 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:38:14,882 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:38:14,954 [INFO] report_builder -- Excel saved → INPUT_new_nerd_qa-nerdpeople_login(2).xlsx
+2026-04-01 16:38:22,352 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:38:22,353 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:38:24,256 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:38:27,662 [INFO] ui_scanner -- Navigating to: https://qa-nerdpeople.technerdssolutions.com/account/login
+2026-04-01 16:38:27,934 [INFO] ui_scanner -- Page title: 'NerdPeople'
+2026-04-01 16:38:27,934 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-04-01 16:38:30,035 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-04-01 16:38:30,035 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-04-01 16:38:41,945 [INFO] ui_scanner -- Found 7 raw elements
+2026-04-01 16:38:41,946 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-04-01 16:38:41,946 [INFO] ui_scanner -- Phase 1 scan complete in 14.28s — 7 elements, screen=LOGIN_SCREEN
+2026-04-01 16:38:41,946 [INFO] locator_extractor -- Locator extraction complete — 7 elements enriched
+2026-04-01 16:38:41,964 [INFO] bs4_verifier -- BS4 verification: 7 kept, 0 removed
+2026-04-01 16:38:41,964 [INFO] element_classifier -- Element classification complete
+2026-04-01 16:38:41,964 [INFO] ui_validator -- Deduplication: 7 unique, 0 duplicates removed
+2026-04-01 16:38:41,981 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:38:41,982 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-04-01 16:38:41,982 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 7
+2026-04-01 16:38:41,983 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 16:38:41,983 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 16:38:41,985 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 16:38:41,987 [INFO] planner -- Previous test plan archived → test_plan_20260401_163841.json
+2026-04-01 16:38:41,988 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 16:38:41,992 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:38:41,993 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 16:38:45,403 [INFO] planner -- AI response received — 7601 characters
+2026-04-01 16:38:45,408 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:38:45,411 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether session persistence after login
+2026-04-01 16:38:45,412 [INFO] schema_validator -- Schema validation passed: 7 tests in 1 suites
+2026-04-01 16:38:45,412 [INFO] planner -- AI contributed 7 tests
+2026-04-01 16:38:45,413 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 16:38:45,414 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 16:38:45,415 [INFO] planner -- Final plan: 12 tests — 11 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 16:38:45,419 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:38:45,420 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:38:45,477 [INFO] report_builder -- Excel saved → INPUT_new_nerd_qa-nerdpeople_login(3).xlsx
+2026-04-01 16:38:53,614 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 16:38:53,614 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 16:39:55,826 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether SQL injection attempts in Email/ Mobi (62.2s)
+2026-04-01 16:39:55,826 [INFO] executor -- [PASS] AI-004 -- To verify whether SQL injection attempts in Email/ Mobile Number field (62.2s)
+2026-04-01 16:42:37,072 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether locked account (161.08s)
+2026-04-01 16:42:37,073 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-04-01 16:42:37,186 [INFO] executor -- Screenshot → screenshots\FAIL_AI-005.png
+2026-04-01 16:42:37,187 [INFO] executor -- [FAIL] AI-005 -- To verify whether locked account (161.08s)
+2026-04-01 16:42:37,188 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-04-01 16:42:37,212 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-04-01 16:45:28,999 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether unregistered Email/ Mobile Number (171.7s)
+2026-04-01 16:45:28,999 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-04-01 16:45:29,110 [INFO] executor -- Screenshot → screenshots\FAIL_AI-006.png
+2026-04-01 16:45:29,110 [INFO] executor -- [FAIL] AI-006 -- To verify whether unregistered Email/ Mobile Number (171.7s)
+2026-04-01 16:45:29,114 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-04-01 16:45:29,136 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-04-01 16:46:03,866 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (34.74s)
+2026-04-01 16:46:03,866 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (34.74s)
+2026-04-01 16:47:22,528 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (78.66s)
+2026-04-01 16:47:22,528 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (78.66s)
+2026-04-01 16:48:43,976 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Password field is required (81.44s)
+2026-04-01 16:48:43,976 [INFO] executor -- [PASS] AI-002 -- To verify whether Password field is required (81.44s)
+2026-04-01 16:50:03,455 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether empty Email/ Mobile Number and Passwo (79.47s)
+2026-04-01 16:50:03,455 [INFO] executor -- [PASS] AI-003 -- To verify whether empty Email/ Mobile Number and Password fields (79.47s)
+2026-04-01 16:50:26,582 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.12s)
+2026-04-01 16:50:26,582 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.12s)
+2026-04-01 16:50:49,530 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (22.94s)
+2026-04-01 16:50:49,530 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.94s)
+2026-04-01 16:51:12,669 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (23.12s)
+2026-04-01 16:51:12,671 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.12s)
+2026-04-01 16:51:46,403 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (33.71s)
+2026-04-01 16:51:46,403 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (33.71s)
+2026-04-01 16:52:48,497 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether redirect after successful login (62.09s)
+2026-04-01 16:52:48,497 [INFO] executor -- [PASS] AI-007 -- To verify whether redirect after successful login (62.09s)
+2026-04-01 16:54:48,579 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-04-01 16:54:48,579 [INFO] result_logger -- TOTAL:12  PASS:10  FAIL:2  SKIP:0  (954.97s)
+2026-04-01 16:54:48,676 [INFO] report_builder -- Excel saved → OUTPUT_new_nerd_qa-nerdpeople_login.xlsx
+2026-04-01 16:59:38,314 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 16:59:38,314 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 16:59:40,266 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 16:59:48,631 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 16:59:48,631 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 16:59:48,633 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 16:59:48,636 [INFO] planner -- Previous test plan archived → test_plan_20260401_165948.json
+2026-04-01 16:59:48,637 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 16:59:48,641 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 16:59:48,642 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 16:59:53,421 [INFO] planner -- AI response received — 7598 characters
+2026-04-01 16:59:53,424 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 16:59:53,425 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether both Email/ Mobile Number and Password fields are empty
+2026-04-01 16:59:53,426 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-04-01 16:59:53,426 [INFO] planner -- AI contributed 8 tests
+2026-04-01 16:59:53,426 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 16:59:53,427 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 16:59:53,427 [INFO] planner -- Final plan: 13 tests — 13 negative/validation first, 0 positive last (global order enforced)
+2026-04-01 16:59:53,432 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:59:53,432 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 16:59:53,540 [INFO] report_builder -- Excel saved → INPUT_new_nerd_qa-nerdpeople_login(4).xlsx
+2026-04-01 17:18:48,701 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 17:18:48,701 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 17:18:52,627 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 17:20:58,720 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 17:20:58,720 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 17:20:58,723 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 17:20:58,725 [INFO] planner -- Previous test plan archived → test_plan_20260401_172058.json
+2026-04-01 17:20:58,726 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 17:20:58,729 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 17:20:58,729 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 17:21:04,579 [INFO] planner -- AI response received — 7281 characters
+2026-04-01 17:21:04,585 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 17:21:04,595 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-04-01 17:21:04,596 [INFO] planner -- AI contributed 9 tests
+2026-04-01 17:21:04,597 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 17:21:04,597 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 17:21:04,598 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-04-01 17:21:04,605 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 17:21:04,606 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 17:21:04,730 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(6).xlsx
+2026-04-01 17:34:09,180 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-04-01 17:34:09,181 [INFO] driver_factory -- Trying Selenium Manager...
+2026-04-01 17:34:11,787 [INFO] driver_factory -- WebDriver started successfully
+2026-04-01 17:35:10,377 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-04-01 17:35:10,379 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-04-01 17:35:10,380 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-04-01 17:35:10,383 [INFO] planner -- Previous test plan archived → test_plan_20260401_173510.json
+2026-04-01 17:35:10,385 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-04-01 17:35:10,389 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-04-01 17:35:10,390 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-04-01 17:35:16,017 [INFO] planner -- AI response received — 7816 characters
+2026-04-01 17:35:16,021 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-04-01 17:35:16,026 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-04-01 17:35:16,026 [INFO] planner -- AI contributed 10 tests
+2026-04-01 17:35:16,027 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-04-01 17:35:16,028 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-04-01 17:35:16,029 [INFO] planner -- Final plan: 15 tests — 14 negative/validation first, 1 positive last (global order enforced)
+2026-04-01 17:35:16,033 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 17:35:16,034 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-04-01 17:35:16,111 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(7).xlsx
+2026-04-01 17:35:35,372 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 17:35:35,375 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-04-01 17:36:54,275 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (78.88s)
+2026-04-01 17:36:54,275 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (78.88s)
+2026-04-01 17:38:13,438 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether empty Email/ Mobile Number field (79.15s)
+2026-04-01 17:38:13,438 [INFO] executor -- [PASS] AI-004 -- To verify whether empty Email/ Mobile Number field (79.15s)
+2026-04-01 17:38:58,977 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty Password field (45.54s)
+2026-04-01 17:38:58,977 [INFO] executor -- [PASS] AI-005 -- To verify whether empty Password field (45.54s)
+2026-04-01 17:40:18,308 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether both Email/ Mobile Number and Passwor (79.33s)
+2026-04-01 17:40:18,308 [INFO] executor -- [PASS] AI-006 -- To verify whether both Email/ Mobile Number and Password fields are empty (79.33s)
+2026-04-01 17:41:04,107 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether wrong Password (45.79s)
+2026-04-01 17:41:04,107 [INFO] executor -- [PASS] AI-007 -- To verify whether wrong Password (45.79s)
+2026-04-01 17:41:50,419 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether locked account (46.31s)
+2026-04-01 17:41:50,419 [INFO] executor -- [PASS] AI-008 -- To verify whether locked account (46.31s)

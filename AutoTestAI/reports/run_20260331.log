@@ -1,0 +1,1362 @@
+2026-03-31 11:19:32,438 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 11:19:32,438 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 11:19:38,549 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 11:23:11,860 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 11:23:11,862 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 11:23:11,863 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 11:23:11,868 [INFO] planner -- Previous test plan archived → test_plan_20260331_112311.json
+2026-03-31 11:23:11,882 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 11:23:11,886 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 11:23:11,888 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 11:23:22,989 [INFO] planner -- AI response received — 7761 characters
+2026-03-31 11:23:23,007 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 11:23:23,017 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-31 11:23:23,019 [INFO] planner -- AI contributed 10 tests
+2026-03-31 11:23:23,019 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 11:23:23,019 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 11:23:23,019 [INFO] planner -- Final plan: 15 tests — 15 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 11:23:23,043 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 11:23:23,046 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 11:23:23,395 [INFO] report_builder -- Excel saved → INPUT_new.nerd_0.6_qa-nerdpeople_login(5).xlsx
+2026-03-31 11:39:39,728 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 11:39:39,729 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 11:40:59,059 [INFO] result_logger -- [32m[PASS][0m TC #07 -- To verify whether SQL injection attempt in Email/ Mobil (79.31s)
+2026-03-31 11:40:59,059 [INFO] executor -- [PASS] TC #07 -- To verify whether SQL injection attempt in Email/ Mobile Number field fails (79.31s)
+2026-03-31 11:41:45,313 [INFO] result_logger -- [32m[PASS][0m TC #08 -- To verify whether SQL injection attempt in Password fie (46.24s)
+2026-03-31 11:41:45,314 [INFO] executor -- [PASS] TC #08 -- To verify whether SQL injection attempt in Password field fails (46.24s)
+2026-03-31 11:42:31,241 [INFO] result_logger -- [32m[PASS][0m TC #09 -- To verify whether Locked account fails (45.91s)
+2026-03-31 11:42:31,241 [INFO] executor -- [PASS] TC #09 -- To verify whether Locked account fails (45.91s)
+2026-03-31 11:43:17,654 [INFO] result_logger -- [32m[PASS][0m TC #10 -- To verify whether Unregistered Email/ Mobile Number fai (46.4s)
+2026-03-31 11:43:17,654 [INFO] executor -- [PASS] TC #10 -- To verify whether Unregistered Email/ Mobile Number fails (46.4s)
+2026-03-31 11:44:03,070 [INFO] result_logger -- [32m[PASS][0m TC #11 -- To verify whether Empty Email/ Mobile Number and Passwo (45.39s)
+2026-03-31 11:44:03,070 [INFO] executor -- [PASS] TC #11 -- To verify whether Empty Email/ Mobile Number and Password fields fail (45.39s)
+2026-03-31 11:44:49,289 [INFO] result_logger -- [32m[PASS][0m TC #12 -- To verify whether Short Password fails (46.21s)
+2026-03-31 11:44:49,289 [INFO] executor -- [PASS] TC #12 -- To verify whether Short Password fails (46.21s)
+2026-03-31 11:45:35,748 [INFO] result_logger -- [32m[PASS][0m TC #13 -- To verify whether All lower case Password fails (46.45s)
+2026-03-31 11:45:35,748 [INFO] executor -- [PASS] TC #13 -- To verify whether All lower case Password fails (46.45s)
+2026-03-31 11:46:00,135 [INFO] result_logger -- [32m[PASS][0m TC #14 -- To verify whether the system restricts login when an in (24.37s)
+2026-03-31 11:46:00,135 [INFO] executor -- [PASS] TC #14 -- To verify whether the system restricts login when an invalid ***** is entered. (24.37s)
+2026-03-31 11:46:34,405 [INFO] result_logger -- [32m[PASS][0m TC #15 -- To verify whether the ***** field restricts input beyon (34.25s)
+2026-03-31 11:46:34,405 [INFO] executor -- [PASS] TC #15 -- To verify whether the ***** field restricts input beyond 64 characters. (34.25s)
+2026-03-31 11:47:53,930 [INFO] result_logger -- [32m[PASS][0m TC #01 -- To verify whether Email/ Mobile Number field is require (79.51s)
+2026-03-31 11:47:53,930 [INFO] executor -- [PASS] TC #01 -- To verify whether Email/ Mobile Number field is required (79.51s)
+2026-03-31 11:48:39,820 [INFO] result_logger -- [32m[PASS][0m TC #02 -- To verify whether Password field is required (45.88s)
+2026-03-31 11:48:39,820 [INFO] executor -- [PASS] TC #02 -- To verify whether Password field is required (45.88s)
+2026-03-31 11:49:15,075 [INFO] result_logger -- [31m[FAIL][0m TC #03 -- To verify whether Login button is required (35.12s)
+2026-03-31 11:49:15,075 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-31 11:49:15,173 [INFO] executor -- Screenshot → screenshots\FAIL_TC__03.png
+2026-03-31 11:49:15,173 [INFO] executor -- [FAIL] TC #03 -- To verify whether Login button is required (35.12s)
+2026-03-31 11:49:15,174 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-31 11:49:38,131 [INFO] result_logger -- [32m[PASS][0m TC #04 -- To verify whether the system shows a validation message (22.95s)
+2026-03-31 11:49:38,131 [INFO] executor -- [PASS] TC #04 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (22.95s)
+2026-03-31 11:50:00,956 [INFO] result_logger -- [32m[PASS][0m TC #05 -- To verify whether the system shows a validation message (22.82s)
+2026-03-31 11:50:00,956 [INFO] executor -- [PASS] TC #05 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.82s)
+2026-03-31 11:50:24,340 [INFO] result_logger -- [32m[PASS][0m TC #06 -- To verify whether the user is restricted from logging i (23.38s)
+2026-03-31 11:50:24,340 [INFO] executor -- [PASS] TC #06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.38s)
+2026-03-31 11:50:24,343 [INFO] result_logger -- [33m[SKIP][0m TC #16 -- Verify whether valid email and valid password has succe (0.0s)
+2026-03-31 11:50:24,361 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 11:50:24,361 [INFO] result_logger -- TOTAL:16  PASS:14  FAIL:1  SKIP:1  (644.62s)
+2026-03-31 11:50:24,475 [INFO] report_builder -- Excel saved → OUTPUT_new.nerd_0.6_qa-nerdpeople_login(3).xlsx
+2026-03-31 12:47:44,859 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 12:47:44,861 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 12:47:50,403 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 12:51:25,039 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 12:51:25,049 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 12:51:25,049 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 12:51:25,056 [INFO] planner -- Previous test plan archived → test_plan_20260331_125125.json
+2026-03-31 12:51:25,061 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 12:51:25,070 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 12:51:25,070 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 12:51:33,957 [INFO] planner -- AI response received — 7577 characters
+2026-03-31 12:51:33,970 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 12:51:33,975 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 12:51:33,975 [INFO] planner -- AI contributed 9 tests
+2026-03-31 12:51:33,975 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 12:51:33,975 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 12:51:33,975 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 12:51:34,002 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 12:51:34,002 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 12:51:34,191 [INFO] report_builder -- Excel saved → INPUT_new_nerd0.6_qa-nerdpeople_login.xlsx
+2026-03-31 13:05:31,088 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 13:05:31,088 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 13:08:20,361 [WARNING] result_logger -- Screenshot failed: HTTPConnectionPool(host='localhost', port=64549): Max retries exceeded with url: /session/9b2a599995e1ec236195917ff941ff27/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000132D3D93710>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-03-31 13:08:20,361 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether SQL injection attempt in Email/ Mobil (152.97s)
+2026-03-31 13:08:20,361 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'test' in Email/ Mobile Number field
+2026-03-31 13:08:36,626 [WARNING] executor -- Screenshot failed: HTTPConnectionPool(host='localhost', port=64549): Max retries exceeded with url: /session/9b2a599995e1ec236195917ff941ff27/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000132D483FF90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2026-03-31 13:08:36,626 [INFO] executor -- [FAIL] AI-004 -- To verify whether SQL injection attempt in Email/ Mobile Number field is blocked (152.97s)
+2026-03-31 13:08:36,626 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'test' in Email/ Mobile Number field
+2026-03-31 13:09:13,229 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 13:09:13,230 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 13:09:16,031 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 13:09:20,702 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59d916]
+	chromedriver!(No symbol) [0x7ff6fe5e8313]
+	chromedriver!(No symbol) [0x7ff6fe61fe92]
+	chromedriver!(No symbol) [0x7ff6fe61a011]
+	chromedriver!(No symbol) [0x7ff6fe6192c3]
+	chromedriver!(No symbol) [0x7ff6fe566565]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!(No symbol) [0x7ff6fe56532a]
+	chromedriver!GetHandleVerifier [0x7ff6fec94b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:20,703 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether wrong password is not allowed (2.74s)
+2026-03-31 13:09:20,704 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'valid text' in Email/ Mobile Number field
+2026-03-31 13:09:20,707 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59d916]
+	chromedriver!(No symbol) [0x7ff6fe5e8313]
+	chromedriver!(No symbol) [0x7ff6fe61fe92]
+	chromedriver!(No symbol) [0x7ff6fe61a011]
+	chromedriver!(No symbol) [0x7ff6fe6192c3]
+	chromedriver!(No symbol) [0x7ff6fe566565]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!(No symbol) [0x7ff6fe56532a]
+	chromedriver!GetHandleVerifier [0x7ff6fec94b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:20,707 [INFO] executor -- [FAIL] AI-005 -- To verify whether wrong password is not allowed (2.74s)
+2026-03-31 13:09:20,708 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'valid text' in Email/ Mobile Number field
+2026-03-31 13:09:22,741 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 13:09:22,741 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 13:09:25,092 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 13:09:30,139 [WARNING] executor -- Navigation warning: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59db2d]
+	chromedriver!(No symbol) [0x7ff6fe588ca2]
+	chromedriver!(No symbol) [0x7ff6fe5af416]
+	chromedriver!(No symbol) [0x7ff6fe6270e0]
+	chromedriver!(No symbol) [0x7ff6fe643482]
+	chromedriver!(No symbol) [0x7ff6fe5e9298]
+	chromedriver!(No symbol) [0x7ff6fe5ea183]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6fe843634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6fe8437e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6fe827e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:30,404 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59d916]
+	chromedriver!(No symbol) [0x7ff6fe5e8313]
+	chromedriver!(No symbol) [0x7ff6fe61fe92]
+	chromedriver!(No symbol) [0x7ff6fe61a011]
+	chromedriver!(No symbol) [0x7ff6fe6192c3]
+	chromedriver!(No symbol) [0x7ff6fe566565]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!(No symbol) [0x7ff6fe56532a]
+	chromedriver!GetHandleVerifier [0x7ff6fec94b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:30,404 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether empty Email/ Mobile Number field is n (0.28s)
+2026-03-31 13:09:30,406 [ERROR] result_logger --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6fe
+2026-03-31 13:09:30,410 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59d916]
+	chromedriver!(No symbol) [0x7ff6fe5e8313]
+	chromedriver!(No symbol) [0x7ff6fe61fe92]
+	chromedriver!(No symbol) [0x7ff6fe61a011]
+	chromedriver!(No symbol) [0x7ff6fe6192c3]
+	chromedriver!(No symbol) [0x7ff6fe566565]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!(No symbol) [0x7ff6fe56532a]
+	chromedriver!GetHandleVerifier [0x7ff6fec94b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:30,413 [INFO] executor -- [FAIL] AI-006 -- To verify whether empty Email/ Mobile Number field is not allowed (0.28s)
+2026-03-31 13:09:30,413 [ERROR] executor --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59d916]
+	chromedriver!(No symbol) [0x7ff6fe5e8313]
+	chromedriver!(No symbol) [0x7ff6fe61fe92]
+	chromedriver!(No symbol) [0x7ff6fe61a011]
+	chromedriver!(No symbol) [0x7ff6fe6192c3]
+	chromedriver!(No symbol) [0x7ff6fe566565]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!(No symbol) [0x7ff6fe56532a]
+	chromedriver!GetHandleVerifier [0x7ff6fec94b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:09:32,468 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 13:09:32,469 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 13:09:35,954 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 13:10:31,816 [WARNING] result_logger -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59db2d]
+	chromedriver!(No symbol) [0x7ff6fe574322]
+	chromedriver!(No symbol) [0x7ff6fe626e86]
+	chromedriver!(No symbol) [0x7ff6fe643482]
+	chromedriver!(No symbol) [0x7ff6fe5e9298]
+	chromedriver!(No symbol) [0x7ff6fe5ea183]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6fe843634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6fe8437e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6fe827e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:10:31,817 [INFO] result_logger -- [31m[FAIL][0m AI-007 -- To verify whether empty Password field is not allowed (49.85s)
+2026-03-31 13:10:31,818 [ERROR] result_logger --        -> No clickable element found
+2026-03-31 13:10:31,823 [WARNING] executor -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6feb129c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff6fe83a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6fe59db2d]
+	chromedriver!(No symbol) [0x7ff6fe574322]
+	chromedriver!(No symbol) [0x7ff6fe626e86]
+	chromedriver!(No symbol) [0x7ff6fe643482]
+	chromedriver!(No symbol) [0x7ff6fe5e9298]
+	chromedriver!(No symbol) [0x7ff6fe5ea183]
+	chromedriver!GetHandleVerifier [0x7ff6feb3de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff6feb38588+313348]
+	chromedriver!GetHandleVerifier [0x7ff6feb59d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff6fe856785+31545]
+	chromedriver!GetHandleVerifier [0x7ff6fe85facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff6fe843634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6fe8437e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff6fe827e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 13:10:31,826 [INFO] executor -- [FAIL] AI-007 -- To verify whether empty Password field is not allowed (49.85s)
+2026-03-31 13:10:31,827 [ERROR] executor --        -> No clickable element found
+2026-03-31 13:10:34,168 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 13:10:34,169 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 13:10:37,219 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 13:15:15,816 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 13:15:15,816 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 13:15:18,244 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 13:17:07,222 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 13:17:07,222 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 13:17:07,222 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 13:17:07,222 [INFO] planner -- Previous test plan archived → test_plan_20260331_131707.json
+2026-03-31 13:17:07,222 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 13:17:07,222 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 13:17:07,222 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 13:17:12,525 [INFO] planner -- AI response received — 7721 characters
+2026-03-31 13:17:12,525 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 13:17:12,525 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-31 13:17:12,525 [INFO] planner -- AI contributed 10 tests
+2026-03-31 13:17:12,525 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 13:17:12,525 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 13:17:12,525 [INFO] planner -- Final plan: 15 tests — 14 negative/validation first, 1 positive last (global order enforced)
+2026-03-31 13:17:12,536 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 13:17:12,536 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 13:17:12,617 [INFO] report_builder -- Excel saved → INPUT_new_nerd0.7_qa-nerdpeople_login.xlsx
+2026-03-31 13:18:37,326 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 13:18:37,327 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 13:19:22,705 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether wrong password is entered (45.37s)
+2026-03-31 13:19:22,707 [INFO] executor -- [PASS] AI-004 -- To verify whether wrong password is entered (45.37s)
+2026-03-31 13:20:08,371 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty Email/ Mobile Number is entered (45.65s)
+2026-03-31 13:20:08,372 [INFO] executor -- [PASS] AI-005 -- To verify whether empty Email/ Mobile Number is entered (45.65s)
+2026-03-31 13:20:53,965 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether empty Password is entered (45.58s)
+2026-03-31 13:20:53,965 [INFO] executor -- [PASS] AI-006 -- To verify whether empty Password is entered (45.58s)
+2026-03-31 13:22:13,860 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether SQL injection attempt is made (79.89s)
+2026-03-31 13:22:13,860 [INFO] executor -- [PASS] AI-007 -- To verify whether SQL injection attempt is made (79.89s)
+2026-03-31 13:23:00,526 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether unregistered Email/ Mobile Number is  (46.65s)
+2026-03-31 13:23:00,526 [INFO] executor -- [PASS] AI-009 -- To verify whether unregistered Email/ Mobile Number is accessed (46.65s)
+2026-03-31 13:23:24,873 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (24.33s)
+2026-03-31 13:23:24,873 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (24.33s)
+2026-03-31 13:24:43,694 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (78.81s)
+2026-03-31 13:24:43,694 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (78.81s)
+2026-03-31 13:25:29,240 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Password field is required (45.53s)
+2026-03-31 13:25:29,240 [INFO] executor -- [PASS] AI-002 -- To verify whether Password field is required (45.53s)
+2026-03-31 13:25:52,108 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (22.85s)
+2026-03-31 13:25:52,108 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (22.85s)
+2026-03-31 13:26:15,024 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (22.9s)
+2026-03-31 13:26:15,024 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.9s)
+2026-03-31 13:26:38,132 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (23.11s)
+2026-03-31 13:26:38,132 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.11s)
+2026-03-31 13:27:14,320 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (36.19s)
+2026-03-31 13:27:14,320 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (36.19s)
+2026-03-31 13:27:49,447 [INFO] result_logger -- [31m[FAIL][0m AI-010 -- To verify whether redirect occurs after successful logi (34.98s)
+2026-03-31 13:27:49,447 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-31 13:27:49,569 [INFO] executor -- Screenshot → screenshots\FAIL_AI-010.png
+2026-03-31 13:27:49,569 [INFO] executor -- [FAIL] AI-010 -- To verify whether redirect occurs after successful login (34.98s)
+2026-03-31 13:27:49,569 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-31 13:27:49,574 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 13:27:49,574 [INFO] result_logger -- TOTAL:13  PASS:12  FAIL:1  SKIP:0  (552.25s)
+2026-03-31 13:27:49,686 [INFO] report_builder -- Excel saved → OUTPUT_new_nerd0.7_qa-nerdpeople_login.xlsx
+2026-03-31 15:30:04,180 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 15:30:04,180 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 15:30:08,693 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 15:31:47,322 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 15:31:47,323 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 15:31:47,332 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 15:31:47,343 [INFO] planner -- Previous test plan archived → test_plan_20260331_153147.json
+2026-03-31 15:31:47,347 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 15:31:47,360 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 15:31:47,363 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 15:31:56,971 [INFO] planner -- AI response received — 7735 characters
+2026-03-31 15:31:56,974 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 15:31:56,981 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether session persistence after login
+2026-03-31 15:31:56,981 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 15:31:56,983 [INFO] planner -- AI contributed 9 tests
+2026-03-31 15:31:56,983 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 15:31:56,983 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 15:31:56,985 [INFO] planner -- Final plan: 14 tests — 13 negative/validation first, 1 positive last (global order enforced)
+2026-03-31 15:31:56,990 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 15:31:56,990 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 15:31:57,201 [INFO] report_builder -- Excel saved → INPUT_new_nerd0.7_qa-nerdpeople_login(2).xlsx
+2026-03-31 15:35:58,721 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 15:35:58,721 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 15:37:19,315 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (80.56s)
+2026-03-31 15:37:19,315 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (80.56s)
+2026-03-31 15:38:40,087 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether empty Email/ Mobile Number field (80.74s)
+2026-03-31 15:38:40,088 [INFO] executor -- [PASS] AI-004 -- To verify whether empty Email/ Mobile Number field (80.74s)
+2026-03-31 15:39:26,617 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty password field (46.51s)
+2026-03-31 15:39:26,617 [INFO] executor -- [PASS] AI-005 -- To verify whether empty password field (46.51s)
+2026-03-31 15:40:47,973 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether both Email/ Mobile Number and passwor (81.31s)
+2026-03-31 15:40:47,973 [INFO] executor -- [PASS] AI-006 -- To verify whether both Email/ Mobile Number and password fields are empty (81.31s)
+2026-03-31 15:41:36,469 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether locked account (48.47s)
+2026-03-31 15:41:36,469 [INFO] executor -- [PASS] AI-007 -- To verify whether locked account (48.47s)
+2026-03-31 15:42:26,013 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether unregistered Email/ Mobile Number (49.49s)
+2026-03-31 15:42:26,015 [INFO] executor -- [PASS] AI-008 -- To verify whether unregistered Email/ Mobile Number (49.49s)
+2026-03-31 15:42:52,452 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (26.41s)
+2026-03-31 15:42:52,452 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (26.41s)
+2026-03-31 15:44:12,863 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (80.36s)
+2026-03-31 15:44:12,863 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (80.36s)
+2026-03-31 15:45:00,695 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Login button is required (47.81s)
+2026-03-31 15:45:00,695 [INFO] executor -- [PASS] AI-002 -- To verify whether Login button is required (47.81s)
+2026-03-31 15:45:24,448 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.73s)
+2026-03-31 15:45:24,448 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.73s)
+2026-03-31 15:45:47,912 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (23.41s)
+2026-03-31 15:45:47,912 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (23.41s)
+2026-03-31 15:46:13,243 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (25.13s)
+2026-03-31 15:46:13,243 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (25.13s)
+2026-03-31 15:46:57,088 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (43.83s)
+2026-03-31 15:46:57,088 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (43.83s)
+2026-03-31 15:47:34,665 [INFO] result_logger -- [31m[FAIL][0m AI-009 -- To verify whether redirect after successful login and b (37.02s)
+2026-03-31 15:47:34,665 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-31 15:47:34,789 [INFO] executor -- Screenshot → screenshots\FAIL_AI-009.png
+2026-03-31 15:47:34,789 [INFO] executor -- [FAIL] AI-009 -- To verify whether redirect after successful login and browser does not close (37.02s)
+2026-03-31 15:47:34,789 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-31 15:47:34,796 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 15:47:34,796 [INFO] result_logger -- TOTAL:14  PASS:13  FAIL:1  SKIP:0  (696.07s)
+2026-03-31 15:47:35,033 [INFO] report_builder -- Excel saved → OUTPUT_new_nerd0.7_qa-nerdpeople_login(2).xlsx
+2026-03-31 16:03:17,945 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 16:03:17,949 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 16:03:22,107 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 16:06:55,316 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 16:06:55,316 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 16:06:55,327 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 16:06:55,336 [INFO] planner -- Previous test plan archived → test_plan_20260331_160655.json
+2026-03-31 16:06:55,338 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 16:06:55,347 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 16:06:55,347 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 16:07:03,465 [INFO] planner -- AI response received — 7701 characters
+2026-03-31 16:07:03,476 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 16:07:03,483 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether Locked account
+2026-03-31 16:07:03,483 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 16:07:03,488 [INFO] planner -- AI contributed 9 tests
+2026-03-31 16:07:03,488 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 16:07:03,488 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 16:07:03,488 [INFO] planner -- Final plan: 14 tests — 10 negative/validation first, 4 positive last (global order enforced)
+2026-03-31 16:07:03,496 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:07:03,506 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:07:03,667 [INFO] report_builder -- Excel saved → INPUT_new_nerd0.7_qa-nerdpeople_login(3).xlsx
+2026-03-31 16:13:44,692 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 16:13:44,701 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 16:15:05,671 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether Email/ Mobile Number field accepts em (80.93s)
+2026-03-31 16:15:05,671 [INFO] executor -- [PASS] AI-003 -- To verify whether Email/ Mobile Number field accepts empty values (80.93s)
+2026-03-31 16:16:30,568 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether Password field accepts empty values (84.88s)
+2026-03-31 16:16:30,568 [INFO] executor -- [PASS] AI-006 -- To verify whether Password field accepts empty values (84.88s)
+2026-03-31 16:17:52,182 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether SQL injection attempts in Email/ Mobi (81.59s)
+2026-03-31 16:17:52,182 [INFO] executor -- [PASS] AI-009 -- To verify whether SQL injection attempts in Email/ Mobile Number field (81.59s)
+2026-03-31 16:18:17,937 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (25.73s)
+2026-03-31 16:18:17,937 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (25.73s)
+2026-03-31 16:19:37,801 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (79.83s)
+2026-03-31 16:19:37,801 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (79.83s)
+2026-03-31 16:21:02,434 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether Password field is required (84.62s)
+2026-03-31 16:21:02,442 [INFO] executor -- [PASS] AI-004 -- To verify whether Password field is required (84.62s)
+2026-03-31 16:21:26,007 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.54s)
+2026-03-31 16:21:26,007 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.54s)
+2026-03-31 16:21:49,423 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (23.38s)
+2026-03-31 16:21:49,423 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (23.38s)
+2026-03-31 16:22:13,050 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (23.59s)
+2026-03-31 16:22:13,050 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.59s)
+2026-03-31 16:22:56,045 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (42.96s)
+2026-03-31 16:22:56,045 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (42.96s)
+2026-03-31 16:23:30,705 [INFO] result_logger -- [31m[FAIL][0m AI-008 -- To verify whether Forgot password? link is clickable (34.39s)
+2026-03-31 16:23:30,705 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-31 16:23:30,913 [INFO] executor -- Screenshot → screenshots\FAIL_AI-008.png
+2026-03-31 16:23:30,913 [INFO] executor -- [FAIL] AI-008 -- To verify whether Forgot password? link is clickable (34.39s)
+2026-03-31 16:23:30,918 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-31 16:24:40,366 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Email/ Mobile Number field accepts va (69.43s)
+2026-03-31 16:24:40,366 [INFO] executor -- [PASS] AI-002 -- To verify whether Email/ Mobile Number field accepts valid values (69.43s)
+2026-03-31 16:24:40,408 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-31 16:25:57,413 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether Password field accepts valid values (77.03s)
+2026-03-31 16:25:57,415 [INFO] executor -- [PASS] AI-005 -- To verify whether Password field accepts valid values (77.03s)
+2026-03-31 16:25:57,450 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-31 16:27:14,004 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether user has successful login (76.58s)
+2026-03-31 16:27:14,004 [INFO] executor -- [PASS] AI-007 -- To verify whether user has successful login (76.58s)
+2026-03-31 16:29:14,099 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 16:29:14,102 [INFO] result_logger -- TOTAL:14  PASS:13  FAIL:1  SKIP:0  (929.4s)
+2026-03-31 16:29:14,224 [INFO] report_builder -- Excel saved → OUTPUT_new_nerd0.7_qa-nerdpeople_login(3).xlsx
+2026-03-31 16:34:35,888 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 16:34:35,888 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 16:34:41,693 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 16:38:14,199 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 16:38:14,199 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 16:38:14,207 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 16:38:14,218 [INFO] planner -- Previous test plan archived → test_plan_20260331_163814.json
+2026-03-31 16:38:14,218 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 16:38:14,229 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 16:38:14,229 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 16:38:22,574 [INFO] planner -- AI response received — 7617 characters
+2026-03-31 16:38:22,585 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 16:38:22,592 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether redirect occurs after successful login
+2026-03-31 16:38:22,592 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 16:38:22,592 [INFO] planner -- AI contributed 9 tests
+2026-03-31 16:38:22,592 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 16:38:22,592 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 16:38:22,592 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 16:38:22,596 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:38:22,596 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:38:22,778 [INFO] report_builder -- Excel saved → INPUT_new_nerd0.7_qa-nerdpeople_login(4).xlsx
+2026-03-31 16:43:38,269 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 16:43:38,270 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 16:43:41,982 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 16:45:42,398 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 16:45:42,398 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 16:45:42,407 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 16:45:42,415 [INFO] planner -- Previous test plan archived → test_plan_20260331_164542.json
+2026-03-31 16:45:42,417 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 16:45:42,428 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 16:45:42,430 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 16:45:51,957 [INFO] planner -- AI response received — 6426 characters
+2026-03-31 16:45:51,974 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 16:45:51,982 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-03-31 16:45:51,982 [INFO] planner -- AI contributed 8 tests
+2026-03-31 16:45:51,982 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 16:45:51,982 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 16:45:51,987 [INFO] planner -- Final plan: 13 tests — 12 negative/validation first, 1 positive last (global order enforced)
+2026-03-31 16:45:52,008 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:45:52,008 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:45:52,238 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login.xlsx
+2026-03-31 16:47:15,137 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 16:47:15,137 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 16:47:18,408 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 16:51:22,067 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 16:51:22,067 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 16:51:25,096 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 16:54:56,213 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 16:54:56,213 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 16:54:56,213 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 16:54:56,221 [INFO] planner -- Previous test plan archived → test_plan_20260331_165456.json
+2026-03-31 16:54:56,222 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 16:54:56,222 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 16:54:56,222 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 16:55:02,488 [INFO] planner -- AI response received — 7362 characters
+2026-03-31 16:55:02,488 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 16:55:02,488 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 16:55:02,488 [INFO] planner -- AI contributed 9 tests
+2026-03-31 16:55:02,488 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 16:55:02,488 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 16:55:02,488 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 16:55:02,506 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:55:02,506 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 16:55:02,589 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(2).xlsx
+2026-03-31 17:18:03,251 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:18:03,251 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:18:06,607 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:20:04,014 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 17:20:04,015 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 17:20:04,016 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 17:20:04,019 [INFO] planner -- Previous test plan archived → test_plan_20260331_172004.json
+2026-03-31 17:20:04,019 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 17:20:04,021 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 17:20:04,022 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 17:20:10,295 [INFO] planner -- AI response received — 6411 characters
+2026-03-31 17:20:10,297 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 17:20:10,299 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-03-31 17:20:10,299 [INFO] planner -- AI contributed 8 tests
+2026-03-31 17:20:10,300 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 17:20:10,300 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 17:20:10,300 [INFO] planner -- Final plan: 13 tests — 11 negative/validation first, 2 positive last (global order enforced)
+2026-03-31 17:20:10,303 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:20:10,304 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:20:10,378 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(3).xlsx
+2026-03-31 17:21:02,624 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 17:21:02,625 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 17:21:33,904 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:21:33,904 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether SQL injection attempt in Email field  (31.26s)
+2026-03-31 17:21:33,904 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'test' in Email/ Mobile Number field
+2026-03-31 17:21:33,916 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:21:33,916 [INFO] executor -- [FAIL] AI-004 -- To verify whether SQL injection attempt in Email field is blocked (31.26s)
+2026-03-31 17:21:33,916 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'test' in Email/ Mobile Number field
+2026-03-31 17:21:35,951 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:21:35,952 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:21:38,296 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:22:23,086 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:22:23,086 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:22:25,364 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:22:28,594 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:22:28,594 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether Locked account scenario (48.82s)
+2026-03-31 17:22:28,594 [ERROR] result_logger --        -> No clickable element found
+2026-03-31 17:22:28,594 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:22:28,594 [INFO] executor -- [FAIL] AI-005 -- To verify whether Locked account scenario (48.82s)
+2026-03-31 17:22:28,594 [ERROR] executor --        -> No clickable element found
+2026-03-31 17:22:30,625 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:22:30,626 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:22:33,671 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:22:41,013 [WARNING] result_logger -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:22:41,013 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether Unregistered email scenario (2.02s)
+2026-03-31 17:22:41,013 [ERROR] result_logger --        -> Navigation failed: Message: no such window: target window already closed
+from unknown error: web vie
+2026-03-31 17:22:41,013 [WARNING] executor -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:22:41,013 [INFO] executor -- [FAIL] AI-006 -- To verify whether Unregistered email scenario (2.02s)
+2026-03-31 17:22:41,013 [ERROR] executor --        -> Navigation failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:22:43,442 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:22:43,442 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:22:46,432 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:23:16,115 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (24.32s)
+2026-03-31 17:23:16,115 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (24.32s)
+2026-03-31 17:23:26,387 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:23:26,388 [INFO] result_logger -- [31m[FAIL][0m AI-001 -- To verify whether Email/ Mobile Number field is require (10.25s)
+2026-03-31 17:23:26,388 [ERROR] result_logger --        -> No clickable element found
+2026-03-31 17:23:26,391 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:23:26,392 [INFO] executor -- [FAIL] AI-001 -- To verify whether Email/ Mobile Number field is required (10.25s)
+2026-03-31 17:23:26,393 [ERROR] executor --        -> No clickable element found
+2026-03-31 17:23:28,418 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:23:28,418 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:23:30,785 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:24:07,218 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:07,218 [INFO] result_logger -- [31m[FAIL][0m AI-002 -- To verify whether Password field is required (30.4s)
+2026-03-31 17:24:07,218 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-31 17:24:07,218 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:07,218 [INFO] executor -- [FAIL] AI-002 -- To verify whether Password field is required (30.4s)
+2026-03-31 17:24:07,218 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-31 17:24:09,253 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:24:09,253 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:24:11,680 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:24:17,403 [WARNING] executor -- Navigation warning: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff6238a8ca2]
+	chromedriver!(No symbol) [0x7ff6238cf416]
+	chromedriver!(No symbol) [0x7ff6239470e0]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:17,559 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:17,559 [INFO] result_logger -- [31m[FAIL][0m AI-003 -- To verify whether Login button is clickable without ent (0.16s)
+2026-03-31 17:24:17,559 [ERROR] result_logger --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623
+2026-03-31 17:24:17,567 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:17,567 [INFO] executor -- [FAIL] AI-003 -- To verify whether Login button is clickable without entering credentials (0.16s)
+2026-03-31 17:24:17,570 [ERROR] executor --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:19,586 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:24:19,587 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:24:21,186 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 17:24:21,187 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 17:24:21,191 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 17:24:21,209 [INFO] planner -- Previous test plan archived → test_plan_20260331_172421.json
+2026-03-31 17:24:21,217 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 17:24:21,240 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 17:24:21,242 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 17:24:22,082 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:24:26,133 [INFO] planner -- AI response received — 7617 characters
+2026-03-31 17:24:26,137 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 17:24:26,137 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether redirect occurs after successful login
+2026-03-31 17:24:26,137 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 17:24:26,137 [INFO] planner -- AI contributed 9 tests
+2026-03-31 17:24:26,137 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 17:24:26,137 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 17:24:26,137 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 17:24:26,159 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:24:26,160 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:24:26,333 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(4).xlsx
+2026-03-31 17:24:27,601 [WARNING] executor -- Navigation warning: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff6238a8ca2]
+	chromedriver!(No symbol) [0x7ff6238cf416]
+	chromedriver!(No symbol) [0x7ff6239470e0]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:27,757 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:27,757 [INFO] result_logger -- [31m[FAIL][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (0.16s)
+2026-03-31 17:24:27,757 [ERROR] result_logger --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623
+2026-03-31 17:24:27,757 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:27,765 [INFO] executor -- [FAIL] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (0.16s)
+2026-03-31 17:24:27,765 [ERROR] executor --        -> Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:24:29,783 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:24:29,783 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:24:32,076 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:25:00,277 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (22.33s)
+2026-03-31 17:25:00,277 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.33s)
+2026-03-31 17:25:23,524 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (23.24s)
+2026-03-31 17:25:23,524 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.24s)
+2026-03-31 17:26:01,434 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (37.88s)
+2026-03-31 17:26:01,434 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (37.88s)
+2026-03-31 17:27:04,731 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether Redirect after successful login (63.28s)
+2026-03-31 17:27:04,732 [INFO] executor -- [PASS] AI-007 -- To verify whether Redirect after successful login (63.28s)
+2026-03-31 17:27:04,754 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-31 17:28:01,330 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 17:28:01,330 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 17:28:01,677 [WARNING] result_logger -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:28:01,679 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether wrong password is not allowed (0.33s)
+2026-03-31 17:28:01,680 [ERROR] result_logger --        -> Navigation failed: Message: no such window: target window already closed
+from unknown error: web vie
+2026-03-31 17:28:01,684 [WARNING] executor -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:28:01,686 [INFO] executor -- [FAIL] AI-004 -- To verify whether wrong password is not allowed (0.33s)
+2026-03-31 17:28:01,686 [ERROR] executor --        -> Navigation failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:28:04,146 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:28:04,146 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:28:06,755 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:28:18,093 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether Session persistence after login (73.35s)
+2026-03-31 17:28:18,094 [INFO] executor -- [PASS] AI-008 -- To verify whether Session persistence after login (73.35s)
+2026-03-31 17:28:21,984 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:28:21,984 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:28:25,082 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:28:29,719 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:28:29,720 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether empty Email/ Mobile Number is not all (21.9s)
+2026-03-31 17:28:29,720 [ERROR] result_logger --        -> No clickable element found
+2026-03-31 17:28:29,723 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:28:29,724 [INFO] executor -- [FAIL] AI-005 -- To verify whether empty Email/ Mobile Number is not allowed (21.9s)
+2026-03-31 17:28:29,724 [ERROR] executor --        -> No clickable element found
+2026-03-31 17:28:31,741 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:28:31,741 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:28:34,605 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:28:55,670 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 17:28:55,670 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 17:28:55,673 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 17:28:55,677 [INFO] planner -- Previous test plan archived → test_plan_20260331_172855.json
+2026-03-31 17:28:55,678 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 17:28:55,681 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 17:28:55,682 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 17:28:59,754 [INFO] planner -- AI response received — 7583 characters
+2026-03-31 17:28:59,757 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 17:28:59,758 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 17:28:59,758 [INFO] planner -- AI contributed 9 tests
+2026-03-31 17:28:59,759 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 17:28:59,759 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 17:28:59,759 [INFO] planner -- Final plan: 14 tests — 12 negative/validation first, 2 positive last (global order enforced)
+2026-03-31 17:28:59,763 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:28:59,763 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:28:59,858 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(5).xlsx
+2026-03-31 17:29:25,475 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether empty Password is not allowed (45.8s)
+2026-03-31 17:29:25,475 [INFO] executor -- [PASS] AI-006 -- To verify whether empty Password is not allowed (45.8s)
+2026-03-31 17:30:18,231 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 17:30:18,231 [INFO] result_logger -- TOTAL:13  PASS:6  FAIL:7  SKIP:0  (555.61s)
+2026-03-31 17:30:18,317 [INFO] report_builder -- Excel saved → OUTPUT_Dummy_qa-nerdpeople_login.xlsx
+2026-03-31 17:30:45,328 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether SQL injection attempt in Email/ Mobil (79.84s)
+2026-03-31 17:30:45,328 [INFO] executor -- [PASS] AI-007 -- To verify whether SQL injection attempt in Email/ Mobile Number field is not allowed (79.84s)
+2026-03-31 17:31:32,026 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether locked account is not allowed (46.68s)
+2026-03-31 17:31:32,026 [INFO] executor -- [PASS] AI-008 -- To verify whether locked account is not allowed (46.68s)
+2026-03-31 17:32:18,832 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether unregistered Email/ Mobile Number is  (46.79s)
+2026-03-31 17:32:18,833 [INFO] executor -- [PASS] AI-009 -- To verify whether unregistered Email/ Mobile Number is not allowed (46.79s)
+2026-03-31 17:32:42,549 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (23.71s)
+2026-03-31 17:32:42,549 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (23.71s)
+2026-03-31 17:33:51,322 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:33:51,322 [INFO] result_logger -- [31m[FAIL][0m AI-001 -- To verify whether Email/ Mobile Number field is require (68.77s)
+2026-03-31 17:33:51,322 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-31 17:33:51,322 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+
+2026-03-31 17:33:51,322 [INFO] executor -- [FAIL] AI-001 -- To verify whether Email/ Mobile Number field is required (68.77s)
+2026-03-31 17:33:51,322 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-31 17:33:53,352 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:33:53,352 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:47:15,467 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:47:15,469 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:47:18,880 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:49:17,391 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 17:49:17,391 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 17:49:17,391 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 17:49:17,391 [INFO] planner -- Previous test plan archived → test_plan_20260331_174917.json
+2026-03-31 17:49:17,391 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 17:49:17,400 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 17:49:17,400 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 17:49:23,101 [INFO] planner -- AI response received — 7623 characters
+2026-03-31 17:49:23,103 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 17:49:23,106 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether redirect occurs after successful login
+2026-03-31 17:49:23,106 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 17:49:23,106 [INFO] planner -- AI contributed 9 tests
+2026-03-31 17:49:23,106 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 17:49:23,106 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 17:49:23,106 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 17:49:23,106 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:49:23,106 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:49:23,199 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(6).xlsx
+2026-03-31 17:50:05,574 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 17:50:05,574 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 17:50:07,779 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 17:53:18,971 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 17:53:18,971 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 17:53:18,971 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 17:53:18,971 [INFO] planner -- Previous test plan archived → test_plan_20260331_175318.json
+2026-03-31 17:53:18,971 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 17:53:18,979 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 17:53:18,979 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 17:53:23,158 [INFO] planner -- AI response received — 7713 characters
+2026-03-31 17:53:23,162 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 17:53:23,164 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether user is redirected after successful login
+2026-03-31 17:53:23,164 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 17:53:23,165 [INFO] planner -- AI contributed 9 tests
+2026-03-31 17:53:23,165 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 17:53:23,165 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 17:53:23,166 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 17:53:23,169 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:53:23,169 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 17:53:23,241 [INFO] report_builder -- Excel saved → INPUT_Dummy_qa-nerdpeople_login(7).xlsx
+2026-03-31 18:54:40,740 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 18:54:40,740 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 18:54:44,273 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 18:57:35,680 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 18:57:35,680 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 18:57:37,879 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 18:58:17,505 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 18:58:17,505 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 18:58:19,856 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 19:02:00,875 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 19:02:00,875 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 19:02:03,213 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 19:02:17,993 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 19:02:17,993 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 19:02:17,993 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 19:02:17,993 [INFO] planner -- Previous test plan archived → test_plan_20260331_190217.json
+2026-03-31 19:02:17,993 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 19:02:18,009 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 19:02:18,010 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 19:02:24,907 [INFO] planner -- AI response received — 6629 characters
+2026-03-31 19:02:24,923 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 19:02:24,923 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-03-31 19:02:24,923 [INFO] planner -- AI contributed 8 tests
+2026-03-31 19:02:24,923 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 19:02:24,923 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 19:02:24,923 [INFO] planner -- Final plan: 13 tests — 11 negative/validation first, 2 positive last (global order enforced)
+2026-03-31 19:02:24,923 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:02:24,923 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:02:25,016 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(8).xlsx
+2026-03-31 19:04:54,377 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 19:04:54,377 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 19:04:56,828 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 19:05:09,445 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 19:05:09,445 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 19:05:09,639 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 19:05:09,644 [INFO] planner -- Previous test plan archived → test_plan_20260331_190509.json
+2026-03-31 19:05:09,644 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 19:05:09,644 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 19:05:09,644 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 19:05:13,840 [INFO] planner -- AI response received — 7285 characters
+2026-03-31 19:05:13,840 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 19:05:13,840 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-31 19:05:13,840 [INFO] planner -- AI contributed 9 tests
+2026-03-31 19:05:13,840 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 19:05:13,840 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 19:05:13,840 [INFO] planner -- Final plan: 14 tests — 13 negative/validation first, 1 positive last (global order enforced)
+2026-03-31 19:05:13,840 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:05:13,840 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:05:13,986 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(9).xlsx
+2026-03-31 19:05:55,817 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-31 19:05:55,817 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-31 19:05:58,600 [INFO] driver_factory -- WebDriver started successfully
+2026-03-31 19:06:06,954 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-31 19:06:06,954 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-31 19:06:06,954 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-31 19:06:06,954 [INFO] planner -- Previous test plan archived → test_plan_20260331_190606.json
+2026-03-31 19:06:06,954 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-31 19:06:06,954 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-31 19:06:06,954 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-31 19:06:13,386 [INFO] planner -- AI response received — 7767 characters
+2026-03-31 19:06:13,386 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-31 19:06:13,404 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-31 19:06:13,404 [INFO] planner -- AI contributed 10 tests
+2026-03-31 19:06:13,405 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-31 19:06:13,406 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-31 19:06:13,407 [INFO] planner -- Final plan: 15 tests — 15 negative/validation first, 0 positive last (global order enforced)
+2026-03-31 19:06:13,426 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:06:13,427 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-31 19:06:13,635 [INFO] report_builder -- Excel saved → INPUT_dummy_qa-nerdpeople_login(10).xlsx
+2026-03-31 19:21:50,943 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 19:21:50,943 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-31 19:22:36,281 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether locked account (45.32s)
+2026-03-31 19:22:36,282 [INFO] executor -- [PASS] AI-004 -- To verify whether locked account (45.32s)
+2026-03-31 19:23:21,903 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether both empty Email/ Mobile Number and p (45.62s)
+2026-03-31 19:23:21,903 [INFO] executor -- [PASS] AI-008 -- To verify whether both empty Email/ Mobile Number and password (45.62s)
+2026-03-31 19:24:09,145 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether wrong password (47.23s)
+2026-03-31 19:24:09,145 [INFO] executor -- [PASS] AI-009 -- To verify whether wrong password (47.23s)
+2026-03-31 19:24:33,698 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (24.54s)
+2026-03-31 19:24:33,699 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (24.54s)
+2026-03-31 19:25:53,594 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (79.88s)
+2026-03-31 19:25:53,594 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (79.88s)
+2026-03-31 19:26:40,330 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Login button is required (46.72s)
+2026-03-31 19:26:40,330 [INFO] executor -- [PASS] AI-002 -- To verify whether Login button is required (46.72s)
+2026-03-31 19:26:42,156 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify that user can login successfully with valid c (1.82s)
+2026-03-31 19:26:42,157 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify that user can login successfully with valid credentials and the session remains active without unexpected logout (1.82s)
+2026-03-31 19:28:42,213 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-31 19:28:42,213 [INFO] result_logger -- TOTAL:7  PASS:7  FAIL:0  SKIP:0  (411.27s)
+2026-03-31 19:28:42,283 [INFO] report_builder -- Excel saved → OUTPUT_dummy_qa-nerdpeople_login(2).xlsx

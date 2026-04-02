@@ -1,0 +1,27 @@
+{
+  "config_note": "Fill in your own values through the UI. Do not add hardcoded URLs or credentials here.",
+  "dev": {
+    "browser": "chrome",
+    "implicit_wait": 5,
+    "page_load_timeout": 15,
+    "headless": false
+  },
+  "qa": {
+    "browser": "chrome",
+    "implicit_wait": 5,
+    "page_load_timeout": 15,
+    "headless": false
+  },
+  "staging": {
+    "browser": "chrome",
+    "implicit_wait": 5,
+    "page_load_timeout": 15,
+    "headless": false
+  },
+  "prod": {
+    "browser": "chrome",
+    "implicit_wait": 5,
+    "page_load_timeout": 15,
+    "headless": false
+  }
+}

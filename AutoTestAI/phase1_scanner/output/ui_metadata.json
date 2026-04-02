@@ -1,0 +1,308 @@
+{
+  "url": "https://qa-nerdpeople.technerdssolutions.com/account/login",
+  "page_title": "NerdPeople",
+  "screen_type": "LOGIN_SCREEN",
+  "env": "qa",
+  "scanned_at": "2026-04-01T11:08:41.977324Z",
+  "element_count": 7,
+  "elements": [
+    {
+      "id": "elem_0000",
+      "tag": "input",
+      "type": "text",
+      "text": "",
+      "placeholder": "Email/ Mobile Number",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "id": {
+          "strategy": "id",
+          "value": "userName",
+          "selenium": "By.ID, 'userName'",
+          "confidence": 1.0
+        },
+        "css": {
+          "strategy": "css",
+          "value": "#userName",
+          "selenium": "By.CSS_SELECTOR, '#userName'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//input[@placeholder='Email/ Mobile Number']",
+          "selenium": "By.XPATH, \"//input[@placeholder='Email/ Mobile Number']\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "id",
+          "value": "userName",
+          "selenium": "By.ID, 'userName'",
+          "confidence": 1.0
+        }
+      },
+      "business_validation": {
+        "format": "free text",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "placeholder_hint": "Email/ Mobile Number",
+        "field_type": "text"
+      },
+      "category": "AUTH_FIELD"
+    },
+    {
+      "id": "elem_0001",
+      "tag": "input",
+      "type": "password",
+      "text": "",
+      "placeholder": "*****",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "id": {
+          "strategy": "id",
+          "value": "password",
+          "selenium": "By.ID, 'password'",
+          "confidence": 1.0
+        },
+        "css": {
+          "strategy": "css",
+          "value": "#password",
+          "selenium": "By.CSS_SELECTOR, '#password'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//input[@placeholder='*****']",
+          "selenium": "By.XPATH, \"//input[@placeholder='*****']\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "id",
+          "value": "password",
+          "selenium": "By.ID, 'password'",
+          "confidence": 1.0
+        }
+      },
+      "business_validation": {
+        "format": "min 8 chars with upper, lower, digit, special",
+        "min_length": 8,
+        "max_length": 64,
+        "rules": [
+          "uppercase",
+          "lowercase",
+          "digit",
+          "special_char"
+        ],
+        "error_msg": "Password must be 8+ chars",
+        "test_valid": [
+          "Pass@1234"
+        ],
+        "test_invalid": [
+          "short",
+          "alllower1!",
+          "NOLOWER1!",
+          "NoSpecial1",
+          ""
+        ],
+        "placeholder_hint": "*****",
+        "field_type": "password"
+      },
+      "category": "AUTH_FIELD"
+    },
+    {
+      "id": "elem_0002",
+      "tag": "button",
+      "type": "submit",
+      "text": "Login",
+      "placeholder": "",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "css": {
+          "strategy": "css",
+          "value": "button.btn",
+          "selenium": "By.CSS_SELECTOR, 'button.btn'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//button[normalize-space(text())='Login']",
+          "selenium": "By.XPATH, \"//button[normalize-space(text())='Login']\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "css",
+          "value": "button.btn",
+          "selenium": "By.CSS_SELECTOR, 'button.btn'",
+          "confidence": 0.65
+        }
+      },
+      "business_validation": {
+        "format": "button",
+        "test_valid": [
+          "click"
+        ],
+        "field_type": "submit"
+      },
+      "category": "SUBMIT_BUTTON"
+    },
+    {
+      "id": "elem_0003",
+      "tag": "a",
+      "type": "",
+      "text": "Forgot password?",
+      "placeholder": "",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "css": {
+          "strategy": "css",
+          "value": "a.btn",
+          "selenium": "By.CSS_SELECTOR, 'a.btn'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//a[normalize-space(text())='Forgot password?']",
+          "selenium": "By.XPATH, \"//a[normalize-space(text())='Forgot password?']\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "css",
+          "value": "a.btn",
+          "selenium": "By.CSS_SELECTOR, 'a.btn'",
+          "confidence": 0.65
+        }
+      },
+      "business_validation": {
+        "format": "link",
+        "test_valid": [
+          "click"
+        ],
+        "field_type": "a"
+      },
+      "category": "LINK"
+    },
+    {
+      "id": "elem_0004",
+      "tag": "a",
+      "type": "",
+      "text": "technerdssolutions.com",
+      "placeholder": "",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "css": {
+          "strategy": "css",
+          "value": "a",
+          "selenium": "By.CSS_SELECTOR, 'a'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//a[normalize-space(text())='technerdssolutions.com']",
+          "selenium": "By.XPATH, \"//a[normalize-space(text())='technerdssolutions.com']\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "css",
+          "value": "a",
+          "selenium": "By.CSS_SELECTOR, 'a'",
+          "confidence": 0.65
+        }
+      },
+      "business_validation": {
+        "format": "link",
+        "test_valid": [
+          "click"
+        ],
+        "field_type": "a"
+      },
+      "category": "LINK"
+    },
+    {
+      "id": "elem_0005",
+      "tag": "form",
+      "type": "",
+      "text": "Forgot password?\nLogin",
+      "placeholder": "",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "css": {
+          "strategy": "css",
+          "value": "form.ng-untouched",
+          "selenium": "By.CSS_SELECTOR, 'form.ng-untouched'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//form",
+          "selenium": "By.XPATH, \"//form\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "css",
+          "value": "form.ng-untouched",
+          "selenium": "By.CSS_SELECTOR, 'form.ng-untouched'",
+          "confidence": 0.65
+        }
+      },
+      "business_validation": {
+        "format": "free text",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "field_type": ""
+      },
+      "category": "FORM_CONTAINER"
+    },
+    {
+      "id": "elem_0006",
+      "tag": "label",
+      "type": "",
+      "text": "",
+      "placeholder": "",
+      "aria_label": "",
+      "disabled": false,
+      "locators": {
+        "css": {
+          "strategy": "css",
+          "value": "label",
+          "selenium": "By.CSS_SELECTOR, 'label'",
+          "confidence": 0.65
+        },
+        "xpath": {
+          "strategy": "xpath",
+          "value": "//label",
+          "selenium": "By.XPATH, \"//label\"",
+          "confidence": 0.5
+        },
+        "best": {
+          "key": "css",
+          "value": "label",
+          "selenium": "By.CSS_SELECTOR, 'label'",
+          "confidence": 0.65
+        }
+      },
+      "business_validation": {
+        "format": "free text",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "field_type": ""
+      },
+      "category": "LABEL"
+    }
+  ]
+}

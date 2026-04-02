@@ -1,0 +1,17 @@
+2026-03-23 18:09:31,274 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-23 18:09:31,274 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-23 18:09:31,274 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-23 18:09:31,280 [INFO] planner -- Previous test plan archived → test_plan_20260323_180931.json
+2026-03-23 18:09:31,280 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-23 18:09:31,284 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-23 18:09:31,284 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-23 18:09:37,312 [INFO] planner -- AI response received — 7538 characters
+2026-03-23 18:09:37,312 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-23 18:09:37,312 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether both Email/ Mobile Number and Password fields are empty
+2026-03-23 18:09:37,312 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-23 18:09:37,312 [INFO] planner -- AI contributed 9 tests
+2026-03-23 18:09:37,312 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-23 18:09:37,312 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-23 18:09:37,312 [INFO] planner -- Final plan: 17 tests — 14 negative/validation first, 3 positive last (global order enforced)
+2026-03-23 18:09:37,327 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-23 18:09:37,328 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json

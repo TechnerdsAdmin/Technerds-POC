@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "screen_type": "LOGIN_SCREEN",
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "generated_at": "2026-03-24T06:29:26.934616Z",
+  "run_id": "20260324_062926",
+  "ai_model": "Meta-LLaMA-3-8B-Instruct.Q4_0.gguf",
+  "ai_available": true,
+  "test_suites": [
+    {
+      "suite_name": "AutoTestAI — All Tests",
+      "priority": "high",
+      "source": "merged",
+      "tests": [
+        {
+          "id": "AI-001",
+          "name": "To verify whether Username field is required",
+          "category": "validation",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Leave Username field empty",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Username": "[name] username"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-002",
+          "name": "To verify whether Password field is required",
+          "category": "validation",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Leave Password field empty",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Password": "[name] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-003",
+          "name": "To verify whether Login button is clickable without entering credentials",
+          "category": "validation",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Click on Login button",
+            "3. Verify page does not reload"
+          ],
+          "test_data": {},
+          "expected_result": "Page should not reload",
+          "locators": {
+            "Login": "[css] button.oxd-button"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_01",
+          "name": "To verify whether the system shows a validation message when the Username field is left empty.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Leave the Username field empty.\n3. Click on the Login button.",
+          "test_data": {
+            "Username": ""
+          },
+          "expected_result": "The system should display a validation message indicating that the Username field is required and should not proceed with the login.",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            },
+            "elem_0000": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            },
+            "target": "username",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            }
+          },
+          "business_rule_tested": "Username is a required field",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_03",
+          "name": "To verify whether the system shows a validation message when the Password field is left empty.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Leave the Password field empty.\n3. Click on the Login button.",
+          "test_data": {
+            "Password": ""
+          },
+          "expected_result": "The system should display a validation message indicating that the Password field is required and should not proceed with the login.",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            }
+          },
+          "business_rule_tested": "Password is a required field",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_08",
+          "name": "To verify whether the user is restricted from logging in without entering any credentials.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Leave the Email/Username field empty.\n3. Leave the Password field empty.\n4. Click on the 'Login' button.",
+          "test_data": {
+            "Email": "",
+            "Password": ""
+          },
+          "expected_result": "The system should display a validation message for the required fields and should not allow the user to log in.",
+          "locators": {
+            "submit_btn": "button.oxd-button",
+            "submit_strategy": "css",
+            "target_full": {
+              "strategy": "css",
+              "value": "button.oxd-button",
+              "key": "css",
+              "selenium": "By.CSS_SELECTOR, 'button.oxd-button'"
+            }
+          },
+          "business_rule_tested": "Login form must not submit with empty credentials",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "AI-004",
+          "name": "To verify whether SQL injection attempt in Username field is blocked",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'admin' in Username field and ' OR 1=1' in Password field",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "Username": "admin",
+            "Password": " OR 1=1"
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-005",
+          "name": "To verify whether SQL injection attempt in Password field is blocked",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'admin' in Username field and ' OR 1=1' in Password field",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "Username": "admin",
+            "Password": " OR 1=1"
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-006",
+          "name": "To verify whether Locked account is handled correctly",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'locked' in Username field and 'locked' in Password field",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "Username": "locked",
+            "Password": "locked"
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-007",
+          "name": "To verify whether Unregistered email is handled correctly",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'unregistered' in Username field and 'unregistered' in Password field",
+            "3. Click on Login button",
+            "4. Verify error message is displayed"
+          ],
+          "test_data": {
+            "Username": "unregistered",
+            "Password": "unregistered"
+          },
+          "expected_result": "Error message should be displayed",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_04",
+          "name": "To verify whether the system restricts login when an invalid Password is entered.",
+          "category": "negative",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Enter an invalid value in the Password field: 'short'\n3. Enter a value in the remaining fields.\n4. Click on the Login button.",
+          "test_data": {
+            "Password": "short"
+          },
+          "expected_result": "Password must be 8+ chars",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            }
+          },
+          "business_rule_tested": "Password must match required format",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_06",
+          "name": "To verify whether the Password field restricts input beyond 64 characters.",
+          "category": "boundary",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Enter more than 64 characters in the Password field.\n3. Click on the Login button.",
+          "test_data": {
+            "Password": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "expected_result": "The Password field should restrict input to a maximum of 64 characters, or the system should display an appropriate validation message.",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            }
+          },
+          "business_rule_tested": "Max length = 64",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "AI-008",
+          "name": "To verify whether Redirect after successful login",
+          "category": "positive",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'admin' in Username field and 'Welcome@123' in Password field",
+            "3. Click on Login button",
+            "4. Verify page redirects to dashboard"
+          ],
+          "test_data": {
+            "Username": "admin",
+            "Password": "Welcome@123"
+          },
+          "expected_result": "Page should redirect to dashboard",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password",
+            "Login": "[css] button.oxd-button"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-009",
+          "name": "To verify whether Session persistence after login",
+          "category": "positive",
+          "steps": [
+            "1. Navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+            "2. Enter 'admin' in Username field and 'Welcome@123' in Password field",
+            "3. Click on Login button",
+            "4. Verify session is persisted"
+          ],
+          "test_data": {
+            "Username": "admin",
+            "Password": "Welcome@123"
+          },
+          "expected_result": "Session should be persisted",
+          "locators": {
+            "Username": "[name] username",
+            "Password": "[name] password",
+            "Login": "[css] button.oxd-button"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_02",
+          "name": "To verify whether the Username field accepts a valid value.",
+          "category": "positive",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Enter a valid Username: 'jessianderson22201@gmail.com'\n3. Click on the Login button.",
+          "test_data": {
+            "Username": "jessianderson22201@gmail.com"
+          },
+          "expected_result": "The Username field should accept the valid input without any error message.",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            },
+            "elem_0000": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            },
+            "target": "username",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "username",
+              "key": "name",
+              "selenium": "By.NAME, 'username'"
+            }
+          },
+          "business_rule_tested": "Valid Username accepted",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_07",
+          "name": "To verify whether the Password field accepts a valid value.",
+          "category": "positive",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Enter a valid Password: 'Welcome@123'\n3. Click on the Login button.",
+          "test_data": {
+            "Password": "Welcome@123"
+          },
+          "expected_result": "The Password field should accept the valid input without any error message.",
+          "locators": {
+            "best": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "name",
+            "target_full": {
+              "strategy": "name",
+              "value": "password",
+              "key": "name",
+              "selenium": "By.NAME, 'password'"
+            }
+          },
+          "business_rule_tested": "Valid Password accepted",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_09",
+          "name": "To verify whether the user is able to successfully log in with valid credentials.",
+          "category": "positive",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login\n2. Enter the registered email ID in the Email/Username field: jessianderson22201@gmail.com\n3. Enter the correct password in the Password field: Welcome@123\n4. Click on the 'Login' button.\n5. Verify the page navigates away from the login screen.",
+          "test_data": {
+            "Email": "jessianderson22201@gmail.com",
+            "Password": "Welcome@123"
+          },
+          "expected_result": "The user should be successfully logged in and should be redirected to the application's main page (e.g. Timesheet dashboard).",
+          "locators": {
+            "submit_btn": "button.oxd-button",
+            "submit_strategy": "css",
+            "target_full": {
+              "strategy": "css",
+              "value": "button.oxd-button",
+              "key": "css",
+              "selenium": "By.CSS_SELECTOR, 'button.oxd-button'"
+            }
+          },
+          "business_rule_tested": "Valid credentials must allow login and navigate to dashboard",
+          "_suite": "Baseline Deterministic Tests"
+        }
+      ]
+    }
+  ]
+}

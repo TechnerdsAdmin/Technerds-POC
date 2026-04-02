@@ -1,0 +1,461 @@
+{
+  "summary": {
+    "total": 12,
+    "passed": 10,
+    "failed": 2,
+    "skipped": 0,
+    "errors": 0,
+    "pass_rate": "83.3%",
+    "duration_s": 954.97,
+    "executed_at": "2026-04-01T11:24:48.579613Z"
+  },
+  "results": [
+    {
+      "id": "AI-004",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether SQL injection attempts in Email/ Mobile Number field",
+      "category": "NEGATIVE",
+      "status": "PASS",
+      "actual_result": "Error shown: 'User name or password is incorrect'",
+      "expected_result": "",
+      "duration_s": 62.2,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter SQL injection text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter valid text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify error message for Email/ Mobile Number field",
+          "result": "Error shown: 'User name or password is incorrect'",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:09:55.826399Z",
+      "screenshot": ""
+    },
+    {
+      "id": "AI-005",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether locked account",
+      "category": "NEGATIVE",
+      "status": "FAIL",
+      "actual_result": "No error message found (app may handle silently)",
+      "expected_result": "",
+      "duration_s": 161.08,
+      "error_message": "No error message found (app may handle silently)",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter valid text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter valid text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify error message for locked account",
+          "result": "No error message found (app may handle silently)",
+          "passed": false
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:12:36.913305Z",
+      "screenshot": "c:\\Selenium Python\\Selenium_Python\\AutoTestAI_v4.0_FINAL\\reports\\screenshots\\AI-005_164236.png"
+    },
+    {
+      "id": "AI-006",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether unregistered Email/ Mobile Number",
+      "category": "NEGATIVE",
+      "status": "FAIL",
+      "actual_result": "No error message found (app may handle silently)",
+      "expected_result": "",
+      "duration_s": 171.7,
+      "error_message": "No error message found (app may handle silently)",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter unregistered Email/ Mobile Number in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter valid text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify error message for unregistered Email/ Mobile Number",
+          "result": "No error message found (app may handle silently)",
+          "passed": false
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:15:28.904091Z",
+      "screenshot": "c:\\Selenium Python\\Selenium_Python\\AutoTestAI_v4.0_FINAL\\reports\\screenshots\\AI-006_164528.png"
+    },
+    {
+      "id": "NERDPPL_WEB_LOGIN_TC_03",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether the system restricts login when an invalid ***** is entered.",
+      "category": "NEGATIVE",
+      "status": "PASS",
+      "actual_result": "Clicked [class*='submit']",
+      "expected_result": "",
+      "duration_s": 34.74,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter an invalid value in the ***** field: 'short'",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter a value in the remaining fields.",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on the Login button.",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:16:03.866720Z",
+      "screenshot": ""
+    },
+    {
+      "id": "AI-001",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether Email/ Mobile Number field is required",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Error shown: 'UserName is Required\nPassword is Required\nForgot password?\nLogin'",
+      "expected_result": "",
+      "duration_s": 78.66,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter empty text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "4. Verify error message for Email/ Mobile Number field",
+          "result": "Error shown: 'UserName is Required\nPassword is Required\nForgot password?\nLogin'",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:17:22.528569Z",
+      "screenshot": ""
+    },
+    {
+      "id": "AI-002",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether Password field is required",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Error shown: 'Password is Required\nForgot password?\nLogin'",
+      "expected_result": "",
+      "duration_s": 81.44,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter valid text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter empty text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify error message for Password field",
+          "result": "Error shown: 'Password is Required\nForgot password?\nLogin'",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:18:43.976323Z",
+      "screenshot": ""
+    },
+    {
+      "id": "AI-003",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether empty Email/ Mobile Number and Password fields",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Error shown: 'UserName is Required\nPassword is Required\nForgot password?\nLogin'",
+      "expected_result": "",
+      "duration_s": 79.47,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter empty text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter empty text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify error message for Email/ Mobile Number and Password fields",
+          "result": "Error shown: 'UserName is Required\nPassword is Required\nForgot password?\nLogin'",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:20:03.455646Z",
+      "screenshot": ""
+    },
+    {
+      "id": "NERDPPL_WEB_LOGIN_TC_01",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty.",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Clicked [class*='submit']",
+      "expected_result": "",
+      "duration_s": 23.12,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Leave the Email/ Mobile Number field empty.",
+          "result": "Step noted: 2. Leave the Email/ Mobile Number field empty.",
+          "passed": true
+        },
+        {
+          "step": "3. Click on the Login button.",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:20:26.582071Z",
+      "screenshot": ""
+    },
+    {
+      "id": "NERDPPL_WEB_LOGIN_TC_02",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether the system shows a validation message when the ***** field is left empty.",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Clicked [class*='submit']",
+      "expected_result": "",
+      "duration_s": 22.94,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Leave the ***** field empty.",
+          "result": "Step noted: 2. Leave the ***** field empty.",
+          "passed": true
+        },
+        {
+          "step": "3. Click on the Login button.",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:20:49.530849Z",
+      "screenshot": ""
+    },
+    {
+      "id": "NERDPPL_WEB_LOGIN_TC_06",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether the user is restricted from logging in without entering any credentials.",
+      "category": "VALIDATION",
+      "status": "PASS",
+      "actual_result": "Clicked [class*='submit']",
+      "expected_result": "",
+      "duration_s": 23.12,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Leave the Email/Username field empty.",
+          "result": "Step noted: 2. Leave the Email/Username field empty.",
+          "passed": true
+        },
+        {
+          "step": "3. Leave the Password field empty.",
+          "result": "Step noted: 3. Leave the Password field empty.",
+          "passed": true
+        },
+        {
+          "step": "4. Click on the 'Login' button.",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:21:12.669297Z",
+      "screenshot": ""
+    },
+    {
+      "id": "NERDPPL_WEB_LOGIN_TC_05",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether the ***** field restricts input beyond 64 characters.",
+      "category": "BOUNDARY",
+      "status": "PASS",
+      "actual_result": "Clicked [class*='submit']",
+      "expected_result": "",
+      "duration_s": 33.71,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter more than 64 characters in the ***** field.",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Click on the Login button.",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:21:46.403400Z",
+      "screenshot": ""
+    },
+    {
+      "id": "AI-007",
+      "suite": "Approved Test Suite",
+      "name": "To verify whether redirect after successful login",
+      "category": "POSITIVE",
+      "status": "PASS",
+      "actual_result": "Login successful — redirected to https://qa-nerdpeople.technerdssolutions.com/home",
+      "expected_result": "",
+      "duration_s": 62.09,
+      "error_message": "",
+      "step_details": [
+        {
+          "step": "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "result": "Navigated to https://qa-nerdpeople.technerdssolutions.com/account/login",
+          "passed": true
+        },
+        {
+          "step": "2. Enter valid text in Email/ Mobile Number field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "3. Enter valid text in Password field",
+          "result": "Filled 1 field(s)",
+          "passed": true
+        },
+        {
+          "step": "4. Click on Login button",
+          "result": "Clicked [class*='submit']",
+          "passed": true
+        },
+        {
+          "step": "5. Verify redirect to dashboard",
+          "result": "Login successful — redirected to https://qa-nerdpeople.technerdssolutions.com/home",
+          "passed": true
+        }
+      ],
+      "executed_by": "AutoTestAI-runner",
+      "executed_at": "2026-04-01T11:22:48.497881Z",
+      "screenshot": ""
+    }
+  ]
+}

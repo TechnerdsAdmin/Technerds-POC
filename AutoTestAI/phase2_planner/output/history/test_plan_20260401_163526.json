@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "screen_type": "LOGIN_SCREEN",
+  "url": "https://books.toscrape.com/",
+  "generated_at": "2026-04-01T11:03:33.596585Z",
+  "run_id": "20260401_110333",
+  "ai_model": "Meta-LLaMA-3-8B-Instruct.Q4_0.gguf",
+  "ai_available": true,
+  "test_suites": [
+    {
+      "suite_name": "AutoTestAI — All Tests",
+      "priority": "high",
+      "source": "merged",
+      "tests": [
+        {
+          "id": "NERDPPL_WEB_HOME_TC_01",
+          "name": "To verify whether the user is restricted from logging in without entering any credentials.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered account holder.\n2. User must have valid login credentials (email and password).\n3. The application login page must be accessible in the browser.",
+          "steps": "1. Open the browser and navigate to the URL: https://books.toscrape.com/\n2. Leave the Email/Username field empty.\n3. Leave the Password field empty.\n4. Click on the 'Add to basket' button.",
+          "test_data": {
+            "Email": "",
+            "Password": ""
+          },
+          "expected_result": "The system should display a validation message for the required fields and should not allow the user to log in.",
+          "locators": {
+            "submit_btn": "button.btn",
+            "submit_strategy": "css",
+            "target_full": {
+              "strategy": "css",
+              "value": "button.btn",
+              "key": "css",
+              "selenium": "By.CSS_SELECTOR, 'button.btn'"
+            }
+          },
+          "business_rule_tested": "Login form must not submit with empty credentials",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "AI-002",
+          "name": "To verify whether login with wrong password is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as 'test@example.com' in the email field",
+            "3. Enter password as 'wrongpassword' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "test@example.com",
+            "password": "wrongpassword"
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-003",
+          "name": "To verify whether login with empty email is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as '' in the email field",
+            "3. Enter password as 'password' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "",
+            "password": "password"
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-004",
+          "name": "To verify whether login with empty password is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as 'test@example.com' in the email field",
+            "3. Enter password as '' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "test@example.com",
+            "password": ""
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-005",
+          "name": "To verify whether login with empty email and password is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as '' in the email field",
+            "3. Enter password as '' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "",
+            "password": ""
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-006",
+          "name": "To verify whether SQL injection attempt in email field is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as 'test@example.com' OR 1=1 in the email field",
+            "3. Enter password as 'password' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "test@example.com' OR 1=1",
+            "password": "password"
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-007",
+          "name": "To verify whether login with locked account is unsuccessful",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as 'locked@example.com' in the email field",
+            "3. Enter password as 'password' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is not logged in"
+          ],
+          "test_data": {
+            "email": "locked@example.com",
+            "password": "password"
+          },
+          "expected_result": "The user should not be logged in",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-001",
+          "name": "To verify whether login with correct credentials is successful",
+          "category": "positive",
+          "steps": [
+            "1. Navigate to https://books.toscrape.com/",
+            "2. Enter email as 'test@example.com' in the email field",
+            "3. Enter password as 'password' in the password field",
+            "4. Click on the login button",
+            "5. Verify that the user is logged in successfully"
+          ],
+          "test_data": {
+            "email": "test@example.com",
+            "password": "password"
+          },
+          "expected_result": "The user should be logged in successfully",
+          "locators": {
+            "email": "[css] #id_email",
+            "password": "[css] #id_password",
+            "login_button": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        }
+      ]
+    }
+  ]
+}

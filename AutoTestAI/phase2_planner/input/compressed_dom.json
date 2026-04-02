@@ -1,0 +1,183 @@
+{
+  "screen_type": "LOGIN_SCREEN",
+  "url": "https://qa-nerdpeople.technerdssolutions.com/account/login",
+  "page_title": "NerdPeople",
+  "url_context": {
+    "domain": "qa-nerdpeople.technerdssolutions.com",
+    "path": "account/login",
+    "page": "login",
+    "full_url": "https://qa-nerdpeople.technerdssolutions.com/account/login"
+  },
+  "original_count": 7,
+  "compressed_count": 7,
+  "compressed_elements": [
+    {
+      "id": "elem_0000",
+      "category": "AUTH_FIELD",
+      "tag": "input",
+      "type": "text",
+      "placeholder": "Email/ Mobile Number",
+      "text": "",
+      "locator": "userName",
+      "locator_type": "id",
+      "validation": {
+        "required": false,
+        "format": "free text",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "rules": []
+      }
+    },
+    {
+      "id": "elem_0001",
+      "category": "AUTH_FIELD",
+      "tag": "input",
+      "type": "password",
+      "placeholder": "*****",
+      "text": "",
+      "locator": "password",
+      "locator_type": "id",
+      "validation": {
+        "required": false,
+        "format": "min 8 chars with upper, lower, digit, special",
+        "min_length": 8,
+        "max_length": 64,
+        "error_msg": "Password must be 8+ chars",
+        "test_valid": [
+          "Pass@1234"
+        ],
+        "test_invalid": [
+          "short",
+          "alllower1!"
+        ],
+        "rules": [
+          "uppercase",
+          "lowercase",
+          "digit",
+          "special_char"
+        ]
+      }
+    },
+    {
+      "id": "elem_0002",
+      "category": "SUBMIT_BUTTON",
+      "tag": "button",
+      "type": "submit",
+      "placeholder": "",
+      "text": "Login",
+      "locator": "button.btn",
+      "locator_type": "css",
+      "validation": {
+        "required": false,
+        "format": "button",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "click"
+        ],
+        "test_invalid": [],
+        "rules": []
+      }
+    },
+    {
+      "id": "elem_0003",
+      "category": "LINK",
+      "tag": "a",
+      "type": "",
+      "placeholder": "",
+      "text": "Forgot password?",
+      "locator": "a.btn",
+      "locator_type": "css",
+      "validation": {
+        "required": false,
+        "format": "link",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "click"
+        ],
+        "test_invalid": [],
+        "rules": []
+      }
+    },
+    {
+      "id": "elem_0004",
+      "category": "LINK",
+      "tag": "a",
+      "type": "",
+      "placeholder": "",
+      "text": "technerdssolutions.com",
+      "locator": "a",
+      "locator_type": "css",
+      "validation": {
+        "required": false,
+        "format": "link",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "click"
+        ],
+        "test_invalid": [],
+        "rules": []
+      }
+    },
+    {
+      "id": "elem_0005",
+      "category": "FORM_CONTAINER",
+      "tag": "form",
+      "type": "",
+      "placeholder": "",
+      "text": "Forgot password?\nLogin",
+      "locator": "form.ng-untouched",
+      "locator_type": "css",
+      "validation": {
+        "required": false,
+        "format": "free text",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "rules": []
+      }
+    },
+    {
+      "id": "elem_0006",
+      "category": "LABEL",
+      "tag": "label",
+      "type": "",
+      "placeholder": "",
+      "text": "",
+      "locator": "label",
+      "locator_type": "css",
+      "validation": {
+        "required": false,
+        "format": "free text",
+        "min_length": "",
+        "max_length": "",
+        "error_msg": "",
+        "test_valid": [
+          "valid text"
+        ],
+        "test_invalid": [
+          ""
+        ],
+        "rules": []
+      }
+    }
+  ]
+}

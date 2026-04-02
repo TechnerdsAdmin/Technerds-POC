@@ -1,0 +1,126 @@
+{
+  "seed": "https://books.toscrape.com/",
+  "total": 20,
+  "pages": [
+    {
+      "index": 1,
+      "url": "https://books.toscrape.com/",
+      "title": "All products | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 2,
+      "url": "https://books.toscrape.com/index.html",
+      "title": "All products | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 3,
+      "url": "https://books.toscrape.com/catalogue/category/books_1/index.html",
+      "title": "Books | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 4,
+      "url": "https://books.toscrape.com/catalogue/category/books/travel_2/index.html",
+      "title": "Travel | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 5,
+      "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+      "title": "Mystery | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 6,
+      "url": "https://books.toscrape.com/catalogue/category/books/historical-fiction_4/index.html",
+      "title": "Historical Fiction | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 7,
+      "url": "https://books.toscrape.com/catalogue/category/books/sequential-art_5/index.html",
+      "title": "Sequential Art | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 8,
+      "url": "https://books.toscrape.com/catalogue/category/books/classics_6/index.html",
+      "title": "Classics | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 9,
+      "url": "https://books.toscrape.com/catalogue/category/books/philosophy_7/index.html",
+      "title": "Philosophy | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 10,
+      "url": "https://books.toscrape.com/catalogue/category/books/romance_8/index.html",
+      "title": "Romance | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 11,
+      "url": "https://books.toscrape.com/catalogue/category/books/womens-fiction_9/index.html",
+      "title": "Womens Fiction | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 12,
+      "url": "https://books.toscrape.com/catalogue/category/books/fiction_10/index.html",
+      "title": "Fiction | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 13,
+      "url": "https://books.toscrape.com/catalogue/category/books/childrens_11/index.html",
+      "title": "Childrens | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 14,
+      "url": "https://books.toscrape.com/catalogue/category/books/religion_12/index.html",
+      "title": "Religion | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 15,
+      "url": "https://books.toscrape.com/catalogue/category/books/nonfiction_13/index.html",
+      "title": "Nonfiction | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 16,
+      "url": "https://books.toscrape.com/catalogue/category/books/music_14/index.html",
+      "title": "Music | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 17,
+      "url": "https://books.toscrape.com/catalogue/category/books/default_15/index.html",
+      "title": "Default | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 18,
+      "url": "https://books.toscrape.com/catalogue/category/books/science-fiction_16/index.html",
+      "title": "Science Fiction | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 19,
+      "url": "https://books.toscrape.com/catalogue/category/books/sports-and-games_17/index.html",
+      "title": "Sports and Games | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 20,
+      "url": "https://books.toscrape.com/catalogue/category/books/add-a-comment_18/index.html",
+      "title": "Add a comment | Books to Scrape - Sandbox",
+      "screen_type": "LOGIN_SCREEN"
+    }
+  ]
+}

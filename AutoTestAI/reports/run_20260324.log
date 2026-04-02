@@ -1,0 +1,726 @@
+2026-03-24 11:25:45,891 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 11:25:45,892 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 11:25:45,894 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-24 11:25:45,897 [INFO] planner -- Previous test plan archived → test_plan_20260324_112545.json
+2026-03-24 11:25:45,897 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 11:25:45,897 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 11:25:45,897 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 11:25:56,598 [INFO] planner -- AI response received — 7403 characters
+2026-03-24 11:25:56,598 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 11:25:56,598 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 11:25:56,598 [INFO] planner -- AI contributed 9 tests
+2026-03-24 11:25:56,606 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 11:25:56,607 [DEBUG] planner -- Duplicate skipped: To verify whether Email/ Mobile Number field accepts empty value
+2026-03-24 11:25:56,609 [DEBUG] planner -- Duplicate skipped: To verify whether Password field accepts empty value
+2026-03-24 11:25:56,609 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 11:25:56,610 [INFO] planner -- Final plan: 15 tests — 12 negative/validation first, 3 positive last (global order enforced)
+2026-03-24 11:25:56,617 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:25:56,617 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:25:56,835 [INFO] report_builder -- Excel saved → INPUT_app_v.5_qa-nerdpeople_login.xlsx
+2026-03-24 11:26:04,289 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 11:26:12,403 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 11:30:21,113 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 11:30:21,113 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 11:30:21,113 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-24 11:30:21,113 [INFO] planner -- Previous test plan archived → test_plan_20260324_113021.json
+2026-03-24 11:30:21,113 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 11:30:21,127 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 11:30:21,128 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 11:30:28,680 [INFO] planner -- AI response received — 6826 characters
+2026-03-24 11:30:28,684 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 11:30:28,686 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 11:30:28,687 [INFO] planner -- AI contributed 9 tests
+2026-03-24 11:30:28,687 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 11:30:28,687 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 11:30:28,688 [INFO] planner -- Final plan: 17 tests — 12 negative/validation first, 5 positive last (global order enforced)
+2026-03-24 11:30:28,693 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:30:28,694 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:30:28,841 [INFO] report_builder -- Excel saved → INPUT_app_v.6_qa-nerdpeople_login.xlsx
+2026-03-24 11:30:35,757 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 11:30:41,228 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 11:30:43,939 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 11:30:43,939 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 11:31:54,874 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether redirect after successful login is ha (70.92s)
+2026-03-24 11:31:54,876 [INFO] executor -- [PASS] AI-008 -- To verify whether redirect after successful login is handled correctly (70.92s)
+2026-03-24 11:31:55,033 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 11:33:08,560 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether session persistence after login is ha (73.6s)
+2026-03-24 11:33:08,560 [INFO] executor -- [PASS] AI-009 -- To verify whether session persistence after login is handled correctly (73.6s)
+2026-03-24 11:33:08,587 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 11:34:19,103 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accept (70.53s)
+2026-03-24 11:34:19,103 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accepts a valid value. (70.53s)
+2026-03-24 11:34:46,316 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value (27.2s)
+2026-03-24 11:34:46,316 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value. (27.2s)
+2026-03-24 11:35:49,309 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log  (62.98s)
+2026-03-24 11:35:49,309 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log in with valid credentials. (62.98s)
+2026-03-24 11:35:49,348 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 11:38:37,985 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether SQL injection attempt in Email/ Mobil (168.33s)
+2026-03-24 11:38:37,986 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 11:38:38,159 [INFO] executor -- Screenshot → screenshots\FAIL_AI-004.png
+2026-03-24 11:38:38,160 [INFO] executor -- [FAIL] AI-004 -- To verify whether SQL injection attempt in Email/ Mobile Number field is blocked (168.33s)
+2026-03-24 11:38:38,161 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 11:39:39,356 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether SQL injection attempt in Password fie (61.17s)
+2026-03-24 11:39:39,362 [INFO] executor -- [PASS] AI-005 -- To verify whether SQL injection attempt in Password field is blocked (61.17s)
+2026-03-24 11:42:19,252 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether locked account is handled correctly (159.6s)
+2026-03-24 11:42:19,252 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 11:42:19,413 [INFO] executor -- Screenshot → screenshots\FAIL_AI-006.png
+2026-03-24 11:42:19,415 [INFO] executor -- [FAIL] AI-006 -- To verify whether locked account is handled correctly (159.6s)
+2026-03-24 11:42:19,415 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 11:43:19,400 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether unregistered email is handled correct (59.97s)
+2026-03-24 11:43:19,400 [INFO] executor -- [PASS] AI-007 -- To verify whether unregistered email is handled correctly (59.97s)
+2026-03-24 11:43:44,764 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an in (25.35s)
+2026-03-24 11:43:44,765 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an invalid ***** is entered. (25.35s)
+2026-03-24 11:44:21,521 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the ***** field restricts input beyon (36.74s)
+2026-03-24 11:44:21,521 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the ***** field restricts input beyond 64 characters. (36.74s)
+2026-03-24 11:45:07,062 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (45.52s)
+2026-03-24 11:45:07,062 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (45.52s)
+2026-03-24 11:45:52,735 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Password field is required (45.66s)
+2026-03-24 11:45:52,736 [INFO] executor -- [PASS] AI-002 -- To verify whether Password field is required (45.66s)
+2026-03-24 11:46:38,785 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether both Email/ Mobile Number and Passwor (46.03s)
+2026-03-24 11:46:38,786 [INFO] executor -- [PASS] AI-003 -- To verify whether both Email/ Mobile Number and Password fields are required (46.03s)
+2026-03-24 11:47:02,216 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.42s)
+2026-03-24 11:47:02,216 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.42s)
+2026-03-24 11:47:25,670 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message (23.44s)
+2026-03-24 11:47:25,670 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message when the ***** field is left empty. (23.44s)
+2026-03-24 11:47:49,186 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging i (23.5s)
+2026-03-24 11:47:49,187 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging in without entering any credentials. (23.5s)
+2026-03-24 11:47:49,196 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-24 11:47:49,197 [INFO] result_logger -- TOTAL:17  PASS:15  FAIL:2  SKIP:0  (1025.25s)
+2026-03-24 11:47:49,441 [INFO] report_builder -- Excel saved → OUTPUT_app_v.6_qa-nerdpeople_login.xlsx
+2026-03-24 11:57:21,043 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 11:57:27,201 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 11:57:27,206 [INFO] ui_scanner -- Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-24 11:57:34,698 [INFO] ui_scanner -- Page title: 'OrangeHRM'
+2026-03-24 11:57:34,699 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-03-24 11:57:36,760 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-03-24 11:57:36,760 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-03-24 11:57:53,816 [INFO] ui_scanner -- Found 11 raw elements
+2026-03-24 11:57:53,816 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-03-24 11:57:53,816 [INFO] ui_scanner -- Phase 1 scan complete in 26.61s — 11 elements, screen=LOGIN_SCREEN
+2026-03-24 11:57:53,816 [INFO] locator_extractor -- Locator extraction complete — 11 elements enriched
+2026-03-24 11:57:53,843 [INFO] bs4_verifier -- BS4 verification: 11 kept, 0 removed
+2026-03-24 11:57:53,844 [INFO] element_classifier -- Element classification complete
+2026-03-24 11:57:53,844 [INFO] ui_validator -- Deduplication: 7 unique, 4 duplicates removed
+2026-03-24 11:57:53,881 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 11:57:53,882 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 11:57:53,882 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 7
+2026-03-24 11:59:04,015 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-03-24 11:59:18,601 [INFO] element_filter -- Noise filter: 3 kept, 4 removed
+2026-03-24 11:59:18,601 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 11:59:18,601 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-24 11:59:18,608 [INFO] planner -- Previous test plan archived → test_plan_20260324_115918.json
+2026-03-24 11:59:18,609 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 11:59:18,613 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 11:59:18,614 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ opensource-demo.orangehrmlive.com/login
+2026-03-24 11:59:26,927 [INFO] planner -- AI response received — 7610 characters
+2026-03-24 11:59:26,930 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 11:59:26,934 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 11:59:26,934 [INFO] planner -- AI contributed 9 tests
+2026-03-24 11:59:26,935 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 11:59:26,935 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid Password is entered.
+2026-03-24 11:59:26,937 [INFO] planner -- Final plan: 17 tests — 12 negative/validation first, 5 positive last (global order enforced)
+2026-03-24 11:59:26,943 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:59:26,944 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 11:59:27,092 [INFO] report_builder -- Excel saved → INPUT_orange_test_demo_opensource-demo_login.xlsx
+2026-03-24 12:10:27,791 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 12:10:27,791 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 12:10:48,685 [INFO] result_logger -- [31m[FAIL][0m AI-008 -- To verify whether Redirect after successful login (20.69s)
+2026-03-24 12:10:48,686 [ERROR] result_logger --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/log
+2026-03-24 12:10:48,828 [INFO] executor -- Screenshot → screenshots\FAIL_AI-008.png
+2026-03-24 12:10:48,828 [INFO] executor -- [FAIL] AI-008 -- To verify whether Redirect after successful login (20.69s)
+2026-03-24 12:10:48,828 [ERROR] executor --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+  Check credentials in config/environment.json
+2026-03-24 12:11:07,931 [INFO] result_logger -- [31m[FAIL][0m AI-009 -- To verify whether Session persistence after login (18.89s)
+2026-03-24 12:11:07,931 [ERROR] result_logger --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/log
+2026-03-24 12:11:08,085 [INFO] executor -- Screenshot → screenshots\FAIL_AI-009.png
+2026-03-24 12:11:08,085 [INFO] executor -- [FAIL] AI-009 -- To verify whether Session persistence after login (18.89s)
+2026-03-24 12:11:08,085 [ERROR] executor --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+  Check credentials in config/environment.json
+2026-03-24 12:11:31,810 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Username field accepts a valid va (23.72s)
+2026-03-24 12:11:31,811 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Username field accepts a valid value. (23.72s)
+2026-03-24 12:11:35,379 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the Password field accepts a valid va (3.55s)
+2026-03-24 12:11:35,379 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the Password field accepts a valid value. (3.55s)
+2026-03-24 12:12:07,118 [INFO] result_logger -- [31m[FAIL][0m NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log  (31.64s)
+2026-03-24 12:12:07,119 [ERROR] result_logger --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/log
+2026-03-24 12:12:07,203 [INFO] executor -- Screenshot → screenshots\FAIL_NERDPPL_WEB_LOGIN_TC_09.png
+2026-03-24 12:12:07,203 [INFO] executor -- [FAIL] NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log in with valid credentials. (31.64s)
+2026-03-24 12:12:07,204 [ERROR] executor --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+  Check credentials in config/environment.json
+2026-03-24 12:12:32,359 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether SQL injection attempt in Username fie (25.15s)
+2026-03-24 12:12:32,359 [INFO] executor -- [PASS] AI-004 -- To verify whether SQL injection attempt in Username field is blocked (25.15s)
+2026-03-24 12:12:57,165 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether SQL injection attempt in Password fie (24.79s)
+2026-03-24 12:12:57,165 [INFO] executor -- [PASS] AI-005 -- To verify whether SQL injection attempt in Password field is blocked (24.79s)
+2026-03-24 12:13:18,237 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether Locked account is handled correctly (21.04s)
+2026-03-24 12:13:18,238 [INFO] executor -- [PASS] AI-006 -- To verify whether Locked account is handled correctly (21.04s)
+2026-03-24 12:13:42,060 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether Unregistered email is handled correct (23.8s)
+2026-03-24 12:13:42,060 [INFO] executor -- [PASS] AI-007 -- To verify whether Unregistered email is handled correctly (23.8s)
+2026-03-24 12:13:47,642 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an in (5.57s)
+2026-03-24 12:13:47,642 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an invalid Password is entered. (5.57s)
+2026-03-24 12:14:01,491 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the Password field restricts input be (13.82s)
+2026-03-24 12:14:01,491 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the Password field restricts input beyond 64 characters. (13.82s)
+2026-03-24 12:14:23,587 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Username field is required (22.08s)
+2026-03-24 12:14:23,587 [INFO] executor -- [PASS] AI-001 -- To verify whether Username field is required (22.08s)
+2026-03-24 12:14:42,895 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Password field is required (19.29s)
+2026-03-24 12:14:42,895 [INFO] executor -- [PASS] AI-002 -- To verify whether Password field is required (19.29s)
+2026-03-24 12:14:59,001 [INFO] result_logger -- [31m[FAIL][0m AI-003 -- To verify whether Login button is clickable without ent (15.94s)
+2026-03-24 12:14:59,002 [ERROR] result_logger --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/log
+2026-03-24 12:14:59,126 [INFO] executor -- Screenshot → screenshots\FAIL_AI-003.png
+2026-03-24 12:14:59,126 [INFO] executor -- [FAIL] AI-003 -- To verify whether Login button is clickable without entering credentials (15.94s)
+2026-03-24 12:14:59,126 [ERROR] executor --        -> Login FAILED — still on login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+  Check credentials in config/environment.json
+2026-03-24 12:15:02,771 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (3.62s)
+2026-03-24 12:15:02,776 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Username field is left empty. (3.62s)
+2026-03-24 12:15:05,714 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message (2.91s)
+2026-03-24 12:15:05,714 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message when the Password field is left empty. (2.91s)
+2026-03-24 12:15:09,791 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging i (4.06s)
+2026-03-24 12:15:09,793 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging in without entering any credentials. (4.06s)
+2026-03-24 12:15:09,803 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-24 12:15:09,803 [INFO] result_logger -- TOTAL:17  PASS:13  FAIL:4  SKIP:0  (282.01s)
+2026-03-24 12:15:09,889 [INFO] report_builder -- Excel saved → OUTPUT_orange_test_demo_opensource-demo_login.xlsx
+2026-03-24 12:17:59,384 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 12:18:03,515 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 12:18:03,517 [INFO] ui_scanner -- Navigating to: https://automationexercise.com/
+2026-03-24 12:18:03,902 [INFO] ui_scanner -- Page title: 'Website Blocked: Shopping'
+2026-03-24 12:18:03,902 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-03-24 12:18:05,975 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-03-24 12:18:05,977 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-03-24 12:18:22,425 [WARNING] ui_scanner -- Scan error for <form>: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.80)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bdb2d]
+	chromedriver!(No symbol) [0x7ff6390a92f0]
+	chromedriver!(No symbol) [0x7ff6390a924c]
+	chromedriver!(No symbol) [0x7ff6390a7ac3]
+	chromedriver!(No symbol) [0x7ff6390a865f]
+	chromedriver!(No symbol) [0x7ff6390c3436]
+	chromedriver!(No symbol) [0x7ff6390c3f7b]
+	chromedriver!(No symbol) [0x7ff6390c8bc5]
+	chromedriver!(No symbol) [0x7ff6390c8c8f]
+	chromedriver!(No symbol) [0x7ff63911631e]
+	chromedriver!(No symbol) [0x7ff639116eac]
+	chromedriver!(No symbol) [0x7ff639167017]
+	chromedriver!(No symbol) [0x7ff639163b9b]
+	chromedriver!(No symbol) [0x7ff639109298]
+	chromedriver!(No symbol) [0x7ff63910a183]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff639363634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6393637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff639347e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:18:22,677 [WARNING] ui_scanner -- Scan error for <label>: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:18:22,681 [WARNING] ui_scanner -- Scan error for <textarea>: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:18:22,682 [INFO] ui_scanner -- Found 1 raw elements
+2026-03-24 12:18:22,683 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-03-24 12:18:22,683 [INFO] ui_scanner -- Phase 1 scan complete in 19.17s — 1 elements, screen=LOGIN_SCREEN
+2026-03-24 12:18:22,684 [INFO] locator_extractor -- Locator extraction complete — 1 elements enriched
+2026-03-24 12:18:22,687 [WARNING] bs4_verifier -- BS4 parse failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+ — skipping verification
+2026-03-24 12:18:22,688 [INFO] element_classifier -- Element classification complete
+2026-03-24 12:18:22,688 [INFO] ui_validator -- Deduplication: 1 unique, 0 duplicates removed
+2026-03-24 12:19:59,535 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 12:20:01,761 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 12:20:01,763 [INFO] ui_scanner -- Navigating to: https://demo.opencart.com/
+2026-03-24 12:20:02,249 [INFO] ui_scanner -- Page title: 'Just a moment...'
+2026-03-24 12:20:02,249 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-03-24 12:20:11,038 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-03-24 12:20:11,038 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-03-24 12:20:40,732 [INFO] ui_scanner -- Found 64 raw elements
+2026-03-24 12:20:40,732 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-03-24 12:20:40,732 [INFO] ui_scanner -- Phase 1 scan complete in 38.97s — 64 elements, screen=LOGIN_SCREEN
+2026-03-24 12:20:40,732 [INFO] locator_extractor -- Locator extraction complete — 64 elements enriched
+2026-03-24 12:20:40,766 [INFO] bs4_verifier -- BS4 verification: 64 kept, 0 removed
+2026-03-24 12:20:40,766 [INFO] element_classifier -- Element classification complete
+2026-03-24 12:20:40,766 [INFO] ui_validator -- Deduplication: 33 unique, 31 duplicates removed
+2026-03-24 12:20:40,806 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 12:20:40,806 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 12:20:40,806 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 33
+2026-03-24 12:20:43,218 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-03-24 12:20:50,048 [INFO] element_filter -- Noise filter: 6 kept, 27 removed
+2026-03-24 12:20:50,048 [INFO] element_prioritizer -- Elements prioritized — top: SUBMIT_BUTTON
+2026-03-24 12:20:50,050 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (4 invalid/validation, 5 positive)
+2026-03-24 12:20:50,057 [INFO] planner -- Previous test plan archived → test_plan_20260324_122050.json
+2026-03-24 12:20:50,057 [INFO] prompt_builder -- DOM compressed: 33 -> 20 elements
+2026-03-24 12:20:50,065 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 12:20:50,067 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ demo.opencart.com/home
+2026-03-24 12:20:56,297 [INFO] planner -- AI response received — 6749 characters
+2026-03-24 12:20:56,297 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 12:20:56,297 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-24 12:20:56,297 [INFO] planner -- AI contributed 10 tests
+2026-03-24 12:20:56,297 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is restricted from logging in without entering any credentials.
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is restricted from logging in without entering any credentials.
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is restricted from logging in without entering any credentials.
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is able to successfully log in with valid credentials.
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is able to successfully log in with valid credentials.
+2026-03-24 12:20:56,297 [DEBUG] planner -- Duplicate skipped: To verify whether the user is able to successfully log in with valid credentials.
+2026-03-24 12:20:56,297 [INFO] planner -- Final plan: 13 tests — 8 negative/validation first, 5 positive last (global order enforced)
+2026-03-24 12:20:56,312 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 12:20:56,312 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 12:20:56,368 [INFO] report_builder -- Excel saved → INPUT_opencart_demo_home.xlsx
+2026-03-24 12:21:02,057 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 12:21:02,057 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 12:21:08,146 [INFO] result_logger -- [31m[FAIL][0m AI-008 -- To verify whether redirect after successful login (5.96s)
+2026-03-24 12:21:08,146 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:08,240 [INFO] executor -- Screenshot → screenshots\FAIL_AI-008.png
+2026-03-24 12:21:08,241 [INFO] executor -- [FAIL] AI-008 -- To verify whether redirect after successful login (5.96s)
+2026-03-24 12:21:08,241 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:14,289 [INFO] result_logger -- [31m[FAIL][0m AI-009 -- To verify whether session persistence after login (5.96s)
+2026-03-24 12:21:14,291 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:14,379 [INFO] executor -- Screenshot → screenshots\FAIL_AI-009.png
+2026-03-24 12:21:14,379 [INFO] executor -- [FAIL] AI-009 -- To verify whether session persistence after login (5.96s)
+2026-03-24 12:21:14,381 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:20,444 [INFO] result_logger -- [31m[FAIL][0m AI-010 -- To verify whether login with correct credentials (5.97s)
+2026-03-24 12:21:20,444 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:20,537 [INFO] executor -- Screenshot → screenshots\FAIL_AI-010.png
+2026-03-24 12:21:20,538 [INFO] executor -- [FAIL] AI-010 -- To verify whether login with correct credentials (5.97s)
+2026-03-24 12:21:20,538 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:21:41,524 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:21:41,533 [INFO] result_logger -- [31m[FAIL][0m NERDPPL_WEB_HOME_TC_02 -- To verify whether the user is able to successfully log  (20.98s)
+2026-03-24 12:21:41,533 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter the registered email ID in the Email/Username field
+2026-03-24 12:21:41,538 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:21:41,539 [INFO] executor -- [FAIL] NERDPPL_WEB_HOME_TC_02 -- To verify whether the user is able to successfully log in with valid credentials. (20.98s)
+2026-03-24 12:21:41,539 [ERROR] executor --        -> Could not find input field for step: 2. Enter the registered email ID in the Email/Username field
+2026-03-24 12:21:43,581 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 12:21:46,224 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 12:21:51,020 [WARNING] result_logger -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.80)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bdb2d]
+	chromedriver!(No symbol) [0x7ff639094322]
+	chromedriver!(No symbol) [0x7ff639146e86]
+	chromedriver!(No symbol) [0x7ff639163482]
+	chromedriver!(No symbol) [0x7ff639109298]
+	chromedriver!(No symbol) [0x7ff63910a183]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff639363634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6393637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff639347e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:21:51,022 [INFO] result_logger -- [31m[FAIL][0m NERDPPL_WEB_HOME_TC_03 -- To verify whether the Search field accepts valid input. (4.0s)
+2026-03-24 12:21:51,023 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter a valid value in the Search field: 'valid text'
+2026-03-24 12:21:51,028 [WARNING] executor -- Screenshot failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.80)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bdb2d]
+	chromedriver!(No symbol) [0x7ff639094322]
+	chromedriver!(No symbol) [0x7ff639146e86]
+	chromedriver!(No symbol) [0x7ff639163482]
+	chromedriver!(No symbol) [0x7ff639109298]
+	chromedriver!(No symbol) [0x7ff63910a183]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff639363634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff6393637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff639347e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:21:51,031 [INFO] executor -- [FAIL] NERDPPL_WEB_HOME_TC_03 -- To verify whether the Search field accepts valid input. (4.0s)
+2026-03-24 12:21:51,032 [ERROR] executor --        -> Could not find input field for step: 2. Enter a valid value in the Search field: 'valid text'
+2026-03-24 12:21:53,336 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 12:21:55,932 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 12:22:06,602 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether SQL injection attempt in email field (6.11s)
+2026-03-24 12:22:06,602 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:22:06,709 [INFO] executor -- Screenshot → screenshots\FAIL_AI-005.png
+2026-03-24 12:22:06,709 [INFO] executor -- [FAIL] AI-005 -- To verify whether SQL injection attempt in email field (6.11s)
+2026-03-24 12:22:06,709 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'admin' in [field_id=elem_0000] search
+2026-03-24 12:22:12,844 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether locked account (5.99s)
+2026-03-24 12:22:12,844 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'locked' in [field_id=elem_0000] search
+2026-03-24 12:22:12,987 [INFO] executor -- Screenshot → screenshots\FAIL_AI-006.png
+2026-03-24 12:22:12,989 [INFO] executor -- [FAIL] AI-006 -- To verify whether locked account (5.99s)
+2026-03-24 12:22:12,989 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'locked' in [field_id=elem_0000] search
+2026-03-24 12:22:18,151 [WARNING] result_logger -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:22:18,151 [INFO] result_logger -- [31m[FAIL][0m AI-007 -- To verify whether unregistered email (4.98s)
+2026-03-24 12:22:18,152 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter 'unregistered' in [field_id=elem_0000] search
+2026-03-24 12:22:18,154 [WARNING] executor -- Screenshot failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff6396329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff63935a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6390bd916]
+	chromedriver!(No symbol) [0x7ff639108313]
+	chromedriver!(No symbol) [0x7ff63913fe92]
+	chromedriver!(No symbol) [0x7ff63913a011]
+	chromedriver!(No symbol) [0x7ff6391392c3]
+	chromedriver!(No symbol) [0x7ff639086565]
+	chromedriver!GetHandleVerifier [0x7ff63965de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff639658588+313348]
+	chromedriver!GetHandleVerifier [0x7ff639679d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff639376785+31545]
+	chromedriver!GetHandleVerifier [0x7ff63937facc+3a88c]
+	chromedriver!(No symbol) [0x7ff63908532a]
+	chromedriver!GetHandleVerifier [0x7ff6397b4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa5457e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa55d2c53c+2c]
+
+2026-03-24 12:22:18,155 [INFO] executor -- [FAIL] AI-007 -- To verify whether unregistered email (4.98s)
+2026-03-24 12:22:18,155 [ERROR] executor --        -> Could not find input field for step: 2. Enter 'unregistered' in [field_id=elem_0000] search
+2026-03-24 12:22:20,178 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 12:22:22,377 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 12:24:51,272 [INFO] result_logger -- [31m[FAIL][0m AI-001 -- To verify whether email field is required (144.07s)
+2026-03-24 12:24:51,273 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 12:24:51,401 [INFO] executor -- Screenshot → screenshots\FAIL_AI-001.png
+2026-03-24 12:24:51,401 [INFO] executor -- [FAIL] AI-001 -- To verify whether email field is required (144.07s)
+2026-03-24 12:24:51,409 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 12:27:09,713 [INFO] result_logger -- [31m[FAIL][0m AI-002 -- To verify whether email field is empty (138.2s)
+2026-03-24 12:27:09,713 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 12:27:09,850 [INFO] executor -- Screenshot → screenshots\FAIL_AI-002.png
+2026-03-24 12:27:09,850 [INFO] executor -- [FAIL] AI-002 -- To verify whether email field is empty (138.2s)
+2026-03-24 12:27:09,851 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 12:27:15,928 [INFO] result_logger -- [31m[FAIL][0m AI-003 -- To verify whether password field is required (5.97s)
+2026-03-24 12:27:15,928 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter [field_id=elem_0000] search
+2026-03-24 12:27:16,016 [INFO] executor -- Screenshot → screenshots\FAIL_AI-003.png
+2026-03-24 12:27:16,017 [INFO] executor -- [FAIL] AI-003 -- To verify whether password field is required (5.97s)
+2026-03-24 12:27:16,017 [ERROR] executor --        -> Could not find input field for step: 2. Enter [field_id=elem_0000] search
+2026-03-24 12:27:22,099 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether password field is empty (5.91s)
+2026-03-24 12:27:22,101 [ERROR] result_logger --        -> Could not find input field for step: 2. Enter [field_id=elem_0000] search
+2026-03-24 12:27:22,202 [INFO] executor -- Screenshot → screenshots\FAIL_AI-004.png
+2026-03-24 12:27:22,202 [INFO] executor -- [FAIL] AI-004 -- To verify whether password field is empty (5.91s)
+2026-03-24 12:27:22,202 [ERROR] executor --        -> Could not find input field for step: 2. Enter [field_id=elem_0000] search
+2026-03-24 12:28:04,548 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_HOME_TC_01 -- To verify whether the user is restricted from logging i (42.34s)
+2026-03-24 12:28:04,548 [INFO] executor -- [PASS] NERDPPL_WEB_HOME_TC_01 -- To verify whether the user is restricted from logging in without entering any credentials. (42.34s)
+2026-03-24 12:28:04,552 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-24 12:28:04,552 [INFO] result_logger -- TOTAL:13  PASS:1  FAIL:12  SKIP:0  (422.49s)
+2026-03-24 12:28:04,641 [INFO] report_builder -- Excel saved → OUTPUT_opencart_demo_home.xlsx
+2026-03-24 16:29:12,931 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 16:29:18,479 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 16:29:18,483 [INFO] ui_scanner -- Navigating to: https://qa-nerdpeople.technerdssolutions.com/account/login
+2026-03-24 16:29:20,315 [INFO] ui_scanner -- Page title: 'NerdPeople'
+2026-03-24 16:29:20,315 [INFO] ui_scanner -- Waiting for DOM to stabilise before scanning...
+2026-03-24 16:29:22,515 [INFO] ui_scanner -- DOM stable — element count consistent
+2026-03-24 16:29:22,515 [INFO] ui_scanner -- Scanning DOM elements via Selenium...
+2026-03-24 16:29:35,616 [INFO] ui_scanner -- Found 7 raw elements
+2026-03-24 16:29:35,616 [INFO] ui_scanner -- Screen type detected: LOGIN_SCREEN
+2026-03-24 16:29:35,618 [INFO] ui_scanner -- Phase 1 scan complete in 17.13s — 7 elements, screen=LOGIN_SCREEN
+2026-03-24 16:29:35,618 [INFO] locator_extractor -- Locator extraction complete — 7 elements enriched
+2026-03-24 16:29:35,645 [INFO] bs4_verifier -- BS4 verification: 7 kept, 0 removed
+2026-03-24 16:29:35,645 [INFO] element_classifier -- Element classification complete
+2026-03-24 16:29:35,650 [INFO] ui_validator -- Deduplication: 7 unique, 0 duplicates removed
+2026-03-24 16:29:35,695 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 16:29:35,697 [INFO] ui_validator -- DOM snapshot saved → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase1_scanner\output\ui_metadata.json
+2026-03-24 16:29:35,697 [INFO] ui_validator -- Screen type: LOGIN_SCREEN | Elements: 7
+2026-03-24 16:30:40,687 [INFO] site_crawler -- Web UI mode — skipping manual login prompt
+2026-03-24 16:31:27,320 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 16:31:27,320 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 16:31:27,325 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-24 16:31:27,338 [INFO] planner -- Previous test plan archived → test_plan_20260324_163127.json
+2026-03-24 16:31:27,340 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 16:31:27,353 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 16:31:27,355 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 16:31:36,679 [INFO] planner -- AI response received — 7850 characters
+2026-03-24 16:31:36,688 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 16:31:36,694 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-24 16:31:36,694 [INFO] planner -- AI contributed 10 tests
+2026-03-24 16:31:36,696 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 16:31:36,696 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 16:31:36,696 [INFO] planner -- Final plan: 18 tests — 14 negative/validation first, 4 positive last (global order enforced)
+2026-03-24 16:31:36,707 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 16:31:36,708 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 16:31:36,865 [INFO] report_builder -- Excel saved → INPUT_appv1.6_qa-nerdpeople_login.xlsx
+2026-03-24 16:39:13,089 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 16:39:13,091 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 16:39:51,840 [INFO] result_logger -- [31m[FAIL][0m AI-010 -- To verify whether redirect after successful login (38.41s)
+2026-03-24 16:39:51,845 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-24 16:39:52,066 [INFO] executor -- Screenshot → screenshots\FAIL_AI-010.png
+2026-03-24 16:39:52,068 [INFO] executor -- [FAIL] AI-010 -- To verify whether redirect after successful login (38.41s)
+2026-03-24 16:39:52,069 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-24 16:40:53,967 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accept (61.88s)
+2026-03-24 16:40:53,967 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accepts a valid value. (61.88s)
+2026-03-24 16:41:22,224 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value (28.21s)
+2026-03-24 16:41:22,224 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value. (28.21s)
+2026-03-24 16:42:29,019 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log  (66.78s)
+2026-03-24 16:42:29,019 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log in with valid credentials. (66.78s)
+2026-03-24 16:42:29,088 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:44:01,714 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (92.66s)
+2026-03-24 16:44:01,714 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (92.66s)
+2026-03-24 16:46:40,675 [INFO] result_logger -- [31m[FAIL][0m AI-004 -- To verify whether empty Email/ Mobile Number field (158.74s)
+2026-03-24 16:46:40,676 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 16:46:40,783 [INFO] executor -- Screenshot → screenshots\FAIL_AI-004.png
+2026-03-24 16:46:40,784 [INFO] executor -- [FAIL] AI-004 -- To verify whether empty Email/ Mobile Number field (158.74s)
+2026-03-24 16:46:40,784 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 16:46:40,805 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:48:55,767 [INFO] result_logger -- [31m[FAIL][0m AI-005 -- To verify whether empty Password field (134.82s)
+2026-03-24 16:48:55,767 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 16:48:55,876 [INFO] executor -- Screenshot → screenshots\FAIL_AI-005.png
+2026-03-24 16:48:55,876 [INFO] executor -- [FAIL] AI-005 -- To verify whether empty Password field (134.82s)
+2026-03-24 16:48:55,876 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 16:48:55,900 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:52:40,921 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 16:52:40,923 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 16:52:40,923 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-24 16:52:40,923 [INFO] planner -- Previous test plan archived → test_plan_20260324_165240.json
+2026-03-24 16:52:40,934 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 16:52:40,939 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 16:52:40,939 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 16:52:46,176 [INFO] planner -- AI response received — 7206 characters
+2026-03-24 16:52:46,189 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 16:52:46,191 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 16:52:46,191 [INFO] planner -- AI contributed 9 tests
+2026-03-24 16:52:46,191 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-24 16:52:46,191 [DEBUG] planner -- Duplicate skipped: To verify whether Email/ Mobile Number field accepts empty value
+2026-03-24 16:52:46,191 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 16:52:46,191 [INFO] planner -- Final plan: 16 tests — 11 negative/validation first, 5 positive last (global order enforced)
+2026-03-24 16:52:46,203 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 16:52:46,203 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 16:52:46,277 [INFO] report_builder -- Excel saved → INPUT_Nerd0.1_qa-nerdpeople_login.xlsx
+2026-03-24 16:53:12,352 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 16:53:14,995 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 16:53:16,766 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 16:53:16,769 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 16:54:18,483 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether Email/ Mobile Number field accepts va (61.68s)
+2026-03-24 16:54:18,483 [INFO] executor -- [PASS] AI-007 -- To verify whether Email/ Mobile Number field accepts valid value (61.68s)
+2026-03-24 16:54:18,520 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:55:31,145 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether Password field accepts valid value (72.64s)
+2026-03-24 16:55:31,145 [INFO] executor -- [PASS] AI-008 -- To verify whether Password field accepts valid value (72.64s)
+2026-03-24 16:55:31,198 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:56:40,687 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accept (69.5s)
+2026-03-24 16:56:40,689 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the Email/ Mobile Number field accepts a valid value. (69.5s)
+2026-03-24 16:57:06,506 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value (25.78s)
+2026-03-24 16:57:06,508 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_07 -- To verify whether the ***** field accepts a valid value. (25.78s)
+2026-03-24 16:58:08,408 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log  (61.86s)
+2026-03-24 16:58:08,411 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_09 -- To verify whether the user is able to successfully log in with valid credentials. (61.86s)
+2026-03-24 16:58:08,439 [INFO] executor -- Post-login page detected (https://qa-nerdpeople.technerdssolutions.com/home) — waiting 10s before next test
+2026-03-24 16:59:39,754 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether Email/ Mobile Number field accepts em (91.32s)
+2026-03-24 16:59:39,754 [INFO] executor -- [PASS] AI-003 -- To verify whether Email/ Mobile Number field accepts empty value (91.32s)
+2026-03-24 17:01:01,906 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether Password field accepts empty value (82.13s)
+2026-03-24 17:01:01,906 [INFO] executor -- [PASS] AI-004 -- To verify whether Password field accepts empty value (82.13s)
+2026-03-24 17:03:41,342 [INFO] result_logger -- [31m[FAIL][0m AI-006 -- To verify whether Password field accepts invalid value (159.1s)
+2026-03-24 17:03:41,342 [ERROR] result_logger --        -> No error message found (app may handle silently)
+2026-03-24 17:03:41,440 [INFO] executor -- Screenshot → screenshots\FAIL_AI-006.png
+2026-03-24 17:03:41,440 [INFO] executor -- [FAIL] AI-006 -- To verify whether Password field accepts invalid value (159.1s)
+2026-03-24 17:03:41,441 [ERROR] executor --        -> No error message found (app may handle silently)
+2026-03-24 17:04:40,819 [INFO] result_logger -- [32m[PASS][0m AI-009 -- To verify whether SQL injection attempt in Email/ Mobil (59.37s)
+2026-03-24 17:04:40,819 [INFO] executor -- [PASS] AI-009 -- To verify whether SQL injection attempt in Email/ Mobile Number field is blocked (59.37s)
+2026-03-24 17:05:05,429 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an in (24.6s)
+2026-03-24 17:05:05,429 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_04 -- To verify whether the system restricts login when an invalid ***** is entered. (24.6s)
+2026-03-24 17:05:40,625 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the ***** field restricts input beyon (35.18s)
+2026-03-24 17:05:40,625 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the ***** field restricts input beyond 64 characters. (35.18s)
+2026-03-24 17:06:59,672 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (79.02s)
+2026-03-24 17:06:59,672 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (79.02s)
+2026-03-24 17:07:48,038 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Login button is required (48.35s)
+2026-03-24 17:07:48,038 [INFO] executor -- [PASS] AI-002 -- To verify whether Login button is required (48.35s)
+2026-03-24 17:08:11,074 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.03s)
+2026-03-24 17:08:11,074 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.03s)
+2026-03-24 17:08:34,009 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message (22.92s)
+2026-03-24 17:08:34,009 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system shows a validation message when the ***** field is left empty. (22.92s)
+2026-03-24 17:08:57,233 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging i (23.22s)
+2026-03-24 17:08:57,233 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_08 -- To verify whether the user is restricted from logging in without entering any credentials. (23.22s)
+2026-03-24 17:08:57,238 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-24 17:08:57,239 [INFO] result_logger -- TOTAL:16  PASS:15  FAIL:1  SKIP:0  (940.47s)
+2026-03-24 17:08:57,311 [INFO] report_builder -- Excel saved → OUTPUT_Nerd0.1_qa-nerdpeople_login.xlsx
+2026-03-24 19:09:39,058 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 19:09:39,058 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 19:09:39,058 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-24 19:09:39,058 [INFO] planner -- Previous test plan archived → test_plan_20260324_190939.json
+2026-03-24 19:09:39,058 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 19:09:39,074 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 19:09:39,074 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 19:09:45,140 [INFO] planner -- AI response received — 7643 characters
+2026-03-24 19:09:45,140 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 19:09:45,152 [WARNING] schema_validator -- [login tests] Missing 'expected_result': To verify whether user is redirected to dashboard after successful login
+2026-03-24 19:09:45,153 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 19:09:45,154 [INFO] planner -- AI contributed 9 tests
+2026-03-24 19:09:45,155 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-24 19:09:45,155 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 19:09:45,156 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-24 19:09:45,157 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:09:45,157 [INFO] planner -- Test plan saved -> C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:09:45,223 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(2).xlsx
+2026-03-24 19:09:53,495 [INFO] driver_factory -- Starting CHROME driver | headless=False
+2026-03-24 19:09:57,260 [INFO] driver_factory -- WebDriver started successfully
+2026-03-24 19:09:59,727 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 19:09:59,727 [INFO] data_mapper -- Mapped data saved -> C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-24 19:10:45,232 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether wrong password is not allowed (45.49s)
+2026-03-24 19:10:45,232 [INFO] executor -- [PASS] AI-004 -- To verify whether wrong password is not allowed (45.49s)
+2026-03-24 19:11:30,824 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty Email/ Mobile Number is not all (45.58s)
+2026-03-24 19:11:30,824 [INFO] executor -- [PASS] AI-005 -- To verify whether empty Email/ Mobile Number is not allowed (45.58s)
+2026-03-24 19:11:32,115 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 19:11:32,115 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 19:11:32,118 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-24 19:11:32,118 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 19:11:32,118 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 19:11:32,118 [INFO] planner -- Previous test plan archived → test_plan_20260324_191132.json
+2026-03-24 19:11:32,118 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-24 19:11:32,118 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 19:11:32,118 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 19:11:32,118 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 19:11:32,118 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 19:11:32,128 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 19:11:32,128 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 19:11:32,162 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-24 19:11:32,162 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-24 19:11:32,162 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-24 19:11:32,162 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-24 19:11:32,162 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-24 19:11:32,162 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-24 19:11:35,623 [INFO] planner -- AI response received — 6543 characters
+2026-03-24 19:11:35,628 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 19:11:35,629 [INFO] schema_validator -- Schema validation passed: 8 tests in 1 suites
+2026-03-24 19:11:35,629 [INFO] planner -- AI contributed 8 tests
+2026-03-24 19:11:35,629 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-24 19:11:35,629 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 19:11:35,629 [INFO] planner -- Final plan: 13 tests — 11 negative/validation first, 2 positive last (global order enforced)
+2026-03-24 19:11:35,629 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,629 [INFO] planner -- Test plan saved -> C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,677 [INFO] planner -- AI response received — 7271 characters
+2026-03-24 19:11:35,677 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 19:11:35,677 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 19:11:35,677 [INFO] planner -- AI contributed 9 tests
+2026-03-24 19:11:35,693 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-24 19:11:35,693 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 19:11:35,693 [INFO] planner -- Final plan: 14 tests — 12 negative/validation first, 2 positive last (global order enforced)
+2026-03-24 19:11:35,693 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(3).xlsx
+2026-03-24 19:11:35,693 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,693 [INFO] planner -- Test plan saved -> C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,741 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(4).xlsx
+2026-03-24 19:11:35,789 [INFO] planner -- AI response received — 7238 characters
+2026-03-24 19:11:35,789 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-24 19:11:35,789 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-24 19:11:35,789 [INFO] planner -- AI contributed 9 tests
+2026-03-24 19:11:35,789 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-24 19:11:35,789 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-24 19:11:35,789 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-24 19:11:35,789 [INFO] json_utils -- Saved JSON → C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,789 [INFO] planner -- Test plan saved -> C:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-24 19:11:35,857 [INFO] report_builder -- Excel saved → INPUT_Build1_qa-nerdpeople_login(5).xlsx
+2026-03-24 19:12:16,100 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether empty Password is not allowed (45.26s)
+2026-03-24 19:12:16,100 [INFO] executor -- [PASS] AI-006 -- To verify whether empty Password is not allowed (45.26s)
+2026-03-24 19:13:35,767 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether SQL injection attempt in Email/ Mobil (79.66s)
+2026-03-24 19:13:35,767 [INFO] executor -- [PASS] AI-007 -- To verify whether SQL injection attempt in Email/ Mobile Number field is not allowed (79.66s)

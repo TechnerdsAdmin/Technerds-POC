@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "screen_type": "LOGIN_SCREEN",
+  "url": "https://qa-nerdpeople.technerdssolutions.com/account/login",
+  "generated_at": "2026-04-01T07:40:54.434182Z",
+  "run_id": "20260401_074054",
+  "ai_model": "Meta-LLaMA-3-8B-Instruct.Q4_0.gguf",
+  "ai_available": true,
+  "test_suites": [
+    {
+      "suite_name": "AutoTestAI — All Tests",
+      "priority": "high",
+      "source": "merged",
+      "tests": [
+        {
+          "id": "AI-001",
+          "name": "To verify whether Email/ Mobile Number field is required",
+          "category": "validation",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter empty text in Email/ Mobile Number field",
+            "3. Click on Login button",
+            "4. Verify error message for missing required field"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message for missing required field",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-002",
+          "name": "To verify whether Login button is required",
+          "category": "validation",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter valid Email/ Mobile Number and password",
+            "3. Click on empty space",
+            "4. Verify error message for empty submit"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message for empty submit",
+          "locators": {
+            "Login": "[css] button.btn"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_01",
+          "name": "To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login\n2. Leave the Email/ Mobile Number field empty.\n3. Click on the Login button.",
+          "test_data": {
+            "Email/ Mobile Number": ""
+          },
+          "expected_result": "The system should display a validation message indicating that the Email/ Mobile Number field is required and should not proceed with the login.",
+          "locators": {
+            "best": {
+              "strategy": "id",
+              "value": "userName",
+              "key": "id",
+              "selenium": "By.ID, 'userName'"
+            },
+            "elem_0000": {
+              "strategy": "id",
+              "value": "userName",
+              "key": "id",
+              "selenium": "By.ID, 'userName'"
+            },
+            "target": "userName",
+            "target_strategy": "id",
+            "target_full": {
+              "strategy": "id",
+              "value": "userName",
+              "key": "id",
+              "selenium": "By.ID, 'userName'"
+            }
+          },
+          "business_rule_tested": "Email/ Mobile Number is a required field",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_02",
+          "name": "To verify whether the system shows a validation message when the ***** field is left empty.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login\n2. Leave the ***** field empty.\n3. Click on the Login button.",
+          "test_data": {
+            "*****": ""
+          },
+          "expected_result": "The system should display a validation message indicating that the ***** field is required and should not proceed with the login.",
+          "locators": {
+            "best": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "id",
+            "target_full": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            }
+          },
+          "business_rule_tested": "***** is a required field",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_06",
+          "name": "To verify whether the user is restricted from logging in without entering any credentials.",
+          "category": "validation",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login\n2. Leave the Email/Username field empty.\n3. Leave the Password field empty.\n4. Click on the 'Login' button.",
+          "test_data": {
+            "Email": "",
+            "Password": ""
+          },
+          "expected_result": "The system should display a validation message for the required fields and should not allow the user to log in.",
+          "locators": {
+            "submit_btn": "button.btn",
+            "submit_strategy": "css",
+            "target_full": {
+              "strategy": "css",
+              "value": "button.btn",
+              "key": "css",
+              "selenium": "By.CSS_SELECTOR, 'button.btn'"
+            }
+          },
+          "business_rule_tested": "Login form must not submit with empty credentials",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "AI-003",
+          "name": "To verify whether SQL injection attempt in Email/ Mobile Number field",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter SQL injection attempt in Email/ Mobile Number field",
+            "3. Click on Login button",
+            "4. Verify error message for SQL injection attempt"
+          ],
+          "test_data": {
+            "field": "' OR '1'='1"
+          },
+          "expected_result": "Error message for SQL injection attempt",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-004",
+          "name": "To verify whether empty Email/ Mobile Number field",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter empty text in Email/ Mobile Number field",
+            "3. Click on Login button",
+            "4. Verify error message for empty Email/ Mobile Number field"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message for empty Email/ Mobile Number field",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-005",
+          "name": "To verify whether empty password field",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter valid Email/ Mobile Number and empty password",
+            "3. Click on Login button",
+            "4. Verify error message for empty password field"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message for empty password field",
+          "locators": {
+            "password": "[id] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-006",
+          "name": "To verify whether both empty Email/ Mobile Number and password fields",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter empty text in Email/ Mobile Number field and empty password",
+            "3. Click on Login button",
+            "4. Verify error message for both empty Email/ Mobile Number and password fields"
+          ],
+          "test_data": {
+            "field": ""
+          },
+          "expected_result": "Error message for both empty Email/ Mobile Number and password fields",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName",
+            "password": "[id] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-007",
+          "name": "To verify whether locked account",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter locked Email/ Mobile Number and valid password",
+            "3. Click on Login button",
+            "4. Verify error message for locked account"
+          ],
+          "test_data": {
+            "field": "locked"
+          },
+          "expected_result": "Error message for locked account",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-008",
+          "name": "To verify whether unregistered Email/ Mobile Number",
+          "category": "negative",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter unregistered Email/ Mobile Number and valid password",
+            "3. Click on Login button",
+            "4. Verify error message for unregistered Email/ Mobile Number"
+          ],
+          "test_data": {
+            "field": "unregistered"
+          },
+          "expected_result": "Error message for unregistered Email/ Mobile Number",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_03",
+          "name": "To verify whether the system restricts login when an invalid ***** is entered.",
+          "category": "negative",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login\n2. Enter an invalid value in the ***** field: 'short'\n3. Enter a value in the remaining fields.\n4. Click on the Login button.",
+          "test_data": {
+            "*****": "short"
+          },
+          "expected_result": "Password must be 8+ chars",
+          "locators": {
+            "best": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "id",
+            "target_full": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            }
+          },
+          "business_rule_tested": "***** must match required format",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "NERDPPL_WEB_LOGIN_TC_05",
+          "name": "To verify whether the ***** field restricts input beyond 64 characters.",
+          "category": "boundary",
+          "source": "deterministic",
+          "preconditions": "1. User must be a registered Employee.\n2. User must have a valid employee email ID and password.\n3. User should have access to the NerdPeople application.",
+          "steps": "1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login\n2. Enter more than 64 characters in the ***** field.\n3. Click on the Login button.",
+          "test_data": {
+            "*****": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "expected_result": "The ***** field should restrict input to a maximum of 64 characters, or the system should display an appropriate validation message.",
+          "locators": {
+            "best": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "elem_0001": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            },
+            "target": "password",
+            "target_strategy": "id",
+            "target_full": {
+              "strategy": "id",
+              "value": "password",
+              "key": "id",
+              "selenium": "By.ID, 'password'"
+            }
+          },
+          "business_rule_tested": "Max length = 64",
+          "_suite": "Baseline Deterministic Tests"
+        },
+        {
+          "id": "AI-009",
+          "name": "To verify whether redirect after successful login",
+          "category": "positive",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter valid Email/ Mobile Number and password",
+            "3. Click on Login button",
+            "4. Verify redirect to home page"
+          ],
+          "test_data": {
+            "field": "valid"
+          },
+          "expected_result": "Redirect to home page",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName",
+            "password": "[id] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        },
+        {
+          "id": "AI-010",
+          "name": "To verify whether session persistence after login",
+          "category": "positive",
+          "steps": [
+            "1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login",
+            "2. Enter valid Email/ Mobile Number and password",
+            "3. Click on Login button",
+            "4. Verify session persistence after login"
+          ],
+          "test_data": {
+            "field": "valid"
+          },
+          "expected_result": "Session persistence after login",
+          "locators": {
+            "Email/ Mobile Number": "[id] userName",
+            "password": "[id] password"
+          },
+          "business_rule_tested": "general",
+          "preconditions": "Application is running and user can access the URL.",
+          "_suite": "login tests"
+        }
+      ]
+    }
+  ]
+}

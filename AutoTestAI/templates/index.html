@@ -1,0 +1,2822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AutoTestAI — Dashboard</title>
+<style>
+/* ════════════════════════════════════════════════
+   DESIGN TOKENS
+════════════════════════════════════════════════ */
+:root {
+  --navy:        #070f1e;
+  --navy-2:      #0d1b35;
+  --navy-3:      #111f3e;
+  --panel:       #0d1b35;
+  --panel-2:     #0f2040;
+  --blue:        #1a56db;
+  --blue-2:      #1e40af;
+  --blue-light:  #3b82f6;
+  --cyan:        #06b6d4;
+  --green:       #10b981;
+  --amber:       #f59e0b;
+  --red:         #ef4444;
+  --text:        #f1f5f9;
+  --text-2:      #94a3b8;
+  --text-3:      #475569;
+  --border:      rgba(255,255,255,0.07);
+  --border-2:    rgba(255,255,255,0.12);
+  --glass:       rgba(255,255,255,0.03);
+  --radius:      12px;
+  --sidebar-w:   220px;
+  --header-h:    56px;
+  --mono:        'Consolas', 'Menlo', 'Monaco', monospace;
+  --sans:        -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:var(--sans);background:var(--navy);color:var(--text);display:flex;flex-direction:column}
+
+/* ────────────────────────────────────────────────
+   TOPBAR
+──────────────────────────────────────────────── */
+#topbar {
+  height: var(--header-h);
+  background: var(--navy-2);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center;
+  padding: 0 20px 0 0;
+  flex-shrink: 0; z-index: 100;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.03);
+}
+
+.topbar-brand {
+  width: var(--sidebar-w);
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 20px;
+  border-right: 1px solid var(--border);
+  height: 100%;
+  flex-shrink: 0;
+}
+.brand-logo {
+  width: 32px; height: 32px;
+  background: linear-gradient(135deg, #1a56db, #06b6d4);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 16px rgba(26,86,219,0.4);
+  position: relative; overflow: hidden; flex-shrink: 0;
+}
+.brand-logo::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
+}
+.brand-logo svg { width: 17px; height: 17px; fill: #fff; position: relative; z-index: 1; }
+.brand-text { font-size: 15px; font-weight: 800; letter-spacing: -0.3px;
+  background: linear-gradient(90deg, #fff 0%, var(--cyan) 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.brand-ver { font-size: 9px; color: var(--text-3); font-family: var(--mono); margin-top: 1px; }
+
+.topbar-center { flex: 1; display: flex; align-items: center; gap: 8px; padding: 0 24px; }
+
+/* Live status pill */
+.live-pill {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.2);
+  padding: 4px 10px; border-radius: 20px;
+  font-size: 11px; color: var(--green); font-family: var(--mono);
+}
+.pulse-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--green);
+  animation: pulseDot 2s ease-in-out infinite;
+}
+@keyframes pulseDot { 0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,0.5)} 50%{box-shadow:0 0 0 4px rgba(16,185,129,0)} }
+
+.topbar-right {
+  display: flex; align-items: center; gap: 10px; margin-left: auto;
+}
+
+/* Session timer */
+.session-timer {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--text-2); font-family: var(--mono);
+  background: var(--glass); border: 1px solid var(--border);
+  padding: 4px 10px; border-radius: 8px;
+}
+.session-timer svg { width: 12px; height: 12px; opacity: 0.6; }
+
+/* Active user chip */
+.user-chip {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(26,86,219,0.1); border: 1px solid rgba(26,86,219,0.2);
+  padding: 5px 12px; border-radius: 8px; cursor: default;
+}
+.user-avatar {
+  width: 22px; height: 22px; border-radius: 6px;
+  background: linear-gradient(135deg, var(--blue), var(--cyan));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; font-weight: 700; color: #fff; font-family: var(--mono);
+  flex-shrink: 0;
+}
+.user-label { font-size: 11px; color: var(--text-2); font-family: var(--mono); }
+.user-name  { font-size: 12px; font-weight: 600; color: var(--text); font-family: var(--mono); }
+
+/* Icon button */
+.icon-btn {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--glass); border: 1px solid var(--border);
+  color: var(--text-2); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s; position: relative;
+}
+.icon-btn:hover { background: var(--border); color: var(--text); }
+.icon-btn svg { width: 15px; height: 15px; }
+
+/* Sign out btn */
+.signout-btn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 6px 14px; border-radius: 8px;
+  background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.2);
+  color: #f87171; font-size: 12px; font-weight: 600;
+  font-family: var(--sans); cursor: pointer;
+  text-decoration: none; transition: all 0.15s;
+}
+.signout-btn:hover { background: rgba(239,68,68,0.15); color: #fca5a5; }
+.signout-btn svg { width: 13px; height: 13px; }
+
+/* ────────────────────────────────────────────────
+   LAYOUT
+──────────────────────────────────────────────── */
+#layout {
+  display: flex; flex: 1; overflow: hidden;
+}
+
+/* ────────────────────────────────────────────────
+   SIDEBAR
+──────────────────────────────────────────────── */
+#sidebar {
+  width: var(--sidebar-w); flex-shrink: 0;
+  background: var(--navy-2);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  overflow-y: auto; overflow-x: hidden;
+}
+#sidebar::-webkit-scrollbar { width: 3px; }
+#sidebar::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
+
+.nav-section { padding: 16px 12px 4px; }
+.nav-section-label {
+  font-size: 9px; font-weight: 700; color: var(--text-3);
+  text-transform: uppercase; letter-spacing: 1.5px;
+  font-family: var(--mono); padding: 0 8px; margin-bottom: 6px;
+}
+
+.nav-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 10px; border-radius: 9px; cursor: pointer;
+  font-size: 13px; font-weight: 600; color: var(--text-2);
+  transition: all 0.15s; margin-bottom: 2px;
+  text-decoration: none; border: 1px solid transparent;
+  position: relative;
+}
+.nav-item:hover { background: var(--glass); color: var(--text); border-color: var(--border); }
+.nav-item.active {
+  background: rgba(26,86,219,0.12);
+  color: var(--blue-light);
+  border-color: rgba(26,86,219,0.2);
+}
+.nav-item.active .nav-icon { color: var(--blue-light); }
+.nav-icon { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.nav-icon svg { width: 15px; height: 15px; }
+.nav-item.active .nav-icon { background: rgba(26,86,219,0.15); }
+.nav-badge {
+  margin-left: auto; background: var(--blue); color: #fff;
+  font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 6px;
+  font-family: var(--mono);
+}
+
+/* Sidebar utility buttons (tips & history) */
+.sidebar-utils {
+  padding: 12px;
+  border-top: 1px solid var(--border);
+  display: flex; flex-direction: column; gap: 6px;
+}
+.util-btn {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 10px; border-radius: 9px; cursor: pointer;
+  font-size: 12px; font-weight: 600; color: var(--text-2);
+  background: var(--glass); border: 1px solid var(--border);
+  transition: all 0.15s; font-family: var(--sans);
+}
+.util-btn:hover { background: var(--border); color: var(--text); }
+.util-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+/* ────────────────────────────────────────────────
+   MAIN CONTENT
+──────────────────────────────────────────────── */
+#main {
+  flex: 1; overflow-y: auto; overflow-x: hidden;
+  background: var(--navy);
+  padding: 24px;
+}
+#main::-webkit-scrollbar { width: 4px; }
+#main::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 4px; }
+
+/* ────────────────────────────────────────────────
+   TAB PANELS
+──────────────────────────────────────────────── */
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+/* ────────────────────────────────────────────────
+   CARDS & SECTIONS
+──────────────────────────────────────────────── */
+.page-header {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+}
+.page-title { font-size: 20px; font-weight: 800; letter-spacing: -0.5px; }
+.page-sub   { font-size: 12px; color: var(--text-2); font-family: var(--mono); margin-top: 2px; }
+
+.card {
+  background: var(--panel);
+  border: 1px solid rgba(96,165,250,0.2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+.card-header {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.015);
+}
+.card-title { font-size: 13px; font-weight: 700; color: var(--text); }
+.card-sub   { font-size: 11px; color: var(--text-3); font-family: var(--mono); }
+.card-body  { padding: 18px; }
+
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+/* Stat cards */
+.stat-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px; position: relative; overflow: hidden;
+  transition: border-color 0.2s;
+}
+.stat-card:hover { border-color: var(--border-2); }
+.stat-card .accent-line {
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+}
+.stat-card .sc-label { font-size: 11px; color: var(--text-3); font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.8px; }
+.stat-card .sc-val   { font-size: 28px; font-weight: 800; letter-spacing: -1px; margin: 6px 0 2px; }
+.stat-card .sc-sub   { font-size: 11px; color: var(--text-3); font-family: var(--mono); }
+.stat-card .sc-icon  { position: absolute; bottom: 12px; right: 14px; opacity: 0.12; }
+.stat-card .sc-icon svg { width: 40px; height: 40px; }
+
+/* ────────────────────────────────────────────────
+   FORM CONTROLS
+──────────────────────────────────────────────── */
+.form-row { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 12px; }
+.field-group { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 160px; }
+.field-group label { font-size: 11px; font-weight: 600; color: var(--text-2); font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.8px; }
+.field-group input, .field-group select {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(96,165,250,0.2);
+  border-radius: 9px; padding: 10px 12px;
+  color: var(--text); font-size: 13px;
+  font-family: var(--mono); outline: none;
+  transition: border-color 0.15s, background 0.15s;
+  width: 100%;
+}
+.field-group input:focus, .field-group select:focus {
+  border-color: rgba(96,165,250,0.5); background: rgba(96,165,250,0.08);
+}
+.field-group select option { background: var(--navy-2); }
+.field-group input::placeholder { color: var(--text-3); }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 10px 18px; border-radius: 9px; border: none;
+  font-size: 13px; font-weight: 700; cursor: pointer;
+  font-family: var(--sans); transition: all 0.15s;
+  white-space: nowrap;
+}
+.btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none !important; }
+
+.btn-primary {
+  background: linear-gradient(135deg, #93c5fd, #60a5fa);
+  color: #fff; box-shadow: 0 2px 12px rgba(96,165,250,0.25);
+}
+.btn-primary:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(96,165,250,0.35); }
+
+.btn-launch {
+  background: linear-gradient(135deg, #7dd3fc, #38bdf8);
+  color: #fff; box-shadow: 0 2px 12px rgba(56,189,248,0.25);
+  padding: 11px 24px; font-size: 14px;
+}
+.btn-launch:hover:not(:disabled) { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(56,189,248,0.35); }
+
+.btn-outline {
+  background: transparent; border: 1px solid rgba(96,165,250,0.3);
+  color: var(--text-2);
+}
+.btn-outline:hover { background: rgba(96,165,250,0.08); color: var(--text); border-color: rgba(96,165,250,0.5); }
+
+.btn-danger {
+  background: rgba(248,113,113,0.12); border: 1px solid rgba(248,113,113,0.3);
+  color: #fca5a5;
+}
+.btn-danger:hover { background: rgba(248,113,113,0.2); color: #fecaca; }
+
+.btn-sm { padding: 6px 12px; font-size: 12px; }
+.btn-xs { padding: 4px 8px; font-size: 11px; }
+
+/* ────────────────────────────────────────────────
+   STAGE STEPPER
+──────────────────────────────────────────────── */
+.stepper {
+  display: flex; align-items: center; gap: 0;
+  margin: 0 0 16px;
+}
+.step-item {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--text-3); font-family: var(--mono);
+}
+.step-dot {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--navy-3); border: 1.5px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; font-weight: 700; flex-shrink: 0;
+  transition: all 0.3s;
+}
+.step-item.done .step-dot  { background: var(--green); border-color: var(--green); color: #fff; }
+.step-item.active .step-dot{ background: var(--blue); border-color: var(--blue); color: #fff; animation: stepPulse 1.5s ease-in-out infinite; }
+.step-item.done, .step-item.active { color: var(--text-2); }
+@keyframes stepPulse { 0%,100%{box-shadow:0 0 0 0 rgba(26,86,219,0.4)} 50%{box-shadow:0 0 0 6px rgba(26,86,219,0)} }
+.step-line { flex: 1; height: 1px; background: var(--border); margin: 0 4px; }
+.step-item.done ~ .step-line { background: var(--green); }
+
+/* ────────────────────────────────────────────────
+   LOG / CONSOLE
+──────────────────────────────────────────────── */
+.console-box {
+  background: rgba(7,15,30,0.7);
+  border: 1px solid var(--border);
+  border-radius: 9px; padding: 12px;
+  font-family: var(--mono); font-size: 11px; color: #64748b;
+  height: 160px; overflow-y: auto;
+  line-height: 1.7;
+}
+.console-box::-webkit-scrollbar { width: 3px; }
+.console-box::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
+.log-ok   { color: #34d399; }
+.log-warn { color: #fbbf24; }
+.log-err  { color: #f87171; }
+.log-info { color: #60a5fa; }
+
+/* ────────────────────────────────────────────────
+   TABLES
+──────────────────────────────────────────────── */
+.data-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.data-table th {
+  padding: 9px 12px; text-align: left;
+  font-size: 10px; font-weight: 700; color: var(--text-3);
+  text-transform: uppercase; letter-spacing: 0.8px;
+  font-family: var(--mono);
+  border-bottom: 1px solid var(--border);
+  background: rgba(255,255,255,0.02);
+}
+.data-table td { padding: 9px 12px; border-bottom: 1px solid rgba(255,255,255,0.03); vertical-align: middle; }
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: rgba(255,255,255,0.02); }
+.data-table .mono-cell { font-family: var(--mono); font-size: 11px; }
+
+/* Status badges */
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 6px; font-size: 10px; font-weight: 700; font-family: var(--mono); }
+.badge-green  { background: rgba(16,185,129,0.12); color: #34d399; border: 1px solid rgba(16,185,129,0.2); }
+.badge-red    { background: rgba(239,68,68,0.12);  color: #f87171; border: 1px solid rgba(239,68,68,0.2); }
+.badge-amber  { background: rgba(245,158,11,0.12); color: #fbbf24; border: 1px solid rgba(245,158,11,0.2); }
+.badge-blue   { background: rgba(59,130,246,0.12); color: #60a5fa; border: 1px solid rgba(59,130,246,0.2); }
+.badge-gray   { background: rgba(100,116,139,0.12); color: #94a3b8; border: 1px solid rgba(100,116,139,0.2); }
+
+/* ────────────────────────────────────────────────
+   PER-RUN STAT CARDS (recent runs)
+──────────────────────────────────────────────── */
+.run-card {
+  background: var(--navy-3);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  transition: border-color 0.15s, background 0.15s;
+  position: relative; overflow: hidden;
+}
+.run-card:hover { border-color: var(--border-2); background: rgba(255,255,255,0.025); }
+.run-card .rc-accent {
+  position: absolute; top: 0; left: 0; bottom: 0; width: 3px; border-radius: 10px 0 0 10px;
+}
+.run-card .rc-top {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 10px; padding-left: 6px;
+}
+.run-card .rc-url {
+  font-size: 11px; font-family: var(--mono); color: var(--text-2);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1;
+}
+.run-card .rc-build {
+  font-size: 10px; font-family: var(--mono); color: var(--text-3);
+  background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+  padding: 1px 7px; border-radius: 5px; flex-shrink: 0;
+}
+.run-card .rc-date {
+  font-size: 10px; font-family: var(--mono); color: var(--text-3); flex-shrink: 0;
+}
+.run-card .rc-stats {
+  display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px;
+  padding-left: 6px; margin-bottom: 10px;
+}
+.run-card .rc-stat { display: flex; flex-direction: column; gap: 2px; }
+.run-card .rc-stat-label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-3); font-family: var(--mono); }
+.run-card .rc-stat-val   { font-size: 18px; font-weight: 800; letter-spacing: -0.5px; line-height: 1; }
+.run-card .rc-bar-wrap { padding-left: 6px; margin-bottom: 8px; }
+.run-card .rc-bar-label { display: flex; justify-content: space-between; font-size: 10px; font-family: var(--mono); color: var(--text-3); margin-bottom: 4px; }
+.run-card .rc-bar { height: 5px; background: var(--navy-2); border-radius: 3px; overflow: hidden; }
+.run-card .rc-bar-fill { height: 100%; border-radius: 3px; transition: width 0.6s ease; }
+.run-card .rc-footer { display: flex; align-items: center; gap: 6px; padding-left: 6px; }
+
+
+/* ────────────────────────────────────────────────
+   PROGRESS BAR
+──────────────────────────────────────────────── */
+.progress-bar { height: 4px; background: var(--navy-3); border-radius: 2px; overflow: hidden; }
+.progress-fill { height: 100%; border-radius: 2px; transition: width 0.4s ease; background: linear-gradient(90deg, var(--blue), var(--cyan)); }
+
+/* ────────────────────────────────────────────────
+   MODALS
+──────────────────────────────────────────────── */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  background: rgba(7,15,30,0.85);
+  backdrop-filter: blur(6px);
+  display: none; align-items: center; justify-content: center;
+}
+.modal-backdrop.open { display: flex; }
+
+.modal {
+  background: var(--panel-2);
+  border: 1.5px solid rgba(96,165,250,0.25);
+  border-radius: 16px; width: 540px; max-width: 95vw;
+  max-height: 85vh; overflow-y: auto;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.6), 0 0 30px rgba(96,165,250,0.1);
+  animation: modalIn 0.2s ease;
+}
+.modal::-webkit-scrollbar { width: 3px; }
+.modal::-webkit-scrollbar-thumb { background: rgba(96,165,250,0.4); border-radius: 3px; }
+@keyframes modalIn { from{opacity:0;transform:scale(0.95) translateY(10px)} to{opacity:1;transform:none} }
+
+.modal-header {
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid rgba(96,165,250,0.15);
+  display: flex; align-items: center; gap: 12px;
+}
+.modal-title { font-size: 15px; font-weight: 700; flex: 1; }
+.modal-close {
+  width: 28px; height: 28px; border-radius: 7px;
+  background: rgba(96,165,250,0.08); border: 1px solid rgba(96,165,250,0.2);
+  color: var(--text-2); cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+.modal-close:hover { background: rgba(96,165,250,0.15); color: var(--text); }
+.modal-close svg { width: 13px; height: 13px; }
+.modal-body { padding: 20px; }
+
+/* ────────────────────────────────────────────────
+   CRAWL SELECTION PANEL (inline)
+──────────────────────────────────────────────── */
+#crawl-panel {
+  background: var(--panel);
+  border: 1.5px solid rgba(96,165,250,0.25);
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+  overflow: hidden;
+  display: none;
+}
+#crawl-panel.visible { display: block; }
+#crawl-panel .cp-header {
+  background: linear-gradient(90deg, rgba(96,165,250,0.1), rgba(56,189,248,0.08));
+  padding: 12px 16px; display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(96,165,250,0.15);
+}
+#crawl-panel .cp-title { font-size: 13px; font-weight: 700; flex: 1; }
+#crawl-panel .cp-scroll { max-height: 280px; overflow-y: auto; }
+#crawl-panel .cp-scroll::-webkit-scrollbar { width: 3px; }
+#crawl-panel .cp-scroll::-webkit-scrollbar-thumb { background: rgba(96,165,250,0.4); border-radius: 3px; }
+#crawl-panel .cp-footer { padding: 12px 16px; border-top: 1px solid rgba(96,165,250,0.15); display: flex; align-items: center; gap: 10px; background: rgba(96,165,250,0.02); }
+
+/* ────────────────────────────────────────────────
+   TEST RESULT VIEWER
+──────────────────────────────────────────────── */
+.test-row-pass { background: rgba(16,185,129,0.03); }
+.test-row-fail { background: rgba(239,68,68,0.03); }
+.test-row-error{ background: rgba(245,158,11,0.03); }
+
+/* ────────────────────────────────────────────────
+   TOAST
+──────────────────────────────────────────────── */
+#toast-container {
+  position: fixed; bottom: 20px; right: 20px; z-index: 9999;
+  display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+}
+.toast {
+  padding: 12px 18px; border-radius: 10px; font-size: 13px; font-weight: 600;
+  font-family: var(--sans);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  animation: toastIn 0.25s ease;
+  display: flex; align-items: center; gap: 8px;
+  max-width: 340px;
+}
+.toast-ok  { background: #064e3b; border: 1px solid rgba(16,185,129,0.3); color: #34d399; }
+.toast-err { background: #450a0a; border: 1px solid rgba(239,68,68,0.3);  color: #f87171; }
+.toast-info{ background: #0c1a4a; border: 1px solid rgba(59,130,246,0.3); color: #60a5fa; }
+@keyframes toastIn { from{opacity:0;transform:translateX(20px)} to{opacity:1;transform:none} }
+
+/* ────────────────────────────────────────────────
+   QUICK TIPS MODAL CARDS
+──────────────────────────────────────────────── */
+.tip-card {
+  background: rgba(56,189,248,0.04);
+  border: 1px solid rgba(56,189,248,0.18);
+  border-radius: 9px; padding: 14px;
+  margin-bottom: 10px;
+  display: flex; gap: 12px; align-items: flex-start;
+  transition: border-color 0.15s, background 0.15s;
+}
+.tip-card:hover {
+  background: rgba(56,189,248,0.08);
+  border-color: rgba(56,189,248,0.3);
+}
+.tip-num {
+  width: 28px; height: 28px; border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; flex-shrink: 0;
+  font-family: var(--mono);
+}
+/* Each tip number gets its own accent colour */
+.tip-card:nth-child(1) .tip-num { background:rgba(251,191,36,0.15);  border:1px solid rgba(251,191,36,0.3);  color:#fbbf24; }
+.tip-card:nth-child(2) .tip-num { background:rgba(56,189,248,0.15);  border:1px solid rgba(56,189,248,0.3);  color:#38bdf8; }
+.tip-card:nth-child(3) .tip-num { background:rgba(52,211,153,0.15);  border:1px solid rgba(52,211,153,0.3);  color:#34d399; }
+.tip-card:nth-child(4) .tip-num { background:rgba(167,139,250,0.15); border:1px solid rgba(167,139,250,0.3); color:#a78bfa; }
+.tip-card:nth-child(5) .tip-num { background:rgba(251,113,133,0.15); border:1px solid rgba(251,113,133,0.3); color:#fb7185; }
+.tip-card:nth-child(6) .tip-num { background:rgba(99,210,255,0.15);  border:1px solid rgba(99,210,255,0.3);  color:#63d2ff; }
+.tip-title { font-size: 13px; font-weight: 700; color: #e0f2fe; margin-bottom: 4px; }
+.tip-desc  { font-size: 12px; color: #93c5fd; line-height: 1.6; }
+
+/* ────────────────────────────────────────────────
+   HISTORY MODAL — white content
+──────────────────────────────────────────────── */
+#hist-modal-body { color: #ffffff; }
+#hist-modal-body .hist-url,
+#hist-modal-body .hist-build { color: #ffffff; }
+/* run-stat-cards inside history modal: override text colours to white */
+#hist-modal-body [style*="color:var(--text)"],
+#hist-modal-body [style*="color:var(--text-2)"],
+#hist-modal-body [style*="color:var(--text-3)"] { color: #ffffff !important; }
+#hist-modal-body div[style*="font-size:10px"],
+#hist-modal-body div[style*="font-size:11px"],
+#hist-modal-body div[style*="font-size:12px"] { color: #e2e8f0; }
+#hist-modal-body div[style*="font-size:18px"],
+#hist-modal-body div[style*="font-size:16px"] { color: #ffffff !important; }
+#hist-modal-body span[style*="font-family:var(--mono)"],
+#hist-modal-body div[style*="font-family:var(--mono)"] { color: #e2e8f0; }
+#hist-modal-body .run-bar-fill { opacity: 0.9; }
+
+/* ────────────────────────────────────────────────
+   SITEMAP / URL SELECTOR
+──────────────────────────────────────────────── */
+#sitemap-modal .modal { width: 700px; max-width: 96vw; }
+
+.sm-toolbar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 16px; border-bottom: 1px solid var(--border);
+  background: rgba(255,255,255,0.01); flex-wrap: wrap;
+}
+.sm-count-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: rgba(26,86,219,0.12); border: 1px solid rgba(26,86,219,0.25);
+  padding: 3px 10px; border-radius: 20px;
+  font-size: 11px; color: var(--blue-light); font-family: var(--mono);
+}
+.sm-search {
+  flex: 1; min-width: 160px;
+  padding: 6px 12px;
+  background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+  border-radius: 8px; color: var(--text); font-size: 12px;
+  font-family: var(--mono); outline: none;
+  transition: border-color 0.15s;
+}
+.sm-search:focus { border-color: rgba(96,165,250,0.5); background: rgba(96,165,250,0.06); }
+.sm-search::placeholder { color: var(--text-3); }
+
+.sm-url-list {
+  max-height: 380px; overflow-y: auto;
+  padding: 10px 14px; display: flex; flex-direction: column; gap: 4px;
+}
+.sm-url-list::-webkit-scrollbar { width: 4px; }
+.sm-url-list::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 4px; }
+
+.sm-url-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px; border-radius: 8px;
+  border: 1px solid transparent;
+  transition: all 0.12s; cursor: pointer;
+}
+.sm-url-item:hover { background: rgba(255,255,255,0.03); border-color: var(--border); }
+.sm-url-item.selected { background: rgba(26,86,219,0.08); border-color: rgba(26,86,219,0.25); }
+.sm-url-item input[type="checkbox"] {
+  width: 15px; height: 15px; cursor: pointer; flex-shrink: 0;
+  accent-color: var(--blue-light);
+}
+.sm-url-path {
+  flex: 1; font-size: 12px; font-family: var(--mono); color: var(--text);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.sm-url-full {
+  font-size: 10px; color: var(--text-3); font-family: var(--mono);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 220px;
+}
+.sm-url-type {
+  font-size: 9px; font-weight: 700; font-family: var(--mono);
+  padding: 2px 7px; border-radius: 5px; flex-shrink: 0; text-transform: uppercase;
+}
+.sm-type-page  { background: rgba(59,130,246,0.15); color: #60a5fa; }
+.sm-type-form  { background: rgba(245,158,11,0.15); color: #fbbf24; }
+.sm-type-list  { background: rgba(16,185,129,0.15); color: #34d399; }
+.sm-type-other { background: rgba(100,116,139,0.15); color: #94a3b8; }
+
+.sm-footer {
+  padding: 12px 16px; border-top: 1px solid var(--border);
+  display: flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,0.01);
+}
+.sm-selected-summary {
+  font-size: 12px; color: var(--text-2); font-family: var(--mono);
+}
+
+/* Sitemap fetch status inside Run tab */
+#sitemap-fetch-zone {
+  margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
+}
+.sitemap-status-bar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; border-radius: 9px;
+  background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+  font-size: 12px; font-family: var(--mono);
+}
+.sitemap-status-bar .ssb-icon { width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.sitemap-status-bar svg { width: 15px; height: 15px; }
+
+/* Run-tab multi-page badge */
+#multipage-badge {
+  display: none;
+  background: rgba(16,185,129,0.12); border: 1px solid rgba(16,185,129,0.25);
+  border-radius: 8px; padding: 8px 14px;
+  font-size: 12px; color: var(--green); font-family: var(--mono);
+  align-items: center; gap: 8px;
+}
+
+/* ────────────────────────────────────────────────
+   SIDEBAR ACCORDION (Workspace)
+──────────────────────────────────────────────── */
+.ws-accordion-header {
+  display: flex; align-items: center;
+  padding: 8px 10px; border-radius: 9px; cursor: pointer;
+  font-size: 9px; font-weight: 700; color: var(--text-3);
+  text-transform: uppercase; letter-spacing: 1.5px;
+  font-family: var(--mono);
+  user-select: none; transition: background 0.15s;
+  margin-bottom: 2px;
+}
+.ws-accordion-header:hover { background: var(--glass); color: var(--text-2); }
+/* chevron sits on RIGHT side, flips when collapsed — RTL flow */
+.ws-chevron {
+  margin-left: auto;
+  width: 14px; height: 14px; color: var(--text-3);
+  transition: transform 0.25s cubic-bezier(0.4,0,0.2,1);
+  flex-shrink: 0;
+}
+.ws-accordion-header.collapsed .ws-chevron { transform: rotate(-90deg); }
+
+.ws-accordion-body {
+  overflow: hidden;
+  max-height: 400px;
+  transition: max-height 0.3s cubic-bezier(0.4,0,0.2,1), opacity 0.25s;
+  opacity: 1;
+}
+.ws-accordion-body.collapsed { max-height: 0; opacity: 0; }
+
+/* ────────────────────────────────────────────────
+   SCROLLBARS GLOBAL
+──────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 4px; }
+
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     TOPBAR
+════════════════════════════════════════ -->
+<div id="topbar">
+  <div class="topbar-brand">
+    <div class="brand-logo">
+      <!-- Circuit board logo -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/>
+      </svg>
+    </div>
+    <div>
+      <div class="brand-text">AutoTestAI</div>
+      <div class="brand-ver">v2.0</div>
+    </div>
+  </div>
+
+  <div class="topbar-center">
+    <div id="run-status-pill" style="display:none;align-items:center;gap:6px;
+      background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.2);
+      padding:4px 12px;border-radius:20px;font-size:11px;color:#fbbf24;font-family:var(--mono)">
+      <div style="width:7px;height:7px;border-radius:50%;background:#fbbf24;animation:pulseDot 1.5s ease-in-out infinite"></div>
+      <span id="topbar-stage-txt">Running…</span>
+    </div>
+  </div>
+
+  <div class="topbar-right">
+    <!-- Session timer -->
+    <div class="session-timer">
+      <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+      </svg>
+      Session: <span id="session-timer" style="color:var(--text);font-weight:600">00:00</span>
+    </div>
+
+    <!-- Active user chip -->
+    <div class="user-chip">
+      <div class="user-avatar">{{ user[0]|upper }}</div>
+      <div>
+        <div class="user-label">Active User</div>
+        <div class="user-name">{{ user }}</div>
+      </div>
+    </div>
+
+    <!-- Sign out -->
+    <a href="/logout" class="signout-btn">
+      <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" d="M3 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zm10.293 9.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L14.586 9H7a1 1 0 100 2h7.586l-1.293 1.293z" clip-rule="evenodd"/>
+      </svg>
+      Sign Out
+    </a>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     LAYOUT
+════════════════════════════════════════ -->
+<div id="layout">
+
+  <!-- ── SIDEBAR ── -->
+  <nav id="sidebar">
+    <div class="nav-section">
+
+      <!-- Accordion header — chevron on right (RTL flow) -->
+      <div class="ws-accordion-header" id="ws-acc-header" onclick="toggleWorkspaceAccordion()">
+        Workspace
+        <svg class="ws-chevron" viewBox="0 0 20 20" fill="currentColor">
+          <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/>
+        </svg>
+      </div>
+
+      <!-- Accordion body — all nav items collapse/expand -->
+      <div class="ws-accordion-body" id="ws-acc-body">
+
+        <!-- Dashboard -->
+        <div class="nav-item active" onclick="switchTab('dashboard', this)">
+          <div class="nav-icon" style="color:var(--blue-light)">
+            <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM14 11a1 1 0 011 1v1h1a1 1 0 110 2h-1v1a1 1 0 11-2 0v-1h-1a1 1 0 110-2h1v-1a1 1 0 011-1z"/>
+            </svg>
+          </div>
+          Dashboard
+        </div>
+
+        <!-- New Test Run -->
+        <div class="nav-item" onclick="switchTab('run', this)" id="nav-test-run">
+          <div class="nav-icon" style="color:var(--amber)">
+            <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/>
+            </svg>
+          </div>
+          New Test Run
+          <span class="nav-badge" id="active-badge" style="display:none">●</span>
+        </div>
+
+        <!-- Active Run (hidden by default) -->
+        <div class="nav-item" id="nav-active-run" style="display:none;border-color:rgba(16,185,129,0.2);background:rgba(16,185,129,0.08)" onclick="switchTab('pipeline', this)">
+          <div class="nav-icon" style="background:rgba(16,185,129,0.15)">
+            <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="color:var(--green)">
+              <path d="M10.5 1.5H5.75A2.25 2.25 0 003.5 3.75v12.5A2.25 2.25 0 005.75 18.5h8.5a2.25 2.25 0 002.25-2.25V9M14 4.5v5m2.5-2.5h-5M12 1.5A1.5 1.5 0 1115 3a1.5 1.5 0 01-3 0z"/>
+            </svg>
+          </div>
+          <div style="flex:1">
+            <div style="font-size:12px;font-weight:700;color:var(--green)">Active Run</div>
+            <div id="nav-run-label" style="font-size:10px;color:var(--green);font-family:var(--mono);opacity:0.8">—</div>
+          </div>
+          <span class="nav-badge" style="background:var(--green);animation:pulseDot 2s ease-in-out infinite">●</span>
+        </div>
+
+        <!-- Pipeline Monitor -->
+        <div class="nav-item" onclick="switchTab('pipeline', this)">
+          <div class="nav-icon" style="color:var(--cyan)">
+            <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" d="M3 5a1 1 0 011 1v8a1 1 0 11-2 0V6a1 1 0 011-1zm3 2a1 1 0 011 1v4a1 1 0 11-2 0V8a1 1 0 011-1zm3-3a1 1 0 011 1v10a1 1 0 11-2 0V5a1 1 0 011-1zm3 4a1 1 0 011 1v2a1 1 0 11-2 0v-2a1 1 0 011-1zm3-2a1 1 0 011 1v6a1 1 0 11-2 0V7a1 1 0 011-1z" clip-rule="evenodd"/>
+            </svg>
+          </div>
+          Pipeline Monitor
+        </div>
+
+      </div><!-- /ws-accordion-body -->
+    </div>
+
+    <!-- Spacer -->
+    <div style="flex:1"></div>
+
+    <!-- Utility buttons -->
+    <div class="sidebar-utils">
+      <button class="util-btn" onclick="openModal('tips-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="color:#fbbf24">
+          <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+        </svg>
+        Quick Tips
+      </button>
+      <button class="util-btn" onclick="openModal('history-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="color:#38bdf8">
+          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+        </svg>
+        Run History
+      </button>
+      <button class="util-btn" onclick="openModal('pipeline-flow-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="color:#34d399">
+          <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+        </svg>
+        Pipeline Flow
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MAIN ── -->
+  <main id="main">
+
+    <!-- ══ DASHBOARD TAB ══ -->
+    <div id="tab-dashboard" class="tab-panel active">
+      <div class="page-header">
+        <div>
+          <div class="page-title">Overview</div>
+          <div class="page-sub">Automation &amp; recent activity</div>
+        </div>
+        <div style="margin-left:auto;display:flex;gap:8px">
+          <button class="btn btn-outline btn-sm" onclick="loadDashboardStats()">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"/></svg>
+            Refresh
+          </button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Recent runs — per-run stat cards -->
+        <div class="card">
+          <div class="card-header">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--blue-light)">
+              <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/><path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+              <div class="card-title">Recent Runs</div>
+              <div class="card-sub">Per-run scores</div>
+            </div>
+            <div style="margin-left:auto;display:flex;gap:6px">
+              <button class="btn btn-outline btn-xs" onclick="openModal('history-modal')">View All</button>
+            </div>
+          </div>
+          <div id="dash-history-body" style="max-height:460px;overflow-y:auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px">
+            <div style="text-align:center;color:var(--text-3);padding:28px;font-family:var(--mono);font-size:11px">No Test runs for today — start your first pipeline!</div>
+          </div>
+        </div>
+
+        <!-- Quick Actions — accordion card (System Status removed) -->
+        <div class="card">
+          <!-- Accordion header — click to expand/collapse -->
+          <div class="card-header" id="qa-accordion-header"
+               onclick="toggleQAAccordion()"
+               style="cursor:pointer;user-select:none;transition:background 0.15s"
+               onmouseenter="this.style.background='rgba(255,255,255,0.03)'"
+               onmouseleave="this.style.background=''">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--amber)">
+              <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            <div style="flex:1">
+              <div class="card-title">Quick Actions</div>
+            </div>
+            <!-- Chevron flips on collapse -->
+            <svg id="qa-chevron" viewBox="0 0 20 20" fill="currentColor"
+                 style="width:14px;height:14px;color:var(--text-3);transition:transform 0.25s;flex-shrink:0">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/>
+            </svg>
+          </div>
+          <!-- Collapsible body -->
+          <div id="qa-accordion-body" style="overflow:hidden;max-height:400px;transition:max-height 0.3s cubic-bezier(0.4,0,0.2,1),opacity 0.25s;opacity:1">
+            <div class="card-body">
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <button class="btn btn-primary btn-sm" onclick="switchTab('run', document.getElementById('nav-test-run'))">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+                  Start New Test Run
+                </button>
+                <button class="btn btn-outline btn-sm" onclick="clearCache()">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M9 2a1 1 0 00-.894.553L7.382 4H4a1 1 0 000 2v10a2 2 0 002 2h8a2 2 0 002-2V6a1 1 0 100-2h-3.382l-.724-1.447A1 1 0 0011 2H9zM7 8a1 1 0 012 0v6a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v6a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+                  Clear All Caches
+                </button>
+                <button class="btn btn-outline btn-sm" id="dash-dl-bug-btn" style="display:none" onclick="downloadBugFromDash()">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  Download Bug Report
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ NEW RUN TAB ══ -->
+    <div id="tab-run" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <div class="page-title">New Test Run</div>
+          <div class="page-sub">Configure and launch the automation pipeline</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Config card -->
+        <div class="card" style="grid-column: 1 / -1">
+          <div class="card-header">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--cyan)">
+              <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+              <div class="card-title">Run Configuration</div>
+              <div class="card-sub">Set target, environment and AI mode</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <!-- URL + cache check -->
+            <div class="field-group" style="margin-bottom:12px">
+              <label>Target URL</label>
+              <div style="display:flex;gap:8px">
+                <input type="url" id="run-url" placeholder="https://your-app.com"
+                       oninput="checkCache()" style="flex:1">
+              </div>
+              <div id="cache-indicator" style="margin-top:4px;font-size:11px;font-family:var(--mono);color:var(--text-3)"></div>
+            </div>
+
+
+            <div class="form-row">
+              <div class="field-group">
+                <label>Build Label</label>
+                <input type="text" id="run-build" placeholder="e.g. Build1">
+              </div>
+              <div class="field-group">
+                <label>Environment</label>
+                <select id="run-env">
+                  <option value="qa">QA</option>
+                  <option value="staging">Staging</option>
+                  <option value="prod">Production</option>
+                  <option value="dev">Dev</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label>Browser</label>
+                <select id="run-browser">
+                  <option value="chrome">Chrome</option>
+                  <option value="edge">Edge</option>
+                  <option value="firefox">Firefox</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label>AI Mode</label>
+                <select id="run-ai">
+                  <option value="api">Groq API (Fast)</option>
+                  <option value="local">Local LLaMA</option>
+                  <option value="skip">Skip AI (Deterministic)</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border);display:flex;gap:8px;align-items:center">
+              <button class="btn btn-launch" id="start-btn" onclick="startRun()">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg>
+                Launch Pipeline
+              </button>
+              <button class="btn btn-outline btn-sm" onclick="clearCache()">
+                <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"/></svg>
+                Reset Cache
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right info card -->
+        <div style="display:flex;flex-direction:column;gap:14px">
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ══ PIPELINE MONITOR TAB ══ -->
+    <div id="tab-pipeline" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <div class="page-title">Pipeline Monitor</div>
+          <div class="page-sub" id="pipeline-run-label">No active run</div>
+        </div>
+        <div style="margin-left:auto;display:flex;gap:8px">
+          <button class="btn btn-outline btn-sm" id="pause-btn" onclick="togglePause()" style="display:none">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+            Pause
+          </button>
+          <button class="btn btn-danger btn-sm" id="cancel-btn" onclick="cancelRun()" style="display:none">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"/></svg>
+            Cancel
+          </button>
+        </div>
+      </div>
+
+      <!-- Stage stepper -->
+      <div class="card" style="margin-bottom:14px">
+        <div class="card-body" style="padding:14px 18px">
+          <div class="stepper" id="stage-stepper">
+            <div class="step-item" data-stage="scanning"><div class="step-dot">1</div>&nbsp;Scan</div>
+            <div class="step-line"></div>
+            <div class="step-item" data-stage="crawling"><div class="step-dot">2</div>&nbsp;Crawl</div>
+            <div class="step-line"></div>
+            <div class="step-item" data-stage="page_selection"><div class="step-dot">3</div>&nbsp;Select</div>
+            <div class="step-line"></div>
+            <div class="step-item" data-stage="ai_generating"><div class="step-dot">4</div>&nbsp;AI Gen</div>
+            <div class="step-line"></div>
+            <div class="step-item" data-stage="awaiting_approval"><div class="step-dot">5</div>&nbsp;Approve</div>
+            <div class="step-line"></div>
+            <div class="step-item" data-stage="executing"><div class="step-dot">6</div>&nbsp;Execute</div>
+          </div>
+          <div style="margin-top:10px">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+              <span style="font-size:11px;color:var(--text-3);font-family:var(--mono)" id="pipeline-msg">—</span>
+              <span style="font-size:11px;color:var(--text-3);font-family:var(--mono)" id="exec-progress-label"></span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crawl selection panel (shows when stage = page_selection) -->
+      <div id="crawl-panel">
+        <div class="cp-header">
+          <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--cyan)">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd"/>
+          </svg>
+          <div class="cp-title">🌐 Crawled Pages — Select Screens to Automate</div>
+          <div style="display:flex;gap:6px;margin-left:auto">
+            <input id="cp-search" placeholder="Filter…" oninput="cpFilter()"
+                   style="padding:5px 10px;background:rgba(255,255,255,0.06);border:1px solid var(--border);
+                          border-radius:7px;color:var(--text);font-size:12px;font-family:var(--mono);outline:none;width:160px">
+            <button class="btn btn-outline btn-xs" onclick="cpToggleAll(true)">All</button>
+            <button class="btn btn-outline btn-xs" onclick="cpToggleAll(false)">None</button>
+            <a id="cp-dl-csv" href="#" class="btn btn-outline btn-xs" style="text-decoration:none">⬇ CSV</a>
+            <a id="cp-dl-xl"  href="#" class="btn btn-outline btn-xs" style="text-decoration:none">⬇ Excel</a>
+          </div>
+        </div>
+        <div class="cp-scroll">
+          <table class="data-table" id="crawl-table">
+            <thead>
+              <tr>
+                <th style="width:40px;text-align:center">
+                  <input type="checkbox" id="cp-all-cb" checked onchange="cpToggleAll(this.checked)"
+                         style="cursor:pointer">
+                </th>
+                <th>#</th><th>Page Title</th><th>URL</th><th>Screen</th>
+              </tr>
+            </thead>
+            <tbody id="crawl-tbody"></tbody>
+          </table>
+        </div>
+        <div class="cp-footer">
+          <button class="btn btn-launch btn-sm" onclick="submitPageSelection()">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg>
+            Proceed with Selected Pages
+          </button>
+          <span id="cp-sel-label" style="font-size:12px;color:var(--text-2);font-family:var(--mono)">0 selected</span>
+          <div style="flex:1"></div>
+          <a id="cp-full-view" href="#" target="_blank" class="btn btn-outline btn-xs" style="text-decoration:none">Open Full View ↗</a>
+        </div>
+      </div>
+
+
+      <!-- ── NAVIGATE TO NEXT SCREEN — always visible in Pipeline Monitor ── -->
+      <div id="pipeline-sitemap-zone" style="margin-bottom:14px">
+        <div style="background:rgba(6,182,212,0.04);border:1.5px solid rgba(6,182,212,0.15);
+                    border-radius:12px;overflow:hidden">
+          <!-- Header -->
+          <div style="padding:12px 18px;display:flex;align-items:center;gap:10px;
+                      background:rgba(6,182,212,0.05);border-bottom:1px solid rgba(6,182,212,0.12)">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--cyan);flex-shrink:0">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd"/>
+            </svg>
+            <div style="flex:1">
+              <div style="font-size:13px;font-weight:700;color:#e0f2fe">Navigate to Next Screen</div>
+              <div id="psz-subtitle" style="font-size:11px;color:#93c5fd;margin-top:1px">
+                Crawled pages appear here automatically — select one to automate next
+              </div>
+            </div>
+            <button class="btn btn-outline btn-xs" id="pipeline-sitemap-fetch-btn"
+                    onclick="fetchPipelineSitemap()" title="Re-crawl to refresh page list">
+              <svg viewBox="0 0 20 20" fill="currentColor" style="width:12px;height:12px">
+                <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"/>
+              </svg>
+              Refresh
+            </button>
+          </div>
+          <!-- URL list — auto-populated from crawl data via polling -->
+          <div id="pipeline-sitemap-list"
+               style="max-height:220px;overflow-y:auto;padding:8px 12px;
+                      display:flex;flex-direction:column;gap:4px">
+            <div style="text-align:center;color:#475569;padding:20px;font-size:11px;font-family:var(--mono)"
+                 id="psz-empty">Start a run — discovered pages appear here automatically</div>
+          </div>
+          <!-- Footer — selected URL + action buttons -->
+          <div id="pipeline-sitemap-footer"
+               style="display:none;padding:10px 14px;border-top:1px solid rgba(6,182,212,0.12);
+                      align-items:center;gap:8px;background:rgba(6,182,212,0.03)">
+            <div style="flex:1;min-width:0">
+              <div style="font-size:10px;color:#64748b;font-family:var(--mono);text-transform:uppercase;letter-spacing:0.8px">Selected</div>
+              <div id="pipeline-sitemap-sel-count"
+                   style="font-size:12px;color:#e0f2fe;font-family:var(--mono);font-weight:600;
+                          overflow:hidden;text-overflow:ellipsis;white-space:nowrap">—</div>
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="skipPipelineNavigation()">Skip</button>
+            <button class="btn btn-launch btn-sm" onclick="navigatePipelineScreen()">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Automate This Screen
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- Locators -->
+        <div class="card">
+          <div class="card-header">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--cyan)">
+              <path fill-rule="evenodd" d="M12.586 4.586a2 2 0 112.828 2.828l-3 3a2 2 0 01-2.828 0 1 1 0 00-1.414 1.414 4 4 0 005.656 0l3-3a4 4 0 00-5.656-5.656l-1.5 1.5a1 1 0 101.414 1.414l1.5-1.5zm-5 5a2 2 0 012.828 0 1 1 0 101.414-1.414 4 4 0 00-5.656 0l-3 3a4 4 0 105.656 5.656l1.5-1.5a1 1 0 10-1.414-1.414l-1.5 1.5a2 2 0 11-2.828-2.828l3-3z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+              <div class="card-title">Extracted Locators</div>
+              <div class="card-sub" id="loc-count-sub">Waiting…</div>
+            </div>
+            <div style="margin-left:auto">
+              <button class="btn btn-outline btn-xs" id="dl-loc-btn" onclick="downloadLocators()" style="display:none">⬇ JSON</button>
+            </div>
+          </div>
+          <div style="max-height:240px;overflow-y:auto">
+            <table class="data-table" id="loc-table">
+              <thead><tr><th>Field</th><th>Strategy</th><th>Locator</th><th>Category</th></tr></thead>
+              <tbody id="loc-body">
+                <tr><td colspan="4" style="text-align:center;color:var(--text-3);padding:20px;font-family:var(--mono);font-size:11px">Start a run to see locators</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Console log -->
+        <div class="card">
+          <div class="card-header">
+            <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--green)">
+              <path fill-rule="evenodd" d="M2 5a2 2 0 012-2h12a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V5zm3.293 1.293a1 1 0 011.414 0l3 3a1 1 0 010 1.414l-3 3a1 1 0 01-1.414-1.414L7.586 10 5.293 7.707a1 1 0 010-1.414zM11 12a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/>
+            </svg>
+            <div class="card-title">Console Output</div>
+          </div>
+          <div class="card-body" style="padding:10px">
+            <div class="console-box" id="console-box">
+              <span style="color:var(--text-3)">$ awaiting pipeline start…</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Test cases card -->
+      <div class="card" id="tests-card" style="display:none">
+        <div class="card-header">
+          <svg viewBox="0 0 20 20" fill="currentColor" style="width:15px;height:15px;color:var(--blue-light)">
+            <path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm5 6a1 1 0 10-2 0v2H7a1 1 0 100 2h2v2a1 1 0 102 0v-2h2a1 1 0 100-2h-2V8z" clip-rule="evenodd"/>
+          </svg>
+          <div>
+            <div class="card-title" id="tests-card-title">Test Cases</div>
+            <div class="card-sub" id="tests-card-sub">—</div>
+          </div>
+          <div style="margin-left:auto;display:flex;gap:6px">
+            <button class="btn btn-outline btn-xs" id="dl-input-btn" onclick="downloadFile('input')" style="display:none">⬇ Input Excel</button>
+            <button class="btn btn-outline btn-xs" id="dl-output-btn" onclick="downloadFile('output')" style="display:none">⬇ Output Excel</button>
+            <button class="btn btn-danger btn-xs" id="dl-bug-btn" style="display:none" onclick="downloadBugReport()">
+              <svg viewBox="0 0 20 20" fill="currentColor" style="width:12px;height:12px">
+                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+              </svg>
+              Bug Report
+            </button>
+            <button class="btn btn-launch btn-sm" id="approve-btn" onclick="approveRun()" style="display:none">
+              <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Approve &amp; Execute
+            </button>
+          </div>
+        </div>
+        <div style="max-height:400px;overflow-y:auto">
+          <table class="data-table" id="tests-table">
+            <thead>
+              <tr><th>#</th><th>ID</th><th>Name</th><th>Category</th><th>Expected</th><th>Status</th></tr>
+            </thead>
+            <tbody id="tests-body">
+              <tr><td colspan="6" style="text-align:center;color:var(--text-3);padding:20px;font-family:var(--mono);font-size:11px">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- Execution live counter -->
+        <div id="exec-live" style="display:none;padding:12px 16px;border-top:1px solid var(--border);background:rgba(255,255,255,0.01)">
+          <div style="font-size:11px;color:var(--text-3);font-family:var(--mono);margin-bottom:6px">
+            Running: <span id="exec-tc-id" style="color:var(--cyan)">—</span> &nbsp;·&nbsp; <span id="exec-tc-name">—</span>
+          </div>
+          <div class="progress-bar" style="height:6px">
+            <div class="progress-fill" id="exec-fill" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ═══════════════════════════════════════
+     MODALS
+════════════════════════════════════════ -->
+
+<!-- Sitemap URL Selector modal -->
+<div class="modal-backdrop" id="sitemap-modal">
+  <div class="modal" style="width:720px;max-width:96vw">
+    <div class="modal-header">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;color:var(--cyan)">
+        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clip-rule="evenodd"/>
+      </svg>
+      <div class="modal-title">Select Pages to Test</div>
+      <div style="margin-left:auto;display:flex;align-items:center;gap:8px">
+        <div class="sm-count-pill">
+          <svg viewBox="0 0 20 20" fill="currentColor" style="width:11px;height:11px"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+          <span id="sm-sel-count">0 selected</span>
+        </div>
+        <button class="modal-close" onclick="closeModal('sitemap-modal')">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Toolbar: search + bulk controls -->
+    <div class="sm-toolbar">
+      <input class="sm-search" id="sm-search" placeholder="Filter by URL or path…" oninput="smFilter()">
+      <button class="btn btn-outline btn-xs" onclick="smToggleAll(true)">Select All</button>
+      <button class="btn btn-outline btn-xs" onclick="smToggleAll(false)">Deselect All</button>
+      <div style="flex:1"></div>
+      <!-- Filter by type -->
+      <select id="sm-type-filter" onchange="smFilter()"
+              style="padding:5px 10px;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:8px;
+                     color:var(--text);font-size:11px;font-family:var(--mono);outline:none">
+        <option value="">All types</option>
+        <option value="PAGE">Page</option>
+        <option value="FORM">Form</option>
+        <option value="LIST">List</option>
+        <option value="OTHER">Other</option>
+      </select>
+    </div>
+
+    <!-- URL list -->
+    <div class="sm-url-list" id="sm-url-list">
+      <!-- populated by JS -->
+      <div style="text-align:center;color:var(--text-3);padding:40px;font-family:var(--mono);font-size:11px">
+        No URLs loaded. Close this modal, enter a URL and click Sitemap to fetch pages.
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="sm-footer">
+      <span class="sm-selected-summary" id="sm-footer-summary">No pages selected</span>
+      <div style="flex:1"></div>
+      <button class="btn btn-outline btn-sm" onclick="closeModal('sitemap-modal')">Cancel</button>
+      <button class="btn btn-primary btn-sm" onclick="confirmSitemapSelection()">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+        Confirm Selection
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Credentials modal -->
+<div class="modal-backdrop" id="cred-modal">
+  <div class="modal" style="width:420px">
+    <div class="modal-header">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;color:var(--cyan)">
+        <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+      </svg>
+      <div class="modal-title">Login Credentials</div>
+      <button class="modal-close" onclick="closeModal('cred-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <p style="font-size:12px;color:var(--text-2);margin-bottom:16px;font-family:var(--mono)">
+        Saved per URL. Used for auto-login during crawl.
+      </p>
+      <form onsubmit="saveCredentials();return false;" autocomplete="on">
+      <div class="field-group" style="margin-bottom:12px">
+        <label>Username / Email</label>
+        <input type="text" id="cred-user" name="username" placeholder="your@email.com" autocomplete="username">
+      </div>
+      <div class="field-group" style="margin-bottom:16px">
+        <label>Password</label>
+        <input type="password" id="cred-pass" name="password" placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <div style="display:flex;gap:8px">
+        <button type="submit" class="btn btn-primary" style="flex:1">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path d="M7.707 10.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V6h5a2 2 0 012 2v7a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2h5v5.586l-1.293-1.293zM9 4a1 1 0 012 0v2H9V4z"/></svg>
+          Save Credentials
+        </button>
+        <button type="button" class="btn btn-outline" onclick="closeModal('cred-modal')">Cancel</button>
+      </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Quick Tips modal -->
+<div class="modal-backdrop" id="tips-modal">
+  <div class="modal">
+    <div class="modal-header" style="background:rgba(56,189,248,0.04);border-bottom:1px solid rgba(56,189,248,0.15)">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;color:#fbbf24">
+        <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/>
+      </svg>
+      <div class="modal-title" style="color:#e0f2fe">Automation Quick Tips</div>
+      <button class="modal-close" onclick="closeModal('tips-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="tip-card">
+        <div class="tip-num">01</div>
+        <div><div class="tip-title">Set Credentials Before Running</div><div class="tip-desc">Click the Auth button next to the URL field to save login details. AutoTestAI will auto-fill and submit the login form before crawling.</div></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-num">02</div>
+        <div><div class="tip-title">Use Crawl to Discover All Screens</div><div class="tip-desc">The crawler navigates every link after login. Select only the screens you want to automate — each gets its own scan, AI generation and execution cycle.</div></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-num">03</div>
+        <div><div class="tip-title">Cache Speeds Up Repeat Runs</div><div class="tip-desc">Locators and crawl results are cached in SQLite. Hit Reset Cache before a new build to force a fresh scan. Cached runs skip Phase 1 entirely.</div></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-num">04</div>
+        <div><div class="tip-title">Approve Before Execution</div><div class="tip-desc">The pipeline pauses after AI generates test cases. Review, edit inline if needed, then click Approve &amp; Execute. Tests run in Selenium with live status updates.</div></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-num">05</div>
+        <div><div class="tip-title">Download Reports Anytime</div><div class="tip-desc">Input Excel (test plan), Output Excel (results) and Bug Report (failures only) are all available from the Pipeline Monitor once the run completes.</div></div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-num">06</div>
+        <div><div class="tip-title">Skip AI for Speed</div><div class="tip-desc">Select "Skip AI (Deterministic)" in the AI Mode dropdown to run only the rule-based engine. Faster but generates fewer edge-case scenarios than Groq.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Run History modal -->
+<div class="modal-backdrop" id="history-modal">
+  <div class="modal" style="width:600px">
+    <div class="modal-header" style="background:rgba(56,189,248,0.04);border-bottom:1px solid rgba(56,189,248,0.15)">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;color:#38bdf8">
+        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+      </svg>
+      <div class="modal-title" style="color:#e0f2fe">Full Run History</div>
+      <button class="modal-close" onclick="closeModal('history-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" style="padding:14px;display:flex;flex-direction:column;gap:8px" id="hist-modal-body">
+      <div style="text-align:center;color:#ffffff;padding:28px;font-family:var(--mono);font-size:11px">Loading history…</div>
+    </div>
+  </div>
+</div>
+
+<!-- Pipeline Flow modal -->
+<div class="modal-backdrop" id="pipeline-flow-modal">
+  <div class="modal" style="width:550px">
+    <div class="modal-header" style="background:rgba(56,189,248,0.04);border-bottom:1px solid rgba(56,189,248,0.15)">
+      <svg viewBox="0 0 20 20" fill="currentColor" style="width:16px;height:16px;color:#34d399">
+        <path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V5zM11 13a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+      </svg>
+      <div class="modal-title" style="color:#e0f2fe">Pipeline Flow</div>
+      <button class="modal-close" onclick="closeModal('pipeline-flow-modal')">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" style="padding:20px">
+      <div style="display:flex;flex-direction:column;gap:4px" id="pipeline-flow-steps">
+        <!-- steps rendered by JS below so it works without Jinja -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Toast container -->
+<div id="toast-container"></div>
+
+<!-- ═══════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════ -->
+<script>
+/* ── State ── */
+let currentRunId = null;
+let pollTimer    = null;
+let lastStage    = null;
+let sessionStart = null;   // null = not started; starts on execution
+let sessionTick  = null;
+let sessionKeepAlive = null;  // Keep-alive timer
+
+/* ── Session keep-alive — refreshes session every 10 minutes to prevent timeout ── */
+function startSessionKeepAlive() {
+  if (sessionKeepAlive) return;
+  sessionKeepAlive = setInterval(async () => {
+    try {
+      await fetch('/api/keep_alive', {method: 'POST'});
+    } catch(e) {
+      console.log('Keep-alive ping failed (will retry)', e.message);
+    }
+  }, 600000);  // Ping every 10 minutes
+}
+
+function stopSessionKeepAlive() {
+  if (sessionKeepAlive) {
+    clearInterval(sessionKeepAlive);
+    sessionKeepAlive = null;
+  }
+}
+
+/* ── Session timer — starts on Approve & Execute ── */
+function startSessionTimer() {
+  if (sessionStart) return;          // already running
+  sessionStart = Date.now();
+  startSessionKeepAlive();  // Start keep-alive when session starts
+  sessionTick = setInterval(() => {
+    const elapsed = Math.floor((Date.now() - sessionStart) / 1000);
+    const m = String(Math.floor(elapsed / 60)).padStart(2, '0');
+    const s = String(elapsed % 60).padStart(2, '0');
+    document.getElementById('session-timer').textContent = m + ':' + s;
+  }, 1000);
+}
+
+/* ── Tab switching ── */
+function switchTab(name, el) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  if (el) el.classList.add('active');
+  if (name === 'dashboard') loadDashboardStats();
+}
+
+/* ── Workspace accordion toggle ── */
+function toggleWorkspaceAccordion() {
+  const header = document.getElementById('ws-acc-header');
+  const body   = document.getElementById('ws-acc-body');
+  const open   = !body.classList.contains('collapsed');
+  body.classList.toggle('collapsed', open);
+  header.classList.toggle('collapsed', open);
+}
+
+/* ── Modal helpers ── */
+function openModal(id) {
+  document.getElementById(id).classList.add('open');
+  if (id === 'history-modal') loadHistoryModal();
+  if (id === 'pipeline-flow-modal') renderPipelineFlow();
+}
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+document.querySelectorAll('.modal-backdrop').forEach(bd => {
+  bd.addEventListener('click', e => { if (e.target === bd) bd.classList.remove('open'); });
+});
+
+/* ── Pipeline Flow steps (replaces Jinja loop) ── */
+const PIPELINE_STEPS = [
+  { icon: '🔍', color: '#38bdf8', bg: 'rgba(56,189,248,0.12)', border: 'rgba(56,189,248,0.25)',
+    stage: '1. Scan',        desc: 'Chrome opens the target URL and scans all UI elements (buttons, inputs, links, etc.)' },
+  { icon: '🕷️', color: '#34d399', bg: 'rgba(52,211,153,0.12)', border: 'rgba(52,211,153,0.25)',
+    stage: '2. Crawl',       desc: 'Spider navigates every discovered link and collects a map of all post-login pages.' },
+  { icon: '☑️', color: '#a78bfa', bg: 'rgba(167,139,250,0.12)', border: 'rgba(167,139,250,0.25)',
+    stage: '3. Select',      desc: 'You choose which screens and pages to include in the automation.' },
+  { icon: '🤖', color: '#fbbf24', bg: 'rgba(251,191,36,0.12)',  border: 'rgba(251,191,36,0.25)',
+    stage: '4. AI Generate', desc: 'Groq API or local LLaMA writes comprehensive test cases based on UI structure.' },
+  { icon: '✅', color: '#fb7185', bg: 'rgba(251,113,133,0.12)', border: 'rgba(251,113,133,0.25)',
+    stage: '5. Approve',     desc: 'Review the generated test plan, edit if needed, then approve for execution.' },
+  { icon: '⚡', color: '#63d2ff', bg: 'rgba(99,210,255,0.12)',  border: 'rgba(99,210,255,0.25)',
+    stage: '6. Execute',     desc: 'Selenium runs every test case in Chrome with live status updates and result logging.' },
+];
+function renderPipelineFlow() {
+  const el = document.getElementById('pipeline-flow-steps');
+  if (!el || el.dataset.rendered) return;
+  el.dataset.rendered = '1';
+  el.innerHTML = PIPELINE_STEPS.map((s, i) => `
+    <div style="display:flex;gap:12px;align-items:flex-start;padding:12px;border-radius:10px;
+                border:1px solid ${s.border};background:${s.bg};margin-bottom:6px">
+      <div style="width:32px;height:32px;border-radius:9px;background:${s.bg};border:1px solid ${s.border};
+                  display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:15px">
+        ${s.icon}
+      </div>
+      <div style="flex:1">
+        <div style="font-size:13px;font-weight:700;color:${s.color};margin-bottom:3px">${s.stage}</div>
+        <div style="font-size:11px;color:#93c5fd;line-height:1.6">${s.desc}</div>
+      </div>
+      <div style="width:22px;height:22px;border-radius:50%;background:${s.bg};border:1px solid ${s.border};
+                  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+                  font-size:10px;font-weight:800;color:${s.color};font-family:var(--mono)">${i+1}</div>
+    </div>`).join('');
+}
+
+/* ── Toast ── */
+function toast(msg, type='ok') {
+  const el = document.createElement('div');
+  el.className = `toast toast-${type}`;
+  el.innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px;flex-shrink:0">
+    ${type==='ok'?'<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>':
+      type==='err'?'<path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>':
+      '<path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>'}
+  </svg>${msg}`;
+  document.getElementById('toast-container').appendChild(el);
+  setTimeout(() => el.style.opacity = '0', 3000);
+  setTimeout(() => el.remove(), 3500);
+}
+
+/* ── Cache check ── */
+let cacheTimer = null;
+function checkCache() {
+  clearTimeout(cacheTimer);
+  const url = document.getElementById('run-url').value.trim();
+  if (!url) { document.getElementById('cache-indicator').textContent = ''; return; }
+  cacheTimer = setTimeout(async () => {
+    try {
+      const r = await fetch('/api/cache/check', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({url})});
+      const d = await r.json();
+      const el = document.getElementById('cache-indicator');
+      el.textContent = d.cached ? '⚡ Locators cached — Phase 1 will be skipped' : '○ No cache — full scan will run';
+      el.style.color = d.cached ? 'var(--green)' : 'var(--text-3)';
+    } catch {}
+  }, 600);
+}
+
+/* ── Credentials modal ── */
+async function openCredModal() {
+  const url = document.getElementById('run-url').value.trim();
+  if (!url) { toast('Enter a URL first', 'err'); return; }
+  try {
+    const r = await fetch('/api/url_profile?url=' + encodeURIComponent(url));
+    const d = await r.json();
+    document.getElementById('cred-user').value = (d.profile || {}).username || '';
+    document.getElementById('cred-pass').value = (d.profile || {}).password || '';
+  } catch {}
+  openModal('cred-modal');
+}
+async function saveCredentials() {
+  const url  = document.getElementById('run-url').value.trim();
+  const user = document.getElementById('cred-user').value.trim();
+  const pass = document.getElementById('cred-pass').value;
+  if (!url) { toast('No URL set', 'err'); return; }
+  await fetch('/api/url_profile', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({url, profile:{username:user, password:pass}})});
+  closeModal('cred-modal');
+  toast('Credentials saved for ' + url.replace(/^https?:\/\//, ''));
+}
+
+/* ── Start run ── */
+async function startRun() {
+  const url = document.getElementById('run-url').value.trim();
+  if (!url) { toast('Target URL is required', 'err'); return; }
+  
+  // Validate URL format
+  try {
+    new URL(url);
+  } catch (e) {
+    toast('Invalid URL format — use https://example.com', 'err'); return;
+  }
+  
+  // Validate other required fields
+  const build = document.getElementById('run-build').value.trim();
+  const env = document.getElementById('run-env').value.trim();
+  const browser = document.getElementById('run-browser').value.trim();
+  const aiMode = document.getElementById('run-ai').value.trim();
+  
+  if (!build) { toast('Build Label is required', 'err'); return; }
+  if (!env) { toast('Environment is required', 'err'); return; }
+  if (!browser) { toast('Browser is required', 'err'); return; }
+  if (!aiMode) { toast('AI Mode is required', 'err'); return; }
+  
+  const btn = document.getElementById('start-btn');
+  btn.disabled = true; btn.textContent = 'Launching…';
+  try {
+    const r = await fetch('/api/run/start', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        url, build: document.getElementById('run-build').value || 'Build1',
+        env:     document.getElementById('run-env').value,
+        browser: document.getElementById('run-browser').value,
+        ai_mode: document.getElementById('run-ai').value,
+      })
+    });
+    const d = await r.json();
+    if (d.run_id) {
+      currentRunId = d.run_id;
+      document.getElementById('active-badge').style.display = 'inline';
+      document.getElementById('run-status-pill').style.display = 'flex';
+      
+      // Show active run in left menu
+      document.getElementById('nav-test-run').style.display = 'none';
+      const navRunEl = document.getElementById('nav-active-run');
+      navRunEl.style.display = 'flex';
+      document.getElementById('nav-run-label').textContent = 'Run ' + d.run_id.substring(0, 8);
+      
+      toast('Pipeline started — Run ID: ' + d.run_id, 'info');
+      switchTab('pipeline', document.querySelectorAll('.nav-item')[2]);
+      startPolling();
+    } else {
+      toast(d.error || 'Failed to start', 'err');
+      btn.disabled = false; btn.innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg> Launch Pipeline`;
+    }
+  } catch(e) {
+    toast('Network error: ' + e.message, 'err');
+    btn.disabled = false; btn.innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg> Launch Pipeline`;
+  }
+}
+
+/* ── Polling ── */
+function startPolling() {
+  clearInterval(pollTimer);
+  pollTimer = setInterval(pollStatus, 2000);
+  pollStatus();
+}
+
+async function pollStatus() {
+  if (!currentRunId) return;
+  try {
+    const r = await fetch('/api/run/' + currentRunId + '/status');
+    const d = await r.json();
+    if (d.error) return;
+    updateUI(d);
+    if (['complete','cancelled','error'].includes(d.stage)) {
+      clearInterval(pollTimer);
+      stopSessionKeepAlive();  // Stop keep-alive when execution ends
+      // Stop session timer and freeze it
+      if (sessionTick) { clearInterval(sessionTick); sessionTick = null; }
+      document.getElementById('active-badge').style.display = 'none';
+      document.getElementById('run-status-pill').style.display = 'none';
+      
+      // Hide active run from left menu, show new test run
+      document.getElementById('nav-active-run').style.display = 'none';
+      document.getElementById('nav-test-run').style.display = 'flex';
+      
+      const btn = document.getElementById('start-btn');
+      btn.disabled = false;
+      btn.innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg> Launch Pipeline`;
+      loadDashboardStats();
+    }
+  } catch {}
+}
+
+/* ── Update UI from status ── */
+const STAGE_ORDER = ['starting','scanning','classifying','locators','crawling',
+  'page_selection','deterministic','ai_generating','excel_input','awaiting_approval',
+  'approved','executing','post_login_pause','complete'];
+
+function updateUI(d) {
+  const stage = d.stage;
+  document.getElementById('pipeline-msg').textContent = d.message || '—';
+  document.getElementById('pipeline-run-label').textContent = `Run: ${currentRunId} · Stage: ${stage}`;
+  document.getElementById('topbar-stage-txt').textContent = stage;
+
+  /* Stepper */
+  const stageIdx = STAGE_ORDER.indexOf(stage);
+  document.querySelectorAll('.step-item').forEach(el => {
+    const s = el.dataset.stage;
+    const si = STAGE_ORDER.indexOf(s);
+    el.classList.remove('done','active');
+    if (si < stageIdx) el.classList.add('done');
+    else if (s === stage || (stage.includes(s.replace('_',' ')))) el.classList.add('active');
+  });
+
+  /* Progress bar */
+  const pct = Math.round(stageIdx / (STAGE_ORDER.length - 1) * 100);
+  document.getElementById('progress-fill').style.width = pct + '%';
+
+  /* Execution progress */
+  if (d.exec_progress && d.input_tests.length) {
+    const epct = Math.round(d.exec_progress / d.input_tests.length * 100);
+    document.getElementById('exec-fill').style.width = epct + '%';
+    document.getElementById('exec-progress-label').textContent = d.exec_progress + '/' + d.input_tests.length;
+  }
+
+  /* Locators */
+  if (d.locators && d.locators.length) {
+    document.getElementById('dl-loc-btn').style.display = '';
+    document.getElementById('loc-count-sub').textContent = d.locators.length + ' elements found';
+    const tbody = document.getElementById('loc-body');
+    if (tbody.dataset.count != d.locators.length) {
+      tbody.dataset.count = d.locators.length;
+      tbody.innerHTML = d.locators.slice(0,50).map(l => `
+        <tr>
+          <td class="mono-cell">${esc(l.field||'—')}</td>
+          <td><span class="badge badge-blue">${esc(l.strategy||'—')}</span></td>
+          <td class="mono-cell" style="font-size:10px;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(l.value||'—')}</td>
+          <td><span class="badge badge-gray">${esc(l.category||'—')}</span></td>
+        </tr>`).join('');
+    }
+  }
+
+  /* Console log */
+  if (d.log && d.log.length) {
+    const box = document.getElementById('console-box');
+    box.innerHTML = d.log.map(line => {
+      const cls = line.includes('✓') ? 'log-ok' : line.includes('⚠') ? 'log-warn' : line.includes('✗') ? 'log-err' : line.includes('⏳') ? 'log-info' : '';
+      return `<div class="${cls}">${esc(line)}</div>`;
+    }).join('');
+    box.scrollTop = box.scrollHeight;
+  }
+
+  /* Crawl panel */
+  if (stage === 'page_selection' && d.crawl && d.crawl.length) {
+    showCrawlPanel(d.crawl);
+  } else if (!['page_selection','crawling'].includes(stage)) {
+    document.getElementById('crawl-panel').classList.remove('visible');
+  }
+
+  /* Tests card */
+  const tests = stage === 'awaiting_approval' || stage === 'executing' || stage === 'complete'
+    ? (d.output_tests && d.output_tests.length ? d.output_tests : d.input_tests)
+    : d.input_tests;
+  if (tests && tests.length) {
+    document.getElementById('tests-card').style.display = '';
+    renderTests(tests, d);
+  }
+
+  /* Approve button */
+  document.getElementById('approve-btn').style.display = stage === 'awaiting_approval' ? '' : 'none';
+  document.getElementById('dl-input-btn').style.display = d.has_input_excel ? '' : 'none';
+  document.getElementById('dl-output-btn').style.display = d.has_output_excel ? '' : 'none';
+
+  /* Bug report button */
+  const hasBug = d.has_bug_report;
+  document.getElementById('dl-bug-btn').style.display = hasBug ? '' : 'none';
+  document.getElementById('dash-dl-bug-btn').style.display = hasBug ? '' : 'none';
+
+  /* Pause / cancel buttons */
+  const running = !['complete','cancelled','error','starting'].includes(stage);
+  document.getElementById('pause-btn').style.display = running ? '' : 'none';
+  document.getElementById('cancel-btn').style.display = running ? '' : 'none';
+  if (d.paused) {
+    document.getElementById('pause-btn').innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"/></svg> Resume`;
+  } else {
+    document.getElementById('pause-btn').innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z" clip-rule="evenodd"/></svg> Pause`;
+  }
+
+  /* Exec live */
+  if (stage === 'executing' && d.current_tc) {
+    document.getElementById('exec-live').style.display = '';
+    document.getElementById('exec-tc-id').textContent = d.current_tc.id || '—';
+    document.getElementById('exec-tc-name').textContent = d.current_tc.name || '—';
+  } else {
+    document.getElementById('exec-live').style.display = 'none';
+  }
+
+  /* Auto-populate Navigate to Next Screen from crawl data on every poll */
+  if (d.crawl && d.crawl.length) {
+    updatePipelineSitemapFromCrawl(d.crawl);
+    if (currentRunId) RUNS_CACHE[currentRunId] = { url: document.getElementById('run-url').value.trim() };
+  }
+
+  /* Tests card title */
+  const titleMap = {
+    'awaiting_approval': 'Review Test Cases — Approve to Execute',
+    'executing': 'Live Execution',
+    'complete': 'Execution Results',
+    'error': 'Execution Stopped',
+  };
+  document.getElementById('tests-card-title').textContent = titleMap[stage] || 'Generated Test Cases';
+
+  if (d.summary && d.summary.total) {
+    document.getElementById('tests-card-sub').textContent =
+      `${d.summary.total} tests · ${d.summary.passed} pass · ${d.summary.failed} fail · ${d.summary.rate||'—'}`;
+  }
+}
+
+/* ── Render tests table ── */
+function renderTests(tests, d) {
+  const tbody = document.getElementById('tests-body');
+  const isOutput = d && (d.stage === 'executing' || d.stage === 'complete');
+  const isEditable = d && (d.stage === 'awaiting_approval' || d.stage === 'excel_input');
+  
+  tbody.innerHTML = tests.map((t, i) => {
+    const st = (t.status||'').toUpperCase();
+    const bc = st === 'PASS' || st === 'SUCCESS' ? 'badge-green' : st === 'FAIL' || st === 'FAILED' ? 'badge-red' : st === 'ERROR' ? 'badge-amber' : 'badge-gray';
+    const rc = st === 'PASS' || st === 'SUCCESS' ? 'test-row-pass' : st === 'FAIL' || st === 'FAILED' ? 'test-row-fail' : st === 'ERROR' ? 'test-row-error' : '';
+    const testId = t.id || `test_${i}`;
+    const accId = `acc_${testId}`;
+    
+    return `
+      <tr class="${rc}" data-test-id="${testId}">
+        <td class="mono-cell" style="color:var(--text-3);width:40px">${t.seq||i+1}</td>
+        <td class="mono-cell" style="color:var(--text-3);width:80px">${esc(t.id||'—')}</td>
+        <td style="font-size:12px;flex:1;cursor:pointer" onclick="toggleTestAccordion('${accId}')" title="Click to expand">
+          <span style="color:var(--cyan);margin-right:6px">▶</span>${esc(t.name||'—')}
+        </td>
+        <td><span class="badge badge-blue" style="font-size:9px">${esc((t.category||'—').toUpperCase())}</span></td>
+        <td style="font-size:11px;color:var(--text-2);max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc((t.expected||'—').substring(0,60))}</td>
+        <td><span class="badge ${bc}">${st||'PENDING'}</span></td>
+        <td style="width:70px;text-align:center">
+          ${isEditable ? `<button class="btn btn-sm btn-outline" onclick="editTest('${accId}')" title="Edit test" style="padding:4px 8px;font-size:10px;margin-right:4px">✎ Edit</button>` : ''}
+          ${isEditable ? `<button class="btn btn-sm btn-danger" onclick="deleteTest('${testId}')" title="Delete test" style="padding:4px 8px;font-size:10px">✕ Del</button>` : ''}
+        </td>
+      </tr>
+      <tr class="test-accordion" id="${accId}" data-test-id="${testId}" style="display:none">
+        <td colspan="7" style="padding:0;border:none;background:rgba(255,255,255,0.01)">
+          <div style="padding:16px;border-left:3px solid var(--cyan);background:rgba(56,189,248,0.05)">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:12px">
+              <div>
+                <div style="color:var(--text-3);font-weight:600;margin-bottom:4px">Steps</div>
+                <div style="color:var(--text-2);font-family:var(--mono);white-space:pre-wrap;word-break:break-word" id="test_steps_${testId}">${esc(t.steps||'—')}</div>
+              </div>
+              <div>
+                <div style="color:var(--text-3);font-weight:600;margin-bottom:4px">Expected Result</div>
+                <div style="color:var(--text-2);font-family:var(--mono);white-space:pre-wrap;word-break:break-word" id="test_expected_${testId}">${esc(t.expected||'—')}</div>
+              </div>
+              <div style="grid-column:1/-1">
+                <div style="color:var(--text-3);font-weight:600;margin-bottom:4px">Test Data</div>
+                <div style="color:var(--text-2);font-family:var(--mono);white-space:pre-wrap;word-break:break-word" id="test_data_${testId}">${esc(t.test_data||t.data||'—')}</div>
+              </div>
+              <div style="grid-column:1/-1">
+                <div style="color:var(--text-3);font-weight:600;margin-bottom:4px">Category</div>
+                <div><span class="badge badge-blue">${esc(t.category||'—')}</span></div>
+              </div>
+              ${isEditable ? `
+              <div style="grid-column:1/-1;padding-top:12px;border-top:1px solid var(--border);display:flex;gap:8px">
+                <button class="btn btn-primary btn-sm" onclick="saveTestEdit('${testId}')">
+                  <svg viewBox="0 0 20 20" fill="currentColor" style="width:12px;height:12px;margin-right:4px"><path d="M7.707 10.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V6h5a2 2 0 012 2v7a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2h5v5.586l-1.293-1.293zM9 4a1 1 0 012 0v2H9V4z"/></svg>Save
+                </button>
+                <button class="btn btn-outline btn-sm" onclick="toggleTestAccordion('${accId}')">Close</button>
+              </div>
+              ` : ''}
+            </div>
+          </div>
+        </td>
+      </tr>
+    `;
+  }).join('');
+}
+
+/* ── Test accordion toggle ── */
+function toggleTestAccordion(accId) {
+  const acc = document.getElementById(accId);
+  if (acc) {
+    acc.style.display = acc.style.display === 'none' ? 'table-row' : 'none';
+    const arrow = acc.previousElementSibling?.querySelector('span');
+    if (arrow) {
+      arrow.textContent = acc.style.display === 'none' ? '▶' : '▼';
+    }
+  }
+}
+
+/* ── Edit test ── */
+function editTest(accId) {
+  toggleTestAccordion(accId);
+}
+
+/* ── Delete test ── */
+async function deleteTest(testId) {
+  if (!currentRunId) { toast('No active run', 'err'); return; }
+  if (!confirm('Delete this test case? This cannot be undone.')) return;
+  
+  try {
+    const r = await fetch(`/api/run/${currentRunId}/delete_test`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({test_id: testId})
+    });
+    const d = await r.json();
+    if (d.ok) {
+      toast('Test case deleted', 'ok');
+      pollStatus();
+    } else {
+      toast(d.error || 'Delete failed', 'err');
+    }
+  } catch(e) {
+    toast('Network error: ' + e.message, 'err');
+  }
+}
+
+/* ── Save test edit ── */
+async function saveTestEdit(testId) {
+  if (!currentRunId) { toast('No active run', 'err'); return; }
+  
+  const newSteps = prompt('Enter test steps:', document.getElementById(`test_steps_${testId}`)?.textContent || '');
+  if (newSteps === null) return;
+  
+  try {
+    const r = await fetch(`/api/run/${currentRunId}/edit_test`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({test_id: testId, field: 'steps', value: newSteps})
+    });
+    const d = await r.json();
+    if (d.ok) {
+      toast('Test updated', 'ok');
+      pollStatus();
+    } else {
+      toast(d.error || 'Update failed', 'err');
+    }
+  } catch(e) {
+    toast('Network error: ' + e.message, 'err');
+  }
+}
+
+/* ── Crawl panel ── */
+function showCrawlPanel(pages) {
+  const panel = document.getElementById('crawl-panel');
+  panel.classList.add('visible');
+  document.getElementById('cp-dl-csv').href  = '/api/run/' + currentRunId + '/download/crawl_csv';
+  document.getElementById('cp-dl-xl').href   = '/api/run/' + currentRunId + '/download/crawl_excel';
+  document.getElementById('cp-full-view').href = '/crawl_select/' + currentRunId;
+  const tbody = document.getElementById('crawl-tbody');
+  if (tbody.dataset.count == pages.length) return;  // already rendered
+  tbody.dataset.count = pages.length;
+  const COLORS = {LOGIN_SCREEN:'#ef4444',DASHBOARD:'#10b981',FORM_SCREEN:'#3b82f6',LIST_SCREEN:'#8b5cf6',UNKNOWN:'#64748b'};
+  tbody.innerHTML = pages.map(p => {
+    const c = COLORS[p.screen] || '#64748b';
+    return `<tr class="crawl-row">
+      <td style="text-align:center">
+        <input type="checkbox" class="cp-cb" value="${esc(p.url)}" data-name="${esc(p.page)}" checked
+               onchange="cpUpdateCount()" style="cursor:pointer">
+      </td>
+      <td class="mono-cell" style="color:var(--text-3)">${p.index||''}</td>
+      <td style="font-size:12px;font-weight:600">${esc(p.page||'Unknown')}</td>
+      <td><a href="${esc(p.url)}" target="_blank" style="color:var(--cyan);font-size:11px;font-family:var(--mono);text-decoration:none">${esc(p.url)}</a></td>
+      <td style="text-align:center">
+        <span style="background:${c}22;color:${c};border:1px solid ${c}44;padding:2px 7px;border-radius:6px;font-size:10px;font-weight:700;font-family:var(--mono)">${p.screen||'UNKNOWN'}</span>
+      </td>
+    </tr>`;
+  }).join('');
+  cpUpdateCount();
+}
+function cpUpdateCount() {
+  const sel = document.querySelectorAll('.cp-cb:checked').length;
+  const tot = document.querySelectorAll('.cp-cb').length;
+  document.getElementById('cp-sel-label').textContent = sel + ' / ' + tot + ' selected';
+  document.getElementById('cp-all-cb').checked = (sel === tot);
+}
+function cpToggleAll(state) {
+  document.querySelectorAll('.cp-cb').forEach(cb => {
+    if (cb.closest('tr').style.display !== 'none') cb.checked = state;
+  });
+  cpUpdateCount();
+}
+function cpFilter() {
+  const q = document.getElementById('cp-search').value.toLowerCase();
+  document.querySelectorAll('.crawl-row').forEach(tr => {
+    tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+  cpUpdateCount();
+}
+async function submitPageSelection() {
+  const cbs = document.querySelectorAll('.cp-cb:checked');
+  if (!cbs.length) { toast('Select at least one page', 'err'); return; }
+  const pages = [], names = [];
+  cbs.forEach(cb => { pages.push(cb.value); names.push(cb.dataset.name||cb.value); });
+  try {
+    const r = await fetch('/api/run/' + currentRunId + '/select_pages', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({pages, names})
+    });
+    const d = await r.json();
+    if (d.ok) {
+      toast(pages.length + ' page(s) queued for automation', 'ok');
+      document.getElementById('crawl-panel').classList.remove('visible');
+    } else {
+      toast(d.error || 'Selection failed', 'err');
+    }
+  } catch(e) { toast('Network error', 'err'); }
+}
+
+/* ── Approve ── */
+async function approveRun() {
+  if (!currentRunId) return;
+  try {
+    const r = await fetch('/api/run/' + currentRunId + '/approve', {method:'POST'});
+    const d = await r.json();
+    if (d.ok) {
+      toast('Approved — Selenium executing now!', 'ok');
+      startSessionTimer();   // ← timer starts exactly here
+    }
+    else { toast(d.error || 'Cannot approve', 'err'); }
+  } catch(e) { toast('Network error', 'err'); }
+}
+
+/* ── Pause / cancel ── */
+async function togglePause() {
+  if (!currentRunId) return;
+  const r = await fetch('/api/run/' + currentRunId + '/pause', {method:'POST'});
+  const d = await r.json();
+  toast(d.paused ? 'Pipeline paused' : 'Pipeline resumed', 'info');
+}
+async function cancelRun() {
+  if (!currentRunId || !confirm('Cancel this run?')) return;
+  await fetch('/api/run/' + currentRunId + '/cancel', {method:'POST'});
+  toast('Run cancelled', 'info');
+  clearInterval(pollTimer);
+}
+
+/* ── Downloads ── */
+function downloadFile(type) {
+  if (!currentRunId) return;
+  window.open('/api/run/' + currentRunId + '/download/' + type, '_blank');
+}
+function downloadLocators() {
+  if (!currentRunId) return;
+  window.open('/api/run/' + currentRunId + '/download/locators', '_blank');
+}
+function downloadBugReport() {
+  if (!currentRunId) return;
+  const url = '/api/run/' + currentRunId + '/download/bug_report_excel';
+  window.open(url, '_blank');
+  toast('Downloading bug report…', 'info');
+}
+function downloadBugFromDash() {
+  if (!currentRunId) { toast('No active run', 'err'); return; }
+  downloadBugReport();
+}
+
+/* ── Cache clear ── */
+async function clearCache() {
+  if (!confirm('Clear all caches? This forces a fresh scan on next run.')) return;
+  const r = await fetch('/api/clear_cache', {method:'POST'});
+  const d = await r.json();
+  if (d.ok) toast('Cache cleared: ' + (d.cleared||[]).join(', '));
+  else toast(d.error || 'Failed', 'err');
+}
+
+/* ── Dashboard stats ── */
+async function loadDashboardStats() {
+  renderSysChecks();
+  try {
+    const r = await fetch('/api/history');
+    const rows = await r.json();
+    
+    // Separate today's runs from older runs
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const todaysRuns = [];
+    const olderRuns = [];
+    
+    rows.forEach(run => {
+      const runDate = new Date(run.created_at);
+      const runDateOnly = new Date(runDate.getFullYear(), runDate.getMonth(), runDate.getDate());
+      if (runDateOnly.getTime() === today.getTime()) {
+        todaysRuns.push(run);
+      } else {
+        olderRuns.push(run);
+      }
+    });
+    
+    renderDashHistory(todaysRuns, olderRuns);
+    computeKPI(rows);
+  } catch {}
+}
+
+function computeKPI(rows) {
+  // KPI stat cards removed — just update the recent runs sub-label
+  const runSub = document.getElementById('dash-run-sub');
+  if (runSub) runSub.textContent = rows.length + ' execution' + (rows.length !== 1 ? 's' : '') + ' on record';
+}
+
+function renderDashHistory(todaysRuns, olderRuns) {
+  const el = document.getElementById('dash-history-body');
+  if (!todaysRuns.length) {
+    el.innerHTML = '<div style="text-align:center;color:var(--text-3);padding:28px;font-family:var(--mono);font-size:11px">No Test runs for today — start your first pipeline!</div>';
+    return;
+  }
+  
+  let html = '';
+  html += todaysRuns.slice(0, 5).map(r => runStatCard(r, true)).join('');
+  
+  el.innerHTML = html;
+  // Animate progress bars in after render
+  requestAnimationFrame(() => {
+    el.querySelectorAll('.run-bar-fill').forEach(bar => {
+      const target = bar.dataset.pct || '0';
+      bar.style.width = target + '%';
+    });
+  });
+}
+
+function runStatCard(r, showDelete) {
+  const total  = r.total_tests || 0;
+  const passed = r.passed  || 0;
+  const failed = r.failed  || 0;
+  const rateRaw= r.pass_rate || (total ? ((passed/total)*100).toFixed(1)+'%' : '—');
+  const pct    = parseFloat(rateRaw) || 0;
+  const dt     = r.created_at ? r.created_at.substring(0,16).replace('T',' ') : '—';
+  const urlShort = (r.url||'—').replace(/^https?:\/\//,'').replace(/\/$/,'');
+
+  const barColor = 'var(--text-3)';
+  const rateColor= 'var(--text-3)';
+  const statusLabel = '';
+  const statusBadge = '';
+
+  return `
+  <div style="background:var(--navy-3);border:1px solid var(--border);border-radius:10px;padding:12px 14px;position:relative;overflow:hidden;transition:border-color 0.15s"
+       onmouseenter="this.style.borderColor='var(--border-2)'" onmouseleave="this.style.borderColor='var(--border)'">
+
+    <!-- Top accent line coloured by health -->
+    <div style="position:absolute;top:0;left:0;right:0;height:2px;background:${barColor};opacity:0.7;border-radius:2px 2px 0 0"></div>
+
+    <!-- Row 1: URL + build + status badge + delete -->
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:10px">
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;font-weight:700;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--mono)" title="${esc(r.url||'')}">
+          ${esc(urlShort)}
+        </div>
+        <div style="font-size:10px;color:var(--text-3);font-family:var(--mono);margin-top:2px">
+          ${esc(r.build||'—')} &nbsp;·&nbsp; ${dt}
+        </div>
+      </div>
+      <span class="badge ${statusBadge}" style="flex-shrink:0"></span>
+      ${showDelete ? `<button class="btn btn-outline btn-xs" style="flex-shrink:0;padding:3px 8px" onclick="deleteRun('${esc(r.id||'')}')">✕</button>` : ''}
+    </div>
+
+    <!-- Row 2: 4 mini-stats -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px">
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:7px 8px;text-align:center">
+        <div style="font-size:9px;color:var(--text-3);font-family:var(--mono);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:3px">Total</div>
+        <div style="font-size:18px;font-weight:800;color:#ffffff;letter-spacing:-0.5px;line-height:1">${total||'—'}</div>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:7px 8px;text-align:center">
+        <div style="font-size:9px;color:var(--text-3);font-family:var(--mono);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:3px">Passed</div>
+        <div style="font-size:18px;font-weight:800;color:#ffffff;letter-spacing:-0.5px;line-height:1">${passed||'—'}</div>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:7px 8px;text-align:center">
+        <div style="font-size:9px;color:var(--text-3);font-family:var(--mono);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:3px">Failed</div>
+        <div style="font-size:18px;font-weight:800;color:#ffffff;letter-spacing:-0.5px;line-height:1">${failed||'—'}</div>
+      </div>
+
+      <div style="background:rgba(255,255,255,0.03);border:1px solid var(--border);border-radius:7px;padding:7px 8px;text-align:center">
+        <div style="font-size:9px;color:var(--text-3);font-family:var(--mono);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:3px">Rate</div>
+        <div style="font-size:16px;font-weight:800;letter-spacing:-0.5px;line-height:1;color:${rateColor}">${esc(rateRaw)}</div>
+      </div>
+
+    </div>
+
+    <!-- Row 3: pass rate progress bar -->
+    <div>
+      <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+        <span style="font-size:10px;color:var(--text-3);font-family:var(--mono)">Pass Rate</span>
+        <span style="font-size:10px;font-family:var(--mono);font-weight:700;color:${rateColor}">${esc(rateRaw)}</span>
+      </div>
+      <div style="height:5px;background:rgba(255,255,255,0.06);border-radius:3px;overflow:hidden">
+        <div class="run-bar-fill" data-pct="${pct.toFixed(1)}"
+             style="height:100%;width:0%;border-radius:3px;transition:width 0.8s cubic-bezier(0.4,0,0.2,1);background:${barColor}"></div>
+      </div>
+    </div>
+
+  </div>`;
+}
+
+async function loadHistoryModal() {
+  try {
+    const r = await fetch('/api/history');
+    const rows = await r.json();
+    const container = document.getElementById('hist-modal-body');
+    if (!rows.length) {
+      container.innerHTML = '<div style="text-align:center;color:var(--text-3);padding:32px;font-family:var(--mono);font-size:11px">No run history found</div>';
+      return;
+    }
+    
+    // Separate today's runs from older runs
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const todaysRuns = [];
+    const olderRuns = [];
+    
+    rows.forEach(run => {
+      const runDate = new Date(run.created_at);
+      const runDateOnly = new Date(runDate.getFullYear(), runDate.getMonth(), runDate.getDate());
+      if (runDateOnly.getTime() === today.getTime()) {
+        todaysRuns.push(run);
+      } else {
+        olderRuns.push(run);
+      }
+    });
+    
+    let html = '';
+    
+    // Today's runs section
+    if (todaysRuns.length > 0) {
+      html += '<div style="font-size:11px;font-weight:700;color:var(--text-3);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;font-family:var(--mono)">Today</div>';
+      html += todaysRuns.map(r => runStatCard(r, true)).join('');
+    }
+    
+    // Older runs section
+    if (olderRuns.length > 0) {
+      html += '<div style="font-size:11px;font-weight:700;color:var(--text-3);text-transform:uppercase;letter-spacing:1.5px;margin:16px 0 8px;padding-top:12px;border-top:1px solid var(--border);font-family:var(--mono)">Earlier</div>';
+      html += olderRuns.map(r => runStatCard(r, true)).join('');
+    }
+    
+    container.innerHTML = html;
+    requestAnimationFrame(() => {
+      container.querySelectorAll('.run-bar-fill').forEach(bar => {
+        bar.style.width = (bar.dataset.pct || '0') + '%';
+      });
+    });
+  } catch {}
+}
+
+async function deleteRun(runId) {
+  if (!runId || !confirm('Delete this run?')) return;
+  const r = await fetch('/api/run/' + runId + '/delete', {method:'DELETE'});
+  const d = await r.json();
+  if (d.ok) { toast('Run deleted', 'ok'); loadDashboardStats(); loadHistoryModal(); }
+  else toast(d.error || 'Delete failed', 'err');
+}
+
+/* ── System status checks (removed, no-op) ── */
+function renderSysChecks() {}
+
+/* ── Escape helper ── */
+function esc(s) {
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+/* ══════════════════════════════════════════════
+   SITEMAP / MULTI-PAGE SELECTION
+══════════════════════════════════════════════ */
+
+/* State */
+let sitemapUrls      = [];   // all extracted URLs [{url, path, type, title}]
+let selectedPageUrls = [];   // confirmed selection
+
+/* Guess page type from URL path */
+function guessPageType(url) {
+  const p = url.toLowerCase();
+  if (/\/(login|signin|signup|register|auth|password|forgot)/.test(p)) return 'FORM';
+  if (/\/(list|search|find|browse|catalog|category|products|users|orders|reports|history)/.test(p)) return 'LIST';
+  if (/\/(form|create|add|new|edit|update|submit|apply|checkout|contact|support)/.test(p)) return 'FORM';
+  return 'PAGE';
+}
+
+/* Normalise a URL string – extract path for display */
+function urlPath(u) {
+  try { return new URL(u).pathname || '/'; } catch { return u; }
+}
+
+/* ---------- Fetch sitemap ---------- */
+async function fetchSitemap() {
+  const rawUrl = document.getElementById('run-url').value.trim();
+  if (!rawUrl) { toast('Enter a Target URL first', 'err'); return; }
+
+  let origin;
+  try { origin = new URL(rawUrl).origin; }
+  catch { toast('Invalid URL format', 'err'); return; }
+
+  // Show zone
+  document.getElementById('sitemap-fetch-zone').style.display = '';
+  setSitemapStatus('loading', 'Fetching sitemap…', 'Trying ' + origin + '/sitemap.xml …');
+  document.getElementById('sitemap-select-btn').style.display = 'none';
+  document.getElementById('sitemap-retry-btn').style.display  = 'none';
+  document.getElementById('sitemap-fetch-btn').disabled = true;
+
+  try {
+    // Primary: /sitemap.xml  Secondary: /sitemap_index.xml  Tertiary: robots.txt derived
+    const candidates = [
+      origin + '/sitemap.xml',
+      origin + '/sitemap_index.xml',
+      origin + '/sitemapindex.xml',
+    ];
+
+    let allUrls = [];
+    let fetchedFrom = '';
+
+    for (const sitemapUrl of candidates) {
+      try {
+        // Use a CORS proxy endpoint if available, otherwise try directly
+        const res = await fetchSitemapXml(sitemapUrl);
+        if (res && res.length) {
+          allUrls = res;
+          fetchedFrom = sitemapUrl;
+          break;
+        }
+      } catch(e) { /* try next */ }
+    }
+
+    // If nothing from sitemap, fall back to crawling root links
+    if (!allUrls.length) {
+      setSitemapStatus('warn', 'Sitemap not found — using root page links', 'Will extract navigation links from ' + origin);
+      allUrls = await extractRootLinks(origin);
+      fetchedFrom = origin + ' (root links)';
+    }
+
+    if (!allUrls.length) {
+      setSitemapStatus('err', 'No URLs found', 'Could not reach sitemap or root page. Check the URL and try again.');
+      document.getElementById('sitemap-retry-btn').style.display = '';
+      document.getElementById('sitemap-fetch-btn').disabled = false;
+      return;
+    }
+
+    // De-dupe and build model
+    const seen = new Set();
+    sitemapUrls = allUrls
+      .filter(u => { if (seen.has(u)) return false; seen.add(u); return true; })
+      .map(u => ({ url: u, path: urlPath(u), type: guessPageType(u), title: '' }));
+
+    // Pre-select all by default
+    selectedPageUrls = sitemapUrls.map(s => s.url);
+
+    setSitemapStatus('ok',
+      sitemapUrls.length + ' URLs discovered',
+      'Source: ' + fetchedFrom + ' · ' + sitemapUrls.length + ' unique pages ready to select'
+    );
+    document.getElementById('sitemap-select-btn').style.display = '';
+    document.getElementById('sitemap-retry-btn').style.display  = '';
+
+    // Auto-open selector
+    openSitemapModal();
+
+  } catch(err) {
+    setSitemapStatus('err', 'Fetch error', err.message || 'Unknown error');
+    document.getElementById('sitemap-retry-btn').style.display = '';
+  } finally {
+    document.getElementById('sitemap-fetch-btn').disabled = false;
+  }
+}
+
+/* Fetch and parse sitemap XML */
+async function fetchSitemapXml(sitemapUrl) {
+  // Try via server proxy first (avoids CORS), then directly
+  let xmlText = null;
+
+  // 1. Try server-side proxy endpoint
+  try {
+    const r = await fetch('/api/fetch_sitemap?url=' + encodeURIComponent(sitemapUrl), { signal: AbortSignal.timeout(8000) });
+    if (r.ok) { const d = await r.json(); xmlText = d.xml || null; }
+  } catch {}
+
+  // 2. Direct fetch (works if same-origin or CORS-permissive)
+  if (!xmlText) {
+    const r = await fetch(sitemapUrl, { signal: AbortSignal.timeout(8000) });
+    if (!r.ok) return [];
+    xmlText = await r.text();
+  }
+
+  if (!xmlText) return [];
+
+  const parser = new DOMParser();
+  const doc = parser.parseFromString(xmlText, 'application/xml');
+
+  // Sitemap index: recurse into child sitemaps
+  const sitemapEls = doc.querySelectorAll('sitemap > loc');
+  if (sitemapEls.length) {
+    const nested = [];
+    for (const el of Array.from(sitemapEls).slice(0, 8)) {
+      try {
+        const sub = await fetchSitemapXml(el.textContent.trim());
+        nested.push(...sub);
+      } catch {}
+    }
+    return nested;
+  }
+
+  // Regular sitemap: collect <loc> entries
+  return Array.from(doc.querySelectorAll('url > loc')).map(el => el.textContent.trim()).filter(Boolean);
+}
+
+/* Fallback: extract links from the root page */
+async function extractRootLinks(origin) {
+  try {
+    const r = await fetch('/api/fetch_links?url=' + encodeURIComponent(origin), { signal: AbortSignal.timeout(8000) });
+    if (r.ok) { const d = await r.json(); return d.links || []; }
+  } catch {}
+  // Last resort: return just the root
+  return [origin + '/'];
+}
+
+/* Update status bar appearance */
+function setSitemapStatus(state, title, sub) {
+  const bar  = document.getElementById('sitemap-status-bar');
+  const icon = bar.querySelector('.ssb-icon');
+  document.getElementById('sitemap-status-text').textContent = title;
+  document.getElementById('sitemap-status-sub').textContent  = sub;
+
+  const configs = {
+    loading: { bg: 'rgba(6,182,212,0.1)',   color: 'var(--cyan)',  svg: '<path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1z" clip-rule="evenodd"/>' },
+    ok:      { bg: 'rgba(16,185,129,0.1)',  color: 'var(--green)', svg: '<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>' },
+    warn:    { bg: 'rgba(245,158,11,0.1)',  color: 'var(--amber)', svg: '<path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>' },
+    err:     { bg: 'rgba(239,68,68,0.1)',   color: 'var(--red)',   svg: '<path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>' },
+  };
+  const cfg = configs[state] || configs.ok;
+  icon.style.background = cfg.bg;
+  icon.innerHTML = `<svg viewBox="0 0 20 20" fill="currentColor" style="color:${cfg.color}"><${cfg.svg}</svg>`;
+}
+
+/* ---------- Selector Modal ---------- */
+function openSitemapModal() {
+  renderSitemapList(sitemapUrls);
+  smUpdateCount();
+  openModal('sitemap-modal');
+}
+
+function renderSitemapList(items) {
+  const list = document.getElementById('sm-url-list');
+  if (!items.length) {
+    list.innerHTML = '<div style="text-align:center;color:var(--text-3);padding:40px;font-family:var(--mono);font-size:11px">No URLs found.</div>';
+    return;
+  }
+  list.innerHTML = items.map((item, i) => {
+    const checked = selectedPageUrls.includes(item.url) ? 'checked' : '';
+    const typeClass = 'sm-type-' + item.type.toLowerCase();
+    return `<label class="sm-url-item ${checked ? 'selected' : ''}" data-url="${esc(item.url)}" data-type="${item.type}">
+      <input type="checkbox" class="sm-cb" value="${esc(item.url)}" ${checked}
+             onchange="smCheckChange(this)">
+      <div style="flex:1;min-width:0">
+        <div class="sm-url-path">${esc(item.path)}</div>
+        <div class="sm-url-full">${esc(item.url)}</div>
+      </div>
+      <span class="sm-url-type ${typeClass}">${item.type}</span>
+    </label>`;
+  }).join('');
+}
+
+function smCheckChange(cb) {
+  const label = cb.closest('.sm-url-item');
+  if (cb.checked) {
+    label.classList.add('selected');
+    if (!selectedPageUrls.includes(cb.value)) selectedPageUrls.push(cb.value);
+  } else {
+    label.classList.remove('selected');
+    selectedPageUrls = selectedPageUrls.filter(u => u !== cb.value);
+  }
+  smUpdateCount();
+}
+
+function smToggleAll(state) {
+  document.querySelectorAll('.sm-url-list .sm-cb').forEach(cb => {
+    const label = cb.closest('.sm-url-item');
+    if (label.style.display === 'none') return; // respect filter
+    cb.checked = state;
+    if (state) {
+      label.classList.add('selected');
+      if (!selectedPageUrls.includes(cb.value)) selectedPageUrls.push(cb.value);
+    } else {
+      label.classList.remove('selected');
+      selectedPageUrls = selectedPageUrls.filter(u => u !== cb.value);
+    }
+  });
+  smUpdateCount();
+}
+
+function smFilter() {
+  const q    = (document.getElementById('sm-search').value || '').toLowerCase();
+  const type = (document.getElementById('sm-type-filter').value || '').toUpperCase();
+  document.querySelectorAll('.sm-url-list .sm-url-item').forEach(label => {
+    const matchQ    = !q    || label.textContent.toLowerCase().includes(q);
+    const matchType = !type || label.dataset.type === type;
+    label.style.display = (matchQ && matchType) ? '' : 'none';
+  });
+  smUpdateCount();
+}
+
+function smUpdateCount() {
+  const total   = document.querySelectorAll('.sm-cb').length;
+  const checked = document.querySelectorAll('.sm-cb:checked').length;
+  document.getElementById('sm-sel-count').textContent    = checked + ' / ' + total + ' selected';
+  document.getElementById('sm-footer-summary').textContent =
+    checked ? checked + ' page' + (checked !== 1 ? 's' : '') + ' will be included in this test run'
+            : 'No pages selected — select at least one page';
+}
+
+function confirmSitemapSelection() {
+  const checked = document.querySelectorAll('.sm-cb:checked');
+  if (!checked.length) { toast('Select at least one page to proceed', 'err'); return; }
+  selectedPageUrls = Array.from(checked).map(cb => cb.value);
+  closeModal('sitemap-modal');
+
+  // Show confirmation badge on run tab
+  const badge = document.getElementById('multipage-badge');
+  badge.style.display = 'flex';
+  document.getElementById('multipage-badge-text').textContent =
+    selectedPageUrls.length + ' page' + (selectedPageUrls.length !== 1 ? 's' : '') + ' selected for testing';
+
+  toast(selectedPageUrls.length + ' pages confirmed for this run', 'ok');
+}
+
+function resetSitemapState() {
+  sitemapUrls = [];
+  selectedPageUrls = [];
+  document.getElementById('sitemap-fetch-zone').style.display = 'none';
+  document.getElementById('multipage-badge').style.display = 'none';
+}
+
+/* Inject selected pages into the startRun payload */
+const _origStartRun = startRun;
+// Monkey-patch is not needed — we override the payload inline in the existing startRun.
+// Instead, patch the fetch body construction inside startRun by wrapping it:
+(function patchStartRun() {
+  const origFetch = window.fetch.bind(window);
+  // We selectively intercept the /api/run/start call to inject selected_pages
+  window.fetch = function(url, opts) {
+    if (typeof url === 'string' && url.includes('/api/run/start') && opts && opts.body) {
+      try {
+        const body = JSON.parse(opts.body);
+        if (selectedPageUrls.length) {
+          body.selected_pages = selectedPageUrls;
+          body.multipage = true;
+        }
+        opts = { ...opts, body: JSON.stringify(body) };
+      } catch {}
+    }
+    return origFetch(url, opts);
+  };
+})();
+
+/* ── end sitemap section ── */
+(function init() {
+  const tab = new URLSearchParams(location.search).get('tab') || 'dashboard';
+  const navMap = {dashboard:0, run:1, pipeline:2};
+  const navItems = document.querySelectorAll('.nav-item');
+  switchTab(tab, navItems[navMap[tab]||0]);
+  renderSysChecks();
+  loadDashboardStats();
+
+  // History table from server-rendered data
+  // Note: {{ history | tojson }} is a Jinja2 template expression injected server-side.
+  // If running outside Flask/Jinja, replace with: const serverHistory = [];
+  try {
+    const serverHistory = typeof __serverHistory !== 'undefined' ? __serverHistory : [];
+    if (serverHistory && serverHistory.length) {
+      const now2 = new Date();
+      const today2 = new Date(now2.getFullYear(), now2.getMonth(), now2.getDate());
+      const tRuns = [], oRuns = [];
+      serverHistory.forEach(run => {
+        const rd = new Date(run.created_at);
+        const rdo = new Date(rd.getFullYear(), rd.getMonth(), rd.getDate());
+        (rdo.getTime() === today2.getTime() ? tRuns : oRuns).push(run);
+      });
+      renderDashHistory(tRuns, oRuns);
+    }
+  } catch(e) { /* server history not available */ }
+})();
+
+/* ── Quick Actions accordion ── */
+function toggleQAAccordion() {
+  const body    = document.getElementById('qa-accordion-body');
+  const chevron = document.getElementById('qa-chevron');
+  const open    = body.style.maxHeight !== '0px' && body.style.opacity !== '0';
+  if (open) {
+    body.style.maxHeight = '0px';
+    body.style.opacity   = '0';
+    chevron.style.transform = 'rotate(-90deg)';
+  } else {
+    body.style.maxHeight = '400px';
+    body.style.opacity   = '1';
+    chevron.style.transform = 'rotate(0deg)';
+  }
+}
+
+/* ── Pipeline Monitor: Navigate to Next Screen ─────────────────────────────
+   Always visible. Auto-populates from run["crawl"] data via the status poll.
+   Also callable manually via Refresh button.
+──────────────────────────────────────────────────────────────────────────── */
+let _psmUrls        = [];
+let _psmSel         = null;
+let _psmRenderedLen = 0;   // track last render to avoid re-drawing on every poll
+
+/* Called from updateUI every poll — renders crawl pages when available */
+function updatePipelineSitemapFromCrawl(crawlPages) {
+  if (!crawlPages || !crawlPages.length) return;
+  // Only re-render when the list changes
+  if (crawlPages.length === _psmRenderedLen) return;
+  _psmRenderedLen = crawlPages.length;
+
+  const pages = crawlPages.map(p => ({
+    url:   p.url || '',
+    title: p.page || '',
+    path:  (() => { try { return new URL(p.url).pathname || '/'; } catch { return p.url; } })(),
+    type:  p.screen === 'FORM_SCREEN' ? 'FORM' : p.screen === 'LIST_SCREEN' ? 'LIST' : 'PAGE',
+    screen: p.screen || '',
+  }));
+
+  _psmUrls = pages;
+  renderPsmList(pages);
+
+  const sub = document.getElementById('psz-subtitle');
+  if (sub) sub.textContent = pages.length + ' page' + (pages.length !== 1 ? 's' : '') +
+    ' discovered — select one to automate next';
+}
+
+function renderPsmList(pages) {
+  const listEl = document.getElementById('pipeline-sitemap-list');
+  const empty  = document.getElementById('psz-empty');
+  if (!pages.length) {
+    if (empty) empty.style.display = 'block';
+    return;
+  }
+  if (empty) empty.style.display = 'none';
+
+  const SCREEN_COLORS = {
+    LOGIN_SCREEN:'#ef4444', DASHBOARD:'#10b981',
+    FORM_SCREEN:'#f59e0b', LIST_SCREEN:'#8b5cf6', UNKNOWN:'#64748b'
+  };
+  const TYPE_COLORS = { FORM:'#fbbf24', LIST:'#34d399', PAGE:'#60a5fa' };
+
+  listEl.innerHTML = pages.map((item) => {
+    const sc  = SCREEN_COLORS[item.screen] || '#64748b';
+    const tc  = TYPE_COLORS[item.type] || '#94a3b8';
+    const selected = (_psmSel === item.url);
+    return `<div class="psm-row" data-url="${esc(item.url)}" onclick="psmSelectRow(this, '${esc(item.url)}')"
+               style="display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;
+                      border:1px solid ${selected ? 'rgba(6,182,212,0.4)' : 'transparent'};
+                      background:${selected ? 'rgba(6,182,212,0.08)' : 'transparent'};
+                      cursor:pointer;transition:all 0.12s"
+               onmouseenter="if(this.dataset.url!==_psmSel)this.style.background='rgba(255,255,255,0.04)'"
+               onmouseleave="if(this.dataset.url!==_psmSel)this.style.background=''">
+        <div style="width:8px;height:8px;border-radius:50%;background:${sc};flex-shrink:0"></div>
+        <div style="flex:1;min-width:0">
+          <div style="font-size:12px;font-weight:600;color:#e0f2fe;overflow:hidden;
+                      text-overflow:ellipsis;white-space:nowrap"
+               title="${esc(item.url)}">${esc(item.title || item.path)}</div>
+          <div style="font-size:10px;color:#64748b;font-family:var(--mono);overflow:hidden;
+                      text-overflow:ellipsis;white-space:nowrap">${esc(item.url)}</div>
+        </div>
+        <span style="font-size:9px;font-weight:700;font-family:var(--mono);padding:2px 7px;
+                     border-radius:5px;background:${tc}22;color:${tc};border:1px solid ${tc}44;
+                     flex-shrink:0">${item.type}</span>
+        ${selected ? '<svg viewBox="0 0 20 20" fill="currentColor" style="width:14px;height:14px;color:var(--cyan);flex-shrink:0"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>' : ''}
+      </div>`;
+  }).join('');
+}
+
+function psmSelectRow(el, url) {
+  _psmSel = url;
+  // Re-render to update selection highlight
+  renderPsmList(_psmUrls);
+  // Show footer
+  const footer = document.getElementById('pipeline-sitemap-footer');
+  if (footer) { footer.style.display = 'flex'; }
+  const sel = document.getElementById('pipeline-sitemap-sel-count');
+  if (sel) {
+    try { sel.textContent = new URL(url).pathname; } catch { sel.textContent = url; }
+  }
+}
+
+/* Manual refresh — re-fetches from backend crawl_urls endpoint */
+async function fetchPipelineSitemap() {
+  const btn = document.getElementById('pipeline-sitemap-fetch-btn');
+  btn.disabled = true; btn.textContent = 'Fetching…';
+
+  if (!currentRunId) {
+    toast('No active run', 'err');
+    btn.disabled = false; btn.textContent = 'Fetch Pages';
+    return;
+  }
+
+  const statusEl = document.getElementById('pipeline-sitemap-status');
+  statusEl.style.display = 'block';
+  statusEl.textContent = 'Using crawler to extract pages (browser is still logged in)…';
+
+  try {
+    // Use the backend crawl endpoint — reuses the existing logged-in Selenium driver
+    // This is far more reliable than browser-side sitemap XML fetch (no CORS issues,
+    // already authenticated, same session as the execution)
+    const r = await fetch('/api/run/' + currentRunId + '/crawl_urls');
+    const d = await r.json();
+
+    if (d.error && !d.pages.length) {
+      statusEl.textContent = '⚠ ' + d.error;
+      btn.disabled = false; btn.textContent = '↻ Retry';
+      return;
+    }
+
+    const pages = d.pages || [];
+    if (!pages.length) {
+      statusEl.textContent = 'No pages found — the crawler may still be running. Try again in a moment.';
+      btn.disabled = false; btn.textContent = '↻ Retry';
+      return;
+    }
+
+    _psmUrls = pages.map(p => ({
+      url:  p.url || '',
+      path: (() => { try { return new URL(p.url).pathname || '/'; } catch { return p.url; } })(),
+      type: p.screen === 'FORM_SCREEN' ? 'FORM' : p.screen === 'LIST_SCREEN' ? 'LIST' : 'PAGE',
+      title: p.page || '',
+    }));
+
+    const src = d.source === 'live' ? 'live crawl' : d.source === 'cached' ? 'cached crawl' : 'crawler';
+    statusEl.textContent = _psmUrls.length + ' pages found (' + src + ') — select a screen:';
+
+    // Render list
+    const listEl = document.getElementById('pipeline-sitemap-list');
+    listEl.style.display = 'flex';
+    listEl.innerHTML = _psmUrls.map((item) => {
+      const typeColors = {FORM:'#fbbf24', LIST:'#34d399', PAGE:'#60a5fa', OTHER:'#94a3b8'};
+      const tc = typeColors[item.type] || '#94a3b8';
+      return `<label style="display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;
+                             border:1px solid transparent;cursor:pointer;transition:all 0.1s"
+                     onmouseenter="this.style.background='rgba(255,255,255,0.04)';this.style.borderColor='rgba(96,165,250,0.2)'"
+                     onmouseleave="if(!this.querySelector('input').checked){this.style.background='';this.style.borderColor='transparent';}">
+        <input type="radio" name="psm-url" value="${esc(item.url)}"
+               onchange="psmSelect(this)"
+               style="accent-color:var(--blue-light);flex-shrink:0">
+        <div style="flex:1;min-width:0">
+          <div style="font-size:12px;font-family:var(--mono);color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+               title="${esc(item.url)}">${esc(item.title || item.path)}</div>
+          <div style="font-size:10px;color:var(--text-3);font-family:var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(item.url)}</div>
+        </div>
+        <span style="font-size:9px;font-weight:700;font-family:var(--mono);padding:2px 7px;border-radius:5px;
+                     background:${tc}22;color:${tc};border:1px solid ${tc}44;flex-shrink:0">${item.type}</span>
+      </label>`;
+    }).join('');
+
+    document.getElementById('pipeline-sitemap-footer').style.display = 'flex';
+    document.getElementById('pipeline-sitemap-sel-count').textContent = 'Select a screen above';
+
+  } catch (e) {
+    statusEl.textContent = 'Error fetching pages: ' + e.message;
+  }
+
+  btn.disabled = false; btn.textContent = '↻ Refresh';
+}
+
+/* psmSelect replaced by psmSelectRow */
+
+async function navigatePipelineScreen() {
+  if (!_psmSel) { toast('Select a screen first', 'err'); return; }
+  if (!currentRunId) { toast('No active run', 'err'); return; }
+  try {
+    const r = await fetch('/api/run/' + currentRunId + '/post_login_navigate', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({ url: _psmSel })
+    });
+    const d = await r.json();
+    if (d.ok) {
+      toast('✓ Navigating to ' + urlPath(_psmSel) + ' — pipeline scanning next screen', 'ok');
+      _psmSel = null; _psmRenderedLen = 0;
+    } else {
+      toast(d.error || 'Navigation failed', 'err');
+    }
+  } catch { toast('Network error', 'err'); }
+}
+
+async function skipPipelineNavigation() {
+  if (!currentRunId) return;
+  try {
+    await fetch('/api/run/' + currentRunId + '/post_login_navigate', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({ url: '_skip_' })
+    });
+    toast('Pipeline continuing without navigation', 'info');
+    _psmSel = null; _psmRenderedLen = 0;
+  } catch { toast('Network error', 'err'); }
+}
+
+/* Cache for run URL lookup in pipeline sitemap */
+const RUNS_CACHE = {};
+
+/* ── end new JS ── */
+</script>
+</body>
+</html>

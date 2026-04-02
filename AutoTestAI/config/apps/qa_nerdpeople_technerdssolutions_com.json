@@ -1,0 +1,27 @@
+{
+  "app_name": "qa-nerdpeople.technerdssolutions.com",
+  "base_url": "https://qa-nerdpeople.technerdssolutions.com",
+  "auth_type": "manual",
+  "login_url": "https://qa-nerdpeople.technerdssolutions.com/account/login",
+  "last_crawl": "2026-03-17",
+  "all_pages": [
+    {
+      "index": 1,
+      "url": "https://qa-nerdpeople.technerdssolutions.com/account/login",
+      "title": "NerdPeople",
+      "screen_type": "LOGIN_SCREEN"
+    },
+    {
+      "index": 2,
+      "url": "https://qa-nerdpeople.technerdssolutions.com/account/forget-password",
+      "title": "NerdPeople",
+      "screen_type": "LOGIN_SCREEN"
+    }
+  ],
+  "flows": {
+    "login,timesheet and leave": [
+      "https://qa-nerdpeople.technerdssolutions.com/account/login"
+    ]
+  },
+  "created": "2026-03-17"
+}

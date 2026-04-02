@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Bug Report — Dummy — 2026-03-31 17:30</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh;padding:32px 24px}
+.container{max-width:900px;margin:0 auto}
+.report-hdr{background:linear-gradient(135deg,#1e293b,#0f172a);border:1px solid #1e3a5f;border-radius:14px;padding:24px 28px;margin-bottom:24px;position:relative;overflow:hidden}
+.report-hdr::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#ef4444,#f97316,#eab308)}
+.report-title{font-size:20px;font-weight:700;margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.report-meta{font-size:12px;color:#64748b;margin-top:8px;font-family:monospace}
+.report-meta span{color:#94a3b8;margin-right:16px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
+.stat-card{background:#1e293b;border:1px solid #1e3a5f;border-radius:10px;padding:14px;text-align:center}
+.stat-num{font-size:24px;font-weight:700;font-family:monospace}
+.stat-lbl{font-size:10px;color:#64748b;text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+.n-fail{color:#ef4444}.n-pass{color:#4ade80}.n-tot{color:#e2e8f0}.n-rate{color:#38bdf8}
+.section-title{font-size:13px;font-weight:600;color:#94a3b8;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.bug-card{background:#1e293b;border:1px solid #1e3a5f;border-radius:12px;margin-bottom:14px;overflow:hidden;transition:border-color .2s}
+.bug-card:hover{border-color:#334155}
+.bug-hdr{padding:12px 16px;border-bottom:1px solid #1e3a5f;display:flex;align-items:center;justify-content:space-between;background:#162032}
+.bug-left{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bug-num{font-size:11px;font-weight:700;font-family:monospace;color:#38bdf8}
+.bug-id{font-size:11px;font-family:monospace;color:#94a3b8}
+.bug-sev{font-size:9px;font-weight:700;padding:2px 8px;border-radius:3px;text-transform:uppercase;letter-spacing:.06em}
+.bug-cat{font-size:9px;color:#64748b;font-family:monospace;background:#0f172a;border:1px solid #1e3a5f;border-radius:3px;padding:1px 6px}
+.bug-status{font-size:10px;font-weight:800;color:#ef4444;background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.3);border-radius:3px;padding:2px 8px;font-family:monospace}
+.bug-title{padding:10px 16px;font-size:13px;font-weight:600;color:#e2e8f0;border-bottom:1px solid #1e3a5f}
+.bug-body{padding:12px 16px}
+.bug-row{display:grid;grid-template-columns:150px 1fr;gap:8px;margin-bottom:10px;align-items:start}
+.bug-row:last-child{margin-bottom:0}
+.bug-lbl{font-size:9px;font-weight:700;color:#64748b;text-transform:uppercase;letter-spacing:.08em;font-family:monospace;padding-top:2px}
+.bug-val{font-size:12px;color:#cbd5e1;line-height:1.6}
+.bug-actual{color:#fca5a5;font-family:monospace;font-size:11px;background:rgba(239,68,68,.05);border-radius:4px;padding:4px 8px;border-left:2px solid #ef4444}
+.bug-steps{display:flex;flex-direction:column;gap:3px}
+.step-row{display:flex;align-items:baseline;gap:8px}
+.step-num{font-size:9px;font-family:monospace;color:#38bdf8;flex-shrink:0;width:14px}
+.step-txt{font-size:12px;color:#cbd5e1;line-height:1.5}
+.footer{text-align:center;padding:20px;font-size:11px;color:#334155;font-family:monospace;margin-top:8px}
+@media print{body{background:#fff;color:#000}.bug-card{border:1px solid #ccc}.report-hdr{background:#f8fafc}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="report-hdr">
+    <div class="report-title">🐛 Bug Report</div>
+    <div class="report-meta">
+      <span>🌐 https://qa-nerdpeople.technerdssolutions.com/account/login</span>
+      <span>🏷 Dummy</span>
+      <span>🖥 LOGIN SCREEN</span>
+      <span>🕐 2026-03-31 17:30</span>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num n-tot">13</div><div class="stat-lbl">Total Tests</div></div>
+    <div class="stat-card"><div class="stat-num n-pass">6</div><div class="stat-lbl">Passed</div></div>
+    <div class="stat-card"><div class="stat-num n-fail">7</div><div class="stat-lbl">Failed / Bugs</div></div>
+    <div class="stat-card"><div class="stat-num n-rate">46.2%</div><div class="stat-lbl">Pass Rate</div></div>
+  </div>
+
+  <div class="section-title">🔴 Failed Test Cases (7 bugs found)</div>
+  
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-001</span>
+                    <span class="bug-id">AI-004</span>
+                    <span class="bug-sev" style="background:#f9731620;color:#f97316;border:1px solid #f9731640">HIGH</span>
+                    <span class="bug-cat">NEGATIVE</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether SQL injection attempt in Email field is blocked</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Enter 'test' in Email/ Mobile Number field</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Enter 'test' in Password field</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Click on Login button</span></div><div class="step-row"><span class="step-num">5</span><span class="step-txt">5. Verify that error message is displayed</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Error message should be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">Could not find input field for step: 2. Enter 'test' in Email/ Mobile Number field</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-002</span>
+                    <span class="bug-id">AI-005</span>
+                    <span class="bug-sev" style="background:#f9731620;color:#f97316;border:1px solid #f9731640">HIGH</span>
+                    <span class="bug-cat">NEGATIVE</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether Locked account scenario</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Enter 'locked' in Email/ Mobile Number field</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Enter 'test' in Password field</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Click on Login button</span></div><div class="step-row"><span class="step-num">5</span><span class="step-txt">5. Verify that error message is displayed</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Error message should be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">No clickable element found</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-003</span>
+                    <span class="bug-id">AI-006</span>
+                    <span class="bug-sev" style="background:#f9731620;color:#f97316;border:1px solid #f9731640">HIGH</span>
+                    <span class="bug-cat">NEGATIVE</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether Unregistered email scenario</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Enter 'unregistered' in Email/ Mobile Number field</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Enter 'test' in Password field</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Click on Login button</span></div><div class="step-row"><span class="step-num">5</span><span class="step-txt">5. Verify that error message is displayed</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Error message should be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">Navigation failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bdb2d]
+	chromedriver!(No symbol) [0x7ff623894322]
+	chromedriver!(No symbol) [0x7ff623946e86]
+	chromedriver!(No symbol) [0x7ff623963482]
+	chromedriver!(No symbol) [0x7ff623909298]
+	chromedriver!(No symbol) [0x7ff62390a183]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff623b63634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff623b637e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff623b47e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-004</span>
+                    <span class="bug-id">AI-001</span>
+                    <span class="bug-sev" style="background:#eab30820;color:#eab308;border:1px solid #eab30840">MEDIUM</span>
+                    <span class="bug-cat">VALIDATION</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether Email/ Mobile Number field is required</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Leave Email/ Mobile Number field empty</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Click on Login button</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Verify error message for Email/ Mobile Number field</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Error message should be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">No clickable element found</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-005</span>
+                    <span class="bug-id">AI-002</span>
+                    <span class="bug-sev" style="background:#eab30820;color:#eab308;border:1px solid #eab30840">MEDIUM</span>
+                    <span class="bug-cat">VALIDATION</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether Password field is required</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Leave Password field empty</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Click on Login button</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Verify error message for Password field</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Error message should be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">No error message found (app may handle silently)</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-006</span>
+                    <span class="bug-id">AI-003</span>
+                    <span class="bug-sev" style="background:#eab30820;color:#eab308;border:1px solid #eab30840">MEDIUM</span>
+                    <span class="bug-cat">VALIDATION</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether Login button is clickable without entering credentials</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Navigate to https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Click on Login button</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Verify that page does not redirect</span></div><div class="step-row"><span class="step-num">4</span><span class="step-txt">4. Verify that error message is not displayed</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">Page should not redirect and error message should not be displayed</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+        <div class="bug-card">
+            <div class="bug-hdr">
+                <div class="bug-left">
+                    <span class="bug-num">BUG-007</span>
+                    <span class="bug-id">NERDPPL_WEB_LOGIN_TC_01</span>
+                    <span class="bug-sev" style="background:#eab30820;color:#eab308;border:1px solid #eab30840">MEDIUM</span>
+                    <span class="bug-cat">VALIDATION</span>
+                </div>
+                <span class="bug-status">FAIL</span>
+            </div>
+            <div class="bug-title">To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty.</div>
+            <div class="bug-body">
+                <div class="bug-row">
+                    <span class="bug-lbl">Steps to Reproduce</span>
+                    <div class="bug-steps"><div class="step-row"><span class="step-num">1</span><span class="step-txt">1. Open the browser and navigate to the URL: https://qa-nerdpeople.technerdssolutions.com/account/login</span></div><div class="step-row"><span class="step-num">2</span><span class="step-txt">2. Leave the Email/ Mobile Number field empty.</span></div><div class="step-row"><span class="step-num">3</span><span class="step-txt">3. Click on the Login button.</span></div></div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Expected Result</span>
+                    <div class="bug-val">The system should display a validation message indicating that the Email/ Mobile Number field is required and should not proceed with the login.</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Actual Result</span>
+                    <div class="bug-val bug-actual">Navigation failed: Message: invalid session id
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff623e329c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff623b5a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff6238bd916]
+	chromedriver!(No symbol) [0x7ff623908313]
+	chromedriver!(No symbol) [0x7ff62393fe92]
+	chromedriver!(No symbol) [0x7ff62393a011]
+	chromedriver!(No symbol) [0x7ff6239392c3]
+	chromedriver!(No symbol) [0x7ff623886565]
+	chromedriver!GetHandleVerifier [0x7ff623e5de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff623e58588+313348]
+	chromedriver!GetHandleVerifier [0x7ff623e79d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff623b76785+31545]
+	chromedriver!GetHandleVerifier [0x7ff623b7facc+3a88c]
+	chromedriver!(No symbol) [0x7ff62388532a]
+	chromedriver!GetHandleVerifier [0x7ff623fb4b48+46f908]
+	KERNEL32!BaseThreadInitThunk [0x7ffa52f1e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffa5436c53c+2c]
+</div>
+                </div>
+                <div class="bug-row">
+                    <span class="bug-lbl">Environment</span>
+                    <div class="bug-val">QA | Dummy | LOGIN SCREEN</div>
+                </div>
+            </div>
+        </div>
+
+  <div class="footer">AutoTestAI — Generated 2026-03-31 17:30 | Dummy | QA</div>
+</div>
+</body>
+</html>

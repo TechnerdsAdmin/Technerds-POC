@@ -1,0 +1,119 @@
+2026-03-27 12:05:28,928 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-27 12:05:28,928 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-27 12:05:28,928 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-27 12:05:28,928 [INFO] planner -- Previous test plan archived → test_plan_20260327_120528.json
+2026-03-27 12:05:28,928 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-27 12:05:28,936 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-27 12:05:28,940 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-27 12:05:35,813 [INFO] planner -- AI response received — 7236 characters
+2026-03-27 12:05:35,813 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-27 12:05:35,813 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-27 12:05:35,813 [INFO] planner -- AI contributed 9 tests
+2026-03-27 12:05:35,813 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-27 12:05:35,813 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-27 12:05:35,813 [INFO] planner -- Final plan: 14 tests — 12 negative/validation first, 2 positive last (global order enforced)
+2026-03-27 12:05:35,824 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 12:05:35,825 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 12:05:35,893 [INFO] report_builder -- Excel saved → INPUT_new.nerd_v.3_qa-nerdpeople_login(10).xlsx
+2026-03-27 12:05:39,907 [INFO] driver_factory -- Starting EDGE driver | headless=False
+2026-03-27 12:05:40,323 [WARNING] driver_factory -- Selenium Manager failed: Message: Unable to obtain driver for MicrosoftEdge using Selenium Manager.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-03-27 12:05:40,323 [INFO] driver_factory -- Attempting local driver fallback…
+2026-03-27 12:16:47,213 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-27 12:16:47,213 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-27 12:16:47,215 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-27 12:16:47,218 [INFO] planner -- Previous test plan archived → test_plan_20260327_121647.json
+2026-03-27 12:16:47,219 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-27 12:16:47,224 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-27 12:16:47,225 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-27 12:16:52,708 [INFO] planner -- AI response received — 7321 characters
+2026-03-27 12:16:52,708 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-27 12:16:52,708 [INFO] schema_validator -- Schema validation passed: 9 tests in 1 suites
+2026-03-27 12:16:52,708 [INFO] planner -- AI contributed 9 tests
+2026-03-27 12:16:52,708 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-27 12:16:52,708 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-27 12:16:52,708 [INFO] planner -- Final plan: 14 tests — 14 negative/validation first, 0 positive last (global order enforced)
+2026-03-27 12:16:52,708 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 12:16:52,708 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 12:16:52,774 [INFO] report_builder -- Excel saved → INPUT_new.nerd_v.3_qa-nerdpeople_login(11).xlsx
+2026-03-27 13:57:54,678 [INFO] driver_factory -- Starting EDGE driver | headless=False
+2026-03-27 13:57:54,678 [INFO] driver_factory -- Trying Selenium Manager...
+2026-03-27 13:57:55,259 [WARNING] driver_factory -- Selenium Manager failed: Message: Unable to obtain driver for MicrosoftEdge using Selenium Manager.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors/driver_location
+
+2026-03-27 13:57:55,259 [INFO] driver_factory -- Attempting local driver fallback…
+2026-03-27 13:57:55,259 [ERROR] driver_factory -- 
+
+[AutoTestAI] Could not auto-download the EDGE driver (no internet / DNS error).
+Fix: Download the driver manually and place it at:
+  C:\WebDrivers\msedgedriver.exe
+
+Download links:
+  Chrome  -> https://googlechromelabs.github.io/chrome-for-testing/
+  Edge    -> https://developer.microsoft.com/microsoft-edge/tools/webdriver/
+  Firefox -> https://github.com/mozilla/geckodriver/releases
+
+2026-03-27 13:57:55,259 [WARNING] driver_factory -- EDGE driver unavailable. Attempting to switch to CHROME driver...
+2026-03-27 13:57:55,259 [INFO] driver_factory -- Trying Chrome via Selenium Manager...
+2026-03-27 13:57:58,367 [INFO] driver_factory -- WebDriver started successfully
+2026-03-27 13:59:36,757 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-27 13:59:36,757 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-27 13:59:36,757 [INFO] basic_test_builder -- Deterministic engine: 6 tests generated (6 invalid/validation, 0 positive)
+2026-03-27 13:59:36,757 [INFO] planner -- Previous test plan archived → test_plan_20260327_135936.json
+2026-03-27 13:59:36,757 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-27 13:59:36,757 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-27 13:59:36,757 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-27 13:59:42,156 [INFO] planner -- AI response received — 7847 characters
+2026-03-27 13:59:42,156 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-27 13:59:42,156 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-27 13:59:42,156 [INFO] planner -- AI contributed 10 tests
+2026-03-27 13:59:42,156 [INFO] planner -- Deterministic engine contributed 6 tests
+2026-03-27 13:59:42,156 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-27 13:59:42,156 [INFO] planner -- Final plan: 15 tests — 13 negative/validation first, 2 positive last (global order enforced)
+2026-03-27 13:59:42,156 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 13:59:42,156 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-27 13:59:42,256 [INFO] report_builder -- Excel saved → INPUT_new.nerd_v.3_qa-nerdpeople_login(12).xlsx
+2026-03-27 13:59:51,573 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-27 13:59:51,573 [INFO] data_mapper -- Mapped data saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\test_data\mapped\mapped_data.json
+2026-03-27 14:01:10,363 [INFO] result_logger -- [32m[PASS][0m AI-003 -- To verify whether SQL injection attempt in Email/ Mobil (78.78s)
+2026-03-27 14:01:10,363 [INFO] executor -- [PASS] AI-003 -- To verify whether SQL injection attempt in Email/ Mobile Number field (78.78s)
+2026-03-27 14:02:29,272 [INFO] result_logger -- [32m[PASS][0m AI-004 -- To verify whether empty Email/ Mobile Number field (78.91s)
+2026-03-27 14:02:29,272 [INFO] executor -- [PASS] AI-004 -- To verify whether empty Email/ Mobile Number field (78.91s)
+2026-03-27 14:03:14,969 [INFO] result_logger -- [32m[PASS][0m AI-005 -- To verify whether empty Password field (45.68s)
+2026-03-27 14:03:14,969 [INFO] executor -- [PASS] AI-005 -- To verify whether empty Password field (45.68s)
+2026-03-27 14:04:34,261 [INFO] result_logger -- [32m[PASS][0m AI-006 -- To verify whether both Email/ Mobile Number and Passwor (79.28s)
+2026-03-27 14:04:34,261 [INFO] executor -- [PASS] AI-006 -- To verify whether both Email/ Mobile Number and Password fields are empty (79.28s)
+2026-03-27 14:05:20,655 [INFO] result_logger -- [32m[PASS][0m AI-007 -- To verify whether locked account (46.38s)
+2026-03-27 14:05:20,655 [INFO] executor -- [PASS] AI-007 -- To verify whether locked account (46.38s)
+2026-03-27 14:06:07,367 [INFO] result_logger -- [32m[PASS][0m AI-008 -- To verify whether unregistered Email/ Mobile Number (46.69s)
+2026-03-27 14:06:07,367 [INFO] executor -- [PASS] AI-008 -- To verify whether unregistered Email/ Mobile Number (46.69s)
+2026-03-27 14:06:31,789 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an in (24.4s)
+2026-03-27 14:06:31,789 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_03 -- To verify whether the system restricts login when an invalid ***** is entered. (24.4s)
+2026-03-27 14:07:50,905 [INFO] result_logger -- [32m[PASS][0m AI-001 -- To verify whether Email/ Mobile Number field is require (79.1s)
+2026-03-27 14:07:50,906 [INFO] executor -- [PASS] AI-001 -- To verify whether Email/ Mobile Number field is required (79.1s)
+2026-03-27 14:08:37,383 [INFO] result_logger -- [32m[PASS][0m AI-002 -- To verify whether Login button is required (46.47s)
+2026-03-27 14:08:37,385 [INFO] executor -- [PASS] AI-002 -- To verify whether Login button is required (46.47s)
+2026-03-27 14:09:00,419 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message (23.02s)
+2026-03-27 14:09:00,419 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_01 -- To verify whether the system shows a validation message when the Email/ Mobile Number field is left empty. (23.02s)
+2026-03-27 14:09:23,500 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message (23.08s)
+2026-03-27 14:09:23,500 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_02 -- To verify whether the system shows a validation message when the ***** field is left empty. (23.08s)
+2026-03-27 14:09:46,637 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging i (23.14s)
+2026-03-27 14:09:46,637 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_06 -- To verify whether the user is restricted from logging in without entering any credentials. (23.14s)
+2026-03-27 14:10:20,189 [INFO] result_logger -- [32m[PASS][0m NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyon (33.54s)
+2026-03-27 14:10:20,189 [INFO] executor -- [PASS] NERDPPL_WEB_LOGIN_TC_05 -- To verify whether the ***** field restricts input beyond 64 characters. (33.54s)
+2026-03-27 14:10:55,423 [INFO] result_logger -- [31m[FAIL][0m AI-009 -- Successful Login - Access Main Screen (34.94s)
+2026-03-27 14:10:55,424 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-27 14:10:55,546 [INFO] executor -- Screenshot → screenshots\FAIL_AI-009.png
+2026-03-27 14:10:55,547 [INFO] executor -- [FAIL] AI-009 -- Successful Login - Access Main Screen (34.94s)
+2026-03-27 14:10:55,547 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-27 14:11:30,196 [INFO] result_logger -- [31m[FAIL][0m AI-010 -- To verify whether session persistence after login (34.54s)
+2026-03-27 14:11:30,196 [ERROR] result_logger --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Che
+2026-03-27 14:11:30,293 [INFO] executor -- Screenshot → screenshots\FAIL_AI-010.png
+2026-03-27 14:11:30,294 [INFO] executor -- [FAIL] AI-010 -- To verify whether session persistence after login (34.54s)
+2026-03-27 14:11:30,294 [ERROR] executor --        -> Login FAILED — still on login page: https://qa-nerdpeople.technerdssolutions.com/account/login
+  Check credentials in config/environment.json
+2026-03-27 14:11:30,298 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\reports\execution_report.json
+2026-03-27 14:11:30,298 [INFO] result_logger -- TOTAL:15  PASS:13  FAIL:2  SKIP:0  (698.72s)
+2026-03-27 14:11:30,384 [INFO] report_builder -- Excel saved → OUTPUT_new.nerd_v.3_qa-nerdpeople_login(2).xlsx

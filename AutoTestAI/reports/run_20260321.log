@@ -1,0 +1,16 @@
+2026-03-21 13:23:42,829 [INFO] element_filter -- Noise filter: 4 kept, 3 removed
+2026-03-21 13:23:42,832 [INFO] element_prioritizer -- Elements prioritized — top: AUTH_FIELD
+2026-03-21 13:23:42,832 [INFO] basic_test_builder -- Deterministic engine: 9 tests generated (6 invalid/validation, 3 positive)
+2026-03-21 13:23:42,855 [INFO] planner -- Previous test plan archived → test_plan_20260321_132342.json
+2026-03-21 13:23:42,857 [INFO] prompt_builder -- DOM compressed: 7 -> 7 elements
+2026-03-21 13:23:42,881 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\input\compressed_dom.json
+2026-03-21 13:23:42,888 [INFO] prompt_builder -- Prompt built for LOGIN_SCREEN @ qa-nerdpeople.technerdssolutions.com/login
+2026-03-21 13:23:54,718 [INFO] planner -- AI response received — 7891 characters
+2026-03-21 13:23:54,729 [INFO] planner -- Raw AI response saved → ai_raw_response.txt
+2026-03-21 13:23:54,736 [INFO] schema_validator -- Schema validation passed: 10 tests in 1 suites
+2026-03-21 13:23:54,739 [INFO] planner -- AI contributed 10 tests
+2026-03-21 13:23:54,739 [INFO] planner -- Deterministic engine contributed 9 tests
+2026-03-21 13:23:54,739 [DEBUG] planner -- Duplicate skipped: To verify whether the system restricts login when an invalid ***** is entered.
+2026-03-21 13:23:54,739 [INFO] planner -- Final plan: 18 tests — 13 negative/validation first, 5 positive last (global order enforced)
+2026-03-21 13:23:54,753 [INFO] json_utils -- Saved JSON → c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
+2026-03-21 13:23:54,753 [INFO] planner -- Test plan saved -> c:\Selenium Python\Selenium_Python\AutoTestAI_v4.0_FINAL\phase2_planner\output\test_plan.json
